@@ -1,1 +1,1 @@
-[FreeScout](https://github.com/freescout-helpdesk/freescout) — Free open source help desk & shared mailbox
+[FreeScout](https://github.com/freescout-helpdesk/freescout) — Open source help desk & shared mailbox, free Help Scout alternative
