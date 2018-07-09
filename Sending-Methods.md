@@ -1,3 +1,8 @@
+There are 3 ways to send outgoing emails to customers and support agents:
+* Send emails from the server where FreeScout is installed (via PHP's mail() function or sendmail).
+* Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
+* Use one of the email service providers (Amazon SES, Mailgun, SendGrid, etc)
+
 FreeScout provides out of the box the following methods of sending outgoing emails to customers and support agents:
 * PHP's mail() function
 * Sendmail
