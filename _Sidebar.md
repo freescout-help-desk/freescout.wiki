@@ -9,6 +9,7 @@
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
 
+**Troubleshooting**
 * [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
 
 **Development**
