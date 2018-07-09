@@ -1,5 +1,3 @@
-## Email Sending Methods
-
 FreeScout provides out of the box the following methods of sending outgoing emails to customers and support agents:
 * PHP's mail() function
 * Sendmail
