@@ -19,4 +19,4 @@ You are free to use any of the existing email delivery services:
 * [SendGrid](https://sendgrid.com) - 3,000 free emails per month (100 per day).
 * etc.
 
-Just sign up with them, configure your domain and enter SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
+Just sign up with them and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
