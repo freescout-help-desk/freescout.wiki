@@ -7,8 +7,8 @@ You can check IP against blacklists using the following tools:
 * https://www.whatismyip.com/blacklist-check/
 * https://www.dnsbl.info/dnsbl-database-check.php
 * https://whatismyipaddress.com/blacklist-check
-* https://www.webiron.com/i/ - There should be no any errors in BLACKLIST STATUS section)
-* [HetrixTools](https://hetrixtools.com/661050.html) - You can also configure permanent monitoring of up to 3 IPs for free with HetrixTools
+* https://www.webiron.com/i/ - There should be no errors in BLACKLIST STATUS section.
+* [HetrixTools](https://hetrixtools.com/661050.html) - You can also configure permanent monitoring of up to 3 IPs for free with HetrixTools.
 
 If any of the blacklists says that IP is listed in **dnsbl.spfbl.net** or **UCEPROTECTL3**, just ignore it, you still will be able to send emails without any problems.
 
