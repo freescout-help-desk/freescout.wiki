@@ -4,4 +4,4 @@ Before you start installation of the **FreeScout** please make sure to read abou
 
   * PHP 7.0.0+
   * MySQL/MariaDB 5.0+
-  * Git (for easier upgrading in the future)
+  * Git (optional, for easier upgrading in the future)
