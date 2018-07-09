@@ -1,1 +1,1 @@
-Before you start installation please make sure to read [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check).
+Before you start installation of the FreeScout please make sure to read [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check).
