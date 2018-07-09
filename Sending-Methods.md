@@ -14,7 +14,8 @@ There are 3 approaches to send outgoing emails:
 You are free to use any of the existing email delivery services:
 * [Amazon SES](https://aws.amazon.com/ses/pricing/) - if your are using their EC2 server you get free 62,000 emails sent per month, and $0.10 per 1,000 emails sent thereafter.
 * [Mailgun](https://www.mailgun.com) - 10,000 free emails sent per month.
-* [SendGrid](https://sendgrid.com) - 100 free emails sent per day.
+* [SendinBlue](https://www.sendinblue.com/?tap_a=30591-fb13f0&tap_s=294678-0b81e5) - 300 free emails sent per day (9,000 per month)
+* [SendGrid](https://sendgrid.com) - 100 free emails sent per day (3,000 per month).
 * etc.
 
 Just sign up with them, configure your domain and enter SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
