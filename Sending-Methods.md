@@ -1,7 +1,7 @@
 There are 3 approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via PHP's `mail()` function or sendmail).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
-* Use one of the email service providers to send emails (Amazon SES, Mailgun, SendGrid, etc).
+* Use one of the email service providers to send emails (see below).
 
 ## FreeScout Email Sending Methods 
 
