@@ -1,4 +1,6 @@
-Make sure that server's IP from which you are going to send emails is not blacklisted by email blacklists. If you are sending emails from FreeScout via PHP's mail() function or sendmail, you need to check your server's IP address. If you are sending via SMTP, you need to check SMTP's server IP address.
+If you are planning to send outgoing emails from [your own server or your own SMTP server](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods), before starting **FreeScout** installation you need to make sure that server's IP, from which you are going to send emails, is not blacklisted by email blacklists.
+
+If you are sending emails from **FreeScout** via PHP's `mail()` function or sendmail, you need to check your server's IP address. If you are sending emails via your own SMTP server, you need to check SMTP's server IP address.
 
 You can check IP against blacklists using the following tools:
 * [Spamhaus DROP list](https://www.spamhaus.org/drop/drop.txt) - First check just two numbers of your IP address (for example `91.220.`) and if it is in the list, use this [tool](https://www.ipaddressguide.com/cidr) to check if your IP address is in the range.
