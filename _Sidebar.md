@@ -2,6 +2,11 @@
 * [Welcome](https://github.com/freescout-helpdesk/freescout/wiki)
 * [Plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins)
 
+**Installation**
+* [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
+* [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
+* [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
+
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [Plugins Development](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development)
