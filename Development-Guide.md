@@ -12,3 +12,8 @@
 ## Useful Links
 
 [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
+
+## Testing
+
+# Sending Emails
+You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
