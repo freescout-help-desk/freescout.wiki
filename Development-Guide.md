@@ -5,7 +5,7 @@
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
   * All strings must be translatable.
   * Design must be mobile friendly.
-  * Always use `User::formatDate($date, $format)` function to display dates to take user's timezone and time format into account.
+  * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
   * User only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
   * Always specify length for strings in migrations.
   * In composer.json make sure to specify only exact versions of packages (Example: 1.0.2)
