@@ -14,7 +14,9 @@
 
 ## Useful Links
 
-[Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
+* [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
+* [Bootstrap 3.3.7](https://getbootstrap.com/docs/3.3/)
+* [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/)
 
 ## Testing
 
