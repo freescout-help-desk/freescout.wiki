@@ -1,3 +1,5 @@
+   * [General Guidelines](#general-guidelines)
+
 ## General Guidelines
 
   * Feel free to impelement and push any **HelpScout** functionality which is not implemented yet.
@@ -12,20 +14,14 @@
   * `/vendor` directory is committed to make installation process super easy (read more <a href="https://www.codeenigma.com/build/blog/do-you-really-need-composer-production">here</a> and <a href="https://getcomposer.org/doc/faqs/should-i-commit-the-dependencies-in-my-vendor-directory.md">here</a>).
   * Do not use `--no-dev` flag when running `composer update`, all packages including dev packages must be always present and committed.
 
-## Contributing
+## Step-by-Step Instruction
 
 1. Make sure that the feature you are going to develop is not being developed by someone else by checking [issues](https://github.com/freescout-helpdesk/freescout/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22contributing%22) with `contributing` label.
-1. Create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature to avoid developing the same feature by different programmers. Make sure to assign `contributing` label the issue.
-1. Create a personal fork of the project on Github.
-1. Clone the fork on your local machine, your remote repo on Github is called `origin`.
-1. Add the original repository as a remote called `upstream`.
-1. Pull upstream changes into your local repository.
-1. Create a new branch to work on from `master`.
+1. Create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature. Make sure to assign `contributing` label to the issue.
+1. [Fork](https://help.github.com/articles/fork-a-repo/) the project.
 1. Implement/fix your feature (comment your code, follow the code style of the project).
 1. Write or adapt tests as needed.
-1. Squash your commits into a single commit with git's interactive rebase. Create a new branch if necessary.
-1. Push your branch to your fork on Github, the remote origin.
-1. From your fork open a pull request in the `master` branch.
+1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/)
 
 ## Useful Links
 
