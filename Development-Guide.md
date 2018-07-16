@@ -7,6 +7,7 @@
 
   * Feel free to impelement and push any **HelpScout** functionality which is not implemented yet.
   * Please stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides all the HelpScout features out of the box plus several [most needed extra features](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/#ideas/popular). Additional features are added by developing [plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development) for FreeScout.
+  * No using HelpScout's files (icons, fonts, etc) or code (HTML, CSS, JS, etc).
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
   * All strings must be translatable.
   * Design must be mobile friendly.
