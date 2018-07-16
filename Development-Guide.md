@@ -1,4 +1,7 @@
    * [General Guidelines](#general-guidelines)
+   * [Step-by-Step Instruction](#step-by-step-instruction)
+   * [Sending Test Emails](#sending-test-emails)
+   * [Useful Links](#useful-links)
 
 ## General Guidelines
 
@@ -23,13 +26,11 @@
 1. Write or adapt tests as needed.
 1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/)
 
+## Sending Test Emails
+You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
+
 ## Useful Links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
 * [Bootstrap 3.3.7](https://getbootstrap.com/docs/3.3/)
 * [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/)
-
-## Testing
-
-### Sending Emails
-You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
