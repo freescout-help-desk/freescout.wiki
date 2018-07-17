@@ -15,5 +15,6 @@
 * [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
 
 **Development**
+* [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [Plugins Development](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development)
