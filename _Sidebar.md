@@ -1,12 +1,14 @@
 **Welcome**
-* [Welcome](https://github.com/freescout-helpdesk/freescout/wiki)
+* [About](https://github.com/freescout-helpdesk/freescout/wiki)
 * [Plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins)
+* [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 
 **Installation**
+* [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
+* [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 * [Sending Methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods)
-* [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
 
 **Troubleshooting**
