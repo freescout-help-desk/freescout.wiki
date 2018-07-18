@@ -105,18 +105,75 @@ echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
 
 Log into the MySQL root administrative account:
 
+```
+mysql -u root -p
+```
 
 Create FreeScout database and user:
 
 ```sql
 CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
 GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
+EXIT;
+```
+
+## 5. Installing the Applicatin
+
+Create and move to the new directory, clone the application using Git:
+
+```
+mkdir -p /var/www/html
+cd /var/www/html
+git clone https://github.com/freescout-helpdesk/freescout .
+```
+
+## 6. Configuring the Application Environment
+
+Create Laravel environment configuration file. Make sure to update the `APP_URL` and DB connection settings with the appropriate values.
+
+```
+sudo nano /var/www/html/.env
+```
+
+APP_URL=https://example.com
+APP_ENV=production
+APP_DEBUG=false
+
+DB_CONNECTION=mysql
+DB_HOST=localhost
+DB_PORT=3306
+DB_DATABASE=freescout
+DB_USERNAME=freescout
+DB_PASSWORD=XXX
+```
+
+Set the application key in `.env` file by running:
+```
+php artisan key:generate
+```
+
+Create a cache file for faster configuration loading and link to storage in your `public` folder:
+```
+php artisan config:cache
+php artisan storage:link
+```
+
+Next, we have to run database migrations, which will populate the newly created database with necessary tables:
+```
+php artisan migrate
 ```
 
 ## 5. Restarting Services
 
 ```
-mkdir -p /var/www/html
 service nginx restart
 service php7.0-fpm restart
 ```
+
+## 6. Creating Admin User
+
+Run the following command from console:
+```
+php artisan freescout:create-user
+```
+This will guide you through setting up a new user for your installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login
