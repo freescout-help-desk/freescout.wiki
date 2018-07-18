@@ -36,7 +36,88 @@ sudo apt install mariadb-server libmysqlclient-dev
 sudo apt install git
 ```
 
+
+
+## 3. Configuring PHP7
+
+For FPM we need to fix_pathinfo:
+
+```
+echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
+```
+
+## 4. Configuring MySQL
+
+Log into the MySQL root administrative account:
+
+```
+mysql -u root -p
+```
+
+Create FreeScout database and user:
+
+```sql
+CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
+GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
+EXIT;
+```
+
+## 5. Installing the Applicatin
+
+Create the new directory, set permissions (make sure to specify your system user instead of **freescout**) and clone the application using Git:
+
+```
+mkdir -p /var/www/html
+sudo chown **freescout:freescout** /var/www/html
+cd /var/www/html
+git clone https://github.com/freescout-helpdesk/freescout .
+```
+
+## 6. Configuring the Application Environment
+
+Create Laravel environment configuration file:
+```
+sudo nano /var/www/html/.env
+```
+
+Make sure to update the `APP_URL` and DB connection settings with the appropriate values:
+```
+APP_URL=https://example.com
+APP_ENV=production
+APP_DEBUG=false
+
+DB_CONNECTION=mysql
+DB_HOST=localhost
+DB_PORT=3306
+DB_DATABASE=freescout
+DB_USERNAME=freescout
+DB_PASSWORD=XXX
+```
+
+Set the application key in `.env` file by running:
+```
+php artisan key:generate
+```
+
+Create a cache file for faster configuration loading and link to storage in your `public` folder:
+```
+php artisan config:cache
+php artisan storage:link
+```
+
+Next, we have to run database migrations, which will populate the newly created database with necessary tables:
+```
+php artisan migrate
+```
+
 ## 2. Configuring Nginx
+
+The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
+
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
 
 Adjust settings like root and server_name:
 
@@ -91,77 +172,6 @@ location ~ /\.ht {
         deny  all;
     }
 }
-```
-
-## 3. Configuring PHP7
-
-For FPM we need to fix_pathinfo:
-
-```
-echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
-```
-
-## 4. Configuring MySQL
-
-Log into the MySQL root administrative account:
-
-```
-mysql -u root -p
-```
-
-Create FreeScout database and user:
-
-```sql
-CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
-GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
-EXIT;
-```
-
-## 5. Installing the Applicatin
-
-Create the new directory, set permissions (make sure to specify your user instead of `freescout`) and clone the application using Git:
-
-```
-mkdir -p /var/www/html
-sudo chown freescout:freescout /var/www/html
-cd /var/www/html
-git clone https://github.com/freescout-helpdesk/freescout .
-```
-
-## 6. Configuring the Application Environment
-
-Create Laravel environment configuration file. Make sure to update the `APP_URL` and DB connection settings with the appropriate values.
-
-```
-sudo nano /var/www/html/.env
-```
-
-APP_URL=https://example.com
-APP_ENV=production
-APP_DEBUG=false
-
-DB_CONNECTION=mysql
-DB_HOST=localhost
-DB_PORT=3306
-DB_DATABASE=freescout
-DB_USERNAME=freescout
-DB_PASSWORD=XXX
-```
-
-Set the application key in `.env` file by running:
-```
-php artisan key:generate
-```
-
-Create a cache file for faster configuration loading and link to storage in your `public` folder:
-```
-php artisan config:cache
-php artisan storage:link
-```
-
-Next, we have to run database migrations, which will populate the newly created database with necessary tables:
-```
-php artisan migrate
 ```
 
 ## 5. Restarting Services
