@@ -2,7 +2,7 @@ Before you start installation of the **FreeScout** please make sure to read abou
 
 Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to use Nginx as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
-* [Installing Packages](#installing-packages)
+1. [Installing Packages](#installing-packages)
 
 ## 1. Installing Packages
 
@@ -24,3 +24,12 @@ Install PHP7.1 in FPM mode and all required extensions.
 ### Git
 
 `sudo apt install git`
+
+## 2. Configuring Nginx
+
+## 3. Configuring MySQL
+
+Create FreeScout database and user.
+
+`CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;`
+`GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";`
