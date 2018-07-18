@@ -103,6 +103,9 @@ echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
 
 ## 4. Configuring MySQL
 
+Log into the MySQL root administrative account:
+
+
 Create FreeScout database and user:
 
 ```sql
@@ -110,7 +113,7 @@ CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
 GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
 ```
 
-## 5. Resetrting Services
+## 5. Restarting Services
 
 ```
 mkdir -p /var/www/html
