@@ -1,6 +1,14 @@
 Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods).
 
-1. [Installing Packages](#installing-packages)
+* [Prerequisites](#prerequisites)
+* [1. Installing Package Dependencies](#1-installing-package-dependencies)
+* [2. Configuring PHP7](#2-configuring-php7)
+* [3. Configuring MySQL](#3-configuring-mysql)
+* [4. Installing the Application](#4-installing-the-application)
+* [5. Configuring the Application Environment](#5-configuring-the-application-environment)
+* [6. Configuring Nginx](#6-configuring-nginx)
+* [7. Restarting Services](#7-restarting-services)
+* [8. Creating Admin User](#8-creating-admin-user)
 
 ## Prerequisites
 
