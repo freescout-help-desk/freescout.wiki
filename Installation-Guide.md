@@ -8,7 +8,7 @@ Prerequisites required to run FreeScout are listed [here](https://github.com/fre
 
 ## 1. Installing Package Dependencies
 
-### Nginx
+#### Nginx
 
 ```
 sudo apt-get update
@@ -16,7 +16,7 @@ sudo apt remove apache2
 sudo apt install nginx
 ```
 
-### PHP7
+#### PHP7
 
 Install PHP7.1 in FPM mode and all required extensions.
 
@@ -24,13 +24,13 @@ Install PHP7.1 in FPM mode and all required extensions.
 sudo apt install php7.0 php7.0-mysql php7.0-fpm php7.0-mbstring php7.0-xml
 ```
 
-### MySQL
+#### MySQL
 
 ```
 sudo apt install mariadb-server libmysqlclient-dev
 ```
 
-### Git
+#### Git
 
 ```
 sudo apt install git
@@ -119,10 +119,11 @@ EXIT;
 
 ## 5. Installing the Applicatin
 
-Create and move to the new directory, clone the application using Git:
+Create the new directory, set permissions (make sure to specify your user instead of `freescout`) and clone the application using Git:
 
 ```
 mkdir -p /var/www/html
+sudo chown freescout:freescout /var/www/html
 cd /var/www/html
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
