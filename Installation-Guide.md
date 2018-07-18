@@ -38,7 +38,7 @@ sudo apt install git
 
 
 
-## 3. Configuring PHP7
+## 2. Configuring PHP7
 
 For FPM we need to fix_pathinfo:
 
@@ -46,7 +46,7 @@ For FPM we need to fix_pathinfo:
 echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
 ```
 
-## 4. Configuring MySQL
+## 3. Configuring MySQL
 
 Log into the MySQL root administrative account:
 
@@ -62,7 +62,7 @@ GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
 EXIT;
 ```
 
-## 5. Installing the Applicatin
+## 4. Installing the Application
 
 Create the new directory, set permissions (make sure to specify your system user instead of **freescout**) and clone the application using Git:
 
@@ -73,7 +73,7 @@ cd /var/www/html
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
 
-## 6. Configuring the Application Environment
+## 5. Configuring the Application Environment
 
 Create Laravel environment configuration file:
 ```
@@ -110,7 +110,7 @@ Next, we have to run database migrations, which will populate the newly created 
 php artisan migrate
 ```
 
-## 2. Configuring Nginx
+## 6. Configuring Nginx
 
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
 
@@ -167,14 +167,15 @@ server {
 }
 ```
 
-## 5. Restarting Services
+## 7. Restarting Services
 
 ```
+nginx -t
 service nginx restart
 service php7.0-fpm restart
 ```
 
-## 6. Creating Admin User
+## 8. Creating Admin User
 
 Run the following command from console:
 ```
