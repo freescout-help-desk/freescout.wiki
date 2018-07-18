@@ -185,8 +185,7 @@ service php7.0-fpm restart
 
 ## 8. Creating Admin User
 
-Run the following command from console:
 ```
 php artisan freescout:create-user
 ```
-This will guide you through setting up a new user for your installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login
+This will guide you through setting up a new user for your FreeScout installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login.
