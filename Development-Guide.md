@@ -1,6 +1,7 @@
    * [General Guidelines](#general-guidelines)
    * [Step-by-Step Instruction](#step-by-step-instruction)
    * [Sending Test Emails](#sending-test-emails)
+   * [JS Localization and PHP Variables in JS](#js-localization-and-php-variables-in-js)
    * [Useful Links](#useful-links)
 
 ## General Guidelines
@@ -30,6 +31,11 @@
 1. Implement/fix your feature (comment your code, follow the code style of the project).
 1. Write or adapt tests as needed.
 1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/).
+
+## JS Localization and PHP Variables in JS
+
+1. Add strings or variables to `resources/views/js/vars.blade.php`
+2. Run `php artisan freescout:generate-vars-js`
 
 ## Sending Test Emails
 You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
