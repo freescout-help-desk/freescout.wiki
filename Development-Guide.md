@@ -34,7 +34,7 @@
 
 ## JS Localization and PHP Variables in JS
 
-1. Add strings or variables to `resources/views/js/vars.blade.php`
+1. Add strings or variables to `/resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:generate-vars-js`
 
 ## Sending Test Emails
