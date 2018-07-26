@@ -37,6 +37,16 @@
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:generate-vars-js`
 
+Retrieving localized strings in JS:
+```
+Lang.get('messages.ajax_error');
+Lang.get('messages.ajax_error', { name: 'Joe' });
+```
+Retrieving variables in JS:
+```
+alert(Vars.sample);
+```
+
 ## Sending Test Emails
 You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
 
