@@ -1,4 +1,4 @@
-Queued jobs are processed by `schedule:run` cron task. The task runs `queue:work` daemon which processed queued jobs. You can view jobs status under `Manage » System » Jobs`.
+Queued jobs are processed by `schedule:run` cron task. The task runs `queue:work` daemon which processed queued jobs. You can view jobs status under `Manage » System » Jobs`. `queue:work` daemon also writes log to `/storage/logs/queue-jobs.log` file.
 
 If jobs are not being processed:
 
