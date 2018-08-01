@@ -83,8 +83,10 @@ git clone https://github.com/freescout-helpdesk/freescout .
 
 ## 5. Configuring the Application Environment
 
-Create Laravel environment configuration file:
+By default FreeScout comes with a .env.example file. You'll need to rename this file to just .env:
+
 ```
+sudo cp /var/www/html/.env.example /var/www/html/.env
 sudo nano /var/www/html/.env
 ```
 
@@ -189,3 +191,11 @@ service php7.0-fpm restart
 php artisan freescout:create-user
 ```
 This will guide you through setting up a new user for your FreeScout installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login.
+
+## 9. Configuring Cron Jobs
+
+On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
+
+```
+* * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
+```
