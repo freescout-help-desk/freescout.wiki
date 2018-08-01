@@ -1,0 +1,18 @@
+Queued jobs are processed by `schedule:run` cron task. The task runs `queue:work` daemon which processed queued jobs. You can view jobs status under `Manage » System » Jobs`.
+
+If jobs are not being processed:
+
+1) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
+
+```
+ps aux | grep queue
+freescout  5534  0.0  0.0   9540  2292 ?        S    02:01   0:00 sh -c php 'artisan' queue:work --queue='emails' --tries=7 --sleep=3
+freescout  5535  0.0  0.1 284580 34116 ?        S    02:01   0:00 **php artisan queue:work** --queue=emails --tries=7 --sleep=3
+```
+
+2) If daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
+
+3) Clear application cache to remove all jobs mutexes:
+```
+php artisan cache:clear
+```
