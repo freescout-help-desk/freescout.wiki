@@ -2,6 +2,7 @@
    * [Step-by-Step Instruction](#step-by-step-instruction)
    * [Sending Test Emails](#sending-test-emails)
    * [JS Localization and PHP Variables in JS](#js-localization-and-php-variables-in-js)
+   * [Background Jobs](#background-jobs)
    * [Useful Links](#useful-links)
 
 ## General Guidelines
@@ -49,6 +50,10 @@ alert(Vars.sample);
 
 ## Sending Test Emails
 You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
+
+## Background Jobs
+
+FreeScout uses `schedule:run` to process queued jobs. `queue:work` command uses cache mutex which uses cache to prevent process overlapping. If you run `schedule:run` in console and terminate it, the cache mutex will not be removed, so you need to clear cache to remove mutex: `cache:clear`
 
 ## Useful Links
 
