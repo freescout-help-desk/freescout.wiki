@@ -6,6 +6,7 @@
 **Installation**
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
+* [Configuration Options](https://github.com/freescout-helpdesk/freescout/wiki/Configuration-Options)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 * [Sending Methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods)
