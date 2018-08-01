@@ -1,20 +1,21 @@
 Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods).
 
-* [Prerequisites](#prerequisites)
-* [1. Installing Package Dependencies](#1-installing-package-dependencies)
-* [2. Configuring PHP7](#2-configuring-php7)
-* [3. Configuring MySQL](#3-configuring-mysql)
-* [4. Installing the Application](#4-installing-the-application)
-* [5. Configuring the Application Environment](#5-configuring-the-application-environment)
-* [6. Configuring Nginx](#6-configuring-nginx)
-* [7. Restarting Services](#7-restarting-services)
-* [8. Creating Admin User](#8-creating-admin-user)
+* [1. Prerequisites](#1-prerequisites)
+* [2. Installing Package Dependencies](#2-installing-package-dependencies)
+* [3. Configuring PHP7](#3-configuring-php7)
+* [4. Configuring MySQL](#4-configuring-mysql)
+* [5. Installing the Application](#5-installing-the-application)
+* [6. Configuring the Application Environment](#6-configuring-the-application-environment)
+* [7. Configuring Nginx](#7-configuring-nginx)
+* [8. Restarting Services](#8-restarting-services)
+* [9. Creating Admin User](#9-creating-admin-user)
+* [10. Configuring Cron Jobs](#10-configuring-cron-jobs)
 
-## Prerequisites
+## 1. Prerequisites
 
 Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
-## 1. Installing Package Dependencies
+## 2. Installing Package Dependencies
 
 #### Nginx
 
@@ -46,7 +47,7 @@ sudo apt install git
 
 
 
-## 2. Configuring PHP7
+## 3. Configuring PHP7
 
 For FPM we need to fix_pathinfo:
 
@@ -54,7 +55,7 @@ For FPM we need to fix_pathinfo:
 echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
 ```
 
-## 3. Configuring MySQL
+## 4. Configuring MySQL
 
 Log into the MySQL root administrative account:
 
@@ -70,7 +71,7 @@ GRANT ALL ON `freescout`.* TO `freescout`@`127.0.0.1` IDENTIFIED BY "XXX";
 EXIT;
 ```
 
-## 4. Installing the Application
+## 5. Installing the Application
 
 Create the new directory, set permissions (make sure to specify your system user instead of **freescout**) and clone the application using Git:
 
@@ -81,7 +82,7 @@ cd /var/www/html
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
 
-## 5. Configuring the Application Environment
+## 6. Configuring the Application Environment
 
 By default FreeScout comes with a .env.example file. You'll need to rename this file to just .env:
 
@@ -120,7 +121,7 @@ Next, we have to run database migrations, which will populate the newly created 
 php artisan migrate
 ```
 
-## 6. Configuring Nginx
+## 7. Configuring Nginx
 
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
 
@@ -177,7 +178,7 @@ server {
 }
 ```
 
-## 7. Restarting Services
+## 8. Restarting Services
 
 ```
 nginx -t
@@ -185,14 +186,14 @@ service nginx restart
 service php7.0-fpm restart
 ```
 
-## 8. Creating Admin User
+## 9. Creating Admin User
 
 ```
 php artisan freescout:create-user
 ```
 This will guide you through setting up a new user for your FreeScout installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login.
 
-## 9. Configuring Cron Jobs
+## 10. Configuring Cron Jobs
 
 On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
 
