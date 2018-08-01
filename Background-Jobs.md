@@ -12,7 +12,7 @@ freescout  5535  0.0  0.1 284580 34116 ?        S    02:01   0:00 php artisan qu
 
 2) If daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
 
-3) Clear application cache to remove all jobs mutexes:
+3) Clear application cache to kill all `queue:work` daemons and to remove all jobs mutexes:
 ```
 php artisan cache:clear
 ```
