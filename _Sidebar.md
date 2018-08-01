@@ -14,7 +14,7 @@
 
 **Troubleshooting**
 * [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
-* [Background-Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
+* [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
 **Development**
 * [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
