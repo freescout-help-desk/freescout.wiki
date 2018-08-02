@@ -91,11 +91,10 @@ sudo cp /var/www/html/.env.example /var/www/html/.env
 sudo nano /var/www/html/.env
 ```
 
-Make sure to update the `APP_URL` and DB connection settings with the appropriate values:
+Make sure to update settings with the appropriate values:
 ```
+APP_NAME=FreeScout
 APP_URL=https://example.com
-APP_ENV=production
-APP_DEBUG=false
 
 DB_CONNECTION=mysql
 DB_HOST=localhost
@@ -103,6 +102,9 @@ DB_PORT=3306
 DB_DATABASE=freescout
 DB_USERNAME=freescout
 DB_PASSWORD=XXX
+
+# System FreeScout emails will be sent to admin from this email address use PHP's mail() function
+MAIL_FROM_ADDRESS=noreply@example.com
 ```
 
 Set the application key in `.env` file by running:
