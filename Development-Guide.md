@@ -60,6 +60,11 @@ You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and t
 
 FreeScout uses `schedule:run` to process queued jobs. `queue:work` command uses cache mutex which uses cache to prevent process overlapping. If you run `schedule:run` in console and terminate it, the cache mutex will not be removed, so you need to clear cache to remove mutex: `cache:clear`
 
+For testing to process queued jobs in foreground you may change queue driver to `sync` in `.env` file:
+```
+QUEUE_DRIVER=sync
+```
+
 ## Useful Links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
