@@ -1,3 +1,7 @@
+1. Check `fetching emails` errors in `Manage » Logs`.
+1. Check fetchings command logs: `/storage/logs/fetch-emails.log`
+1. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
+
 ## Gmail
 
 * Protocol: IMAP
