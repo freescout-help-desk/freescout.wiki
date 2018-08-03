@@ -10,4 +10,4 @@
 ### Errors
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
 
-Allow less secure apps at https://myaccount.google.com/u/1/lesssecureapps
+Allow Unknown device at https://myaccount.google.com/u/1/device-activity
