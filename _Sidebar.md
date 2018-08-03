@@ -13,6 +13,7 @@
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
 
 **Troubleshooting**
+* [Outgoing Emails](https://github.com/freescout-helpdesk/freescout/wiki/Outgoing-Emails)
 * [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
