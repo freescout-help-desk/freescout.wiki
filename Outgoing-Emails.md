@@ -12,9 +12,3 @@ You may have two issues of two kinds:
     * SMTP: see your SMTP server logs
     * Email Service Provider: see your Email Service Provider's logs
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
-
-## Send email rate limits for webmail providers
-If you are using one of the webmail providers as your mailbox email, the following limitations are applied:
-* **Gmail**: 100-150 emails per day
-* **Yahoo**: 500 recipients per day
-* **Hotmail / Live / Outlook**: 100 emails per day
