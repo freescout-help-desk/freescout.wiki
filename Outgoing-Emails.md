@@ -1,6 +1,6 @@
 You may have two issues of two kinds:
 1) Emails are not sent.
-2) Emails are sent but not delivered to the recipient.
+2) Emails are sent but not delivered to the recipient (in this case see [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
 
 ## If emails are not sent
 
@@ -13,6 +13,8 @@ You may have two issues of two kinds:
     * Email Service Provider: see your Email Service Provider's logs
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
 
-## If emails are sent but not delivered to the recipient
-
-See [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
+## Send email rate limit for webmail providers
+If you are using one of the webmail providers as your mailbox email, the following limitations are applied:
+* Gmail: 100-150 emails per day
+* Yahoo: 500 recipients per day
+* Hotmail / Live / Outlook: 100 emails per day
