@@ -18,6 +18,6 @@
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
 **Development**
-* [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
+* [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
 * [Plugins Development](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development)
