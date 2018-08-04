@@ -1,3 +1,5 @@
+Each mailbox in FreeScout has an email address. This email is set as Sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some limitations on amount of emails sent per day. So it is not recommended to use them as mailbox emails.
+
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via PHP's `mail()` function or sendmail).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
@@ -20,3 +22,8 @@ You are free to use any of the existing email delivery services to send emails f
 * etc.
 
 Just sign up with any of them and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
+
+## Send Email Rate Limits for Webmail Providers
+* **Gmail**: 100-150 emails per day
+* **Yahoo**: 500 recipients per day
+* **Hotmail / Live / Outlook**: 100 emails per day
