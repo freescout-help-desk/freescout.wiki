@@ -13,8 +13,7 @@
 **Configuration & Troubleshooting**
 * [Configuration Options](https://github.com/freescout-helpdesk/freescout/wiki/Configuration-Options)
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
-* [Outgoing Emails](https://github.com/freescout-helpdesk/freescout/wiki/Outgoing-Emails)
-* [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
+* [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
