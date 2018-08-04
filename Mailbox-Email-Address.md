@@ -1,3 +1,0 @@
-Each mailbox in FreeScout has an email address. This email is set as Sender for all outgoing emails sent to customers and support agents. Also FreeScout fetches emails from this email address.
-
-Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](https://github.com/freescout-helpdesk/freescout/wiki/Outgoing-Emails#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day. So it is recommended to send emails from your own server via _PHP's mail() function_, _sendmail_, use your own _SMTP server_ or use one of the [email service providers](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods#email-service-providers) (Mailgun, Sendgrid, etc).
