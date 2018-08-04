@@ -1,5 +1,5 @@
-**Welcome**
-* [About](https://github.com/freescout-helpdesk/freescout/wiki)
+**About**
+* [Home](https://github.com/freescout-helpdesk/freescout/wiki)
 * [Plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins)
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 
