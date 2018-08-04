@@ -8,11 +8,11 @@
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
-* [Sending Methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods)
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
 
 **Configuration & Troubleshooting**
 * [Configuration Options](https://github.com/freescout-helpdesk/freescout/wiki/Configuration-Options)
+* [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
 * [Outgoing Emails](https://github.com/freescout-helpdesk/freescout/wiki/Outgoing-Emails)
 * [Delivery Issues](https://github.com/freescout-helpdesk/freescout/wiki/Delivery-Issues)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
