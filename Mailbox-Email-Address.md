@@ -1,0 +1,1 @@
+Each mailbox in FreeScout has an email address.
