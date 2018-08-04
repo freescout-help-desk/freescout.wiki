@@ -1,4 +1,4 @@
-Each mailbox in FreeScout has an email address. This email is set as sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so it is not recommended to use them as mailbox emails.
+Each mailbox in **FreeScout** has an email address. This email is set as sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so it is not recommended to use them as mailbox emails.
 
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via PHP's `mail()` function or sendmail).
