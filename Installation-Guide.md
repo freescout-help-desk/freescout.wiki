@@ -1,5 +1,3 @@
-Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods).
-
 * [1. Prerequisites](#1-prerequisites)
 * [2. Installing Package Dependencies](#2-installing-package-dependencies)
 * [3. Configuring PHP7](#3-configuring-php7)
@@ -15,7 +13,7 @@ Before you start installation of the **FreeScout** please make sure to read abou
 
 Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
-You will also need an email address which will be used to send outgoing emails and receive emails from customers.
+Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending methods](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods). You will also need a [mailbox email address](https://github.com/freescout-helpdesk/freescout/wiki/Mailbox-Email-Address) which will be used to send outgoing emails and receive emails from customers.
 
 ## 2. Installing Package Dependencies
 
