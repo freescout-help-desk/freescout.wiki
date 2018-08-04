@@ -15,6 +15,8 @@ Before you start installation of the **FreeScout** please make sure to read abou
 
 Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
+You will also need an email address which will be used to send outgoing emails and receive emails from customers.
+
 ## 2. Installing Package Dependencies
 
 #### Nginx
