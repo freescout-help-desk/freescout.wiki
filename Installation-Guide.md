@@ -198,8 +198,8 @@ This will guide you through setting up a new user for your FreeScout installatio
 
 ## 10. Configuring Cron Jobs
 
-On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
-
 ```
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
+
+On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
