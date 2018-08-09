@@ -65,6 +65,11 @@ For testing to process queued jobs in foreground you may change queue driver to 
 QUEUE_DRIVER=sync
 ```
 
+After making changes to the code in order changes to take effect for background jobs you need to clear:
+```
+php artisan cache:clear
+```
+
 ## Useful Links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
