@@ -1,13 +1,14 @@
-* [1. Prerequisites](#1-prerequisites)
-* [2. Installing Package Dependencies](#2-installing-package-dependencies)
-* [3. Configuring PHP7](#3-configuring-php7)
-* [4. Configuring MySQL](#4-configuring-mysql)
-* [5. Installing the Application](#5-installing-the-application)
-* [6. Configuring the Application Environment](#6-configuring-the-application-environment)
-* [7. Configuring Nginx](#7-configuring-nginx)
-* [8. Restarting Services](#8-restarting-services)
-* [9. Creating Admin User](#9-creating-admin-user)
-* [10. Configuring Cron Jobs](#10-configuring-cron-jobs)
+1. [Prerequisites](#1-prerequisites)
+1. [Installing Package Dependencies](#2-installing-package-dependencies)
+1. [Configuring PHP7](#3-configuring-php7)
+1. [Configuring MySQL](#4-configuring-mysql)
+1. [Installing the Application](#5-installing-the-application)
+1. [Configuring the Application Environment](#6-configuring-the-application-environment)
+1. [Configuring Nginx](#7-configuring-nginx)
+1. [Restarting Services](#8-restarting-services)
+1. [Creating Admin User](#9-creating-admin-user)
+1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
+
 
 ## 1. Prerequisites
 
