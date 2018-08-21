@@ -94,8 +94,10 @@ sudo nano /var/www/html/.env
 
 Make sure to update settings with the appropriate values:
 ```
-APP_NAME=FreeScout
 APP_URL=https://example.com
+# Uncomment to set timezone: https://github.com/freescout-helpdesk/freescout/wiki/PHP-Timezones
+# Otherwise default timezone from php.ini will be used.
+#APP_TIMEZONE=
 
 DB_CONNECTION=mysql
 DB_HOST=localhost
