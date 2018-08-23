@@ -203,6 +203,7 @@ Apache virtual host configuration:
   ServerName example.com
   DocumentRoot "/var/www/html/public"
   Options Indexes FollowSymLinks
+  ErrorLog /var/www/html/storage/logs/web-server.log
   <Directory "/var/www/html/public">
     AllowOverride All
     Require all granted
