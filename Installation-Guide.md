@@ -236,6 +236,7 @@ Set up crontab for your system SSH user (in our installation example it is **fre
 
 ```
 crontab -e
+
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
