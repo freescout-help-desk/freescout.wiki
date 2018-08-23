@@ -99,8 +99,8 @@ Make sure to update settings with the appropriate values:
 ```
 APP_URL=https://example.com
 
-# Run the following console command to generate the key (without it application won't start): 
-# php artisan key:generate
+# Run the following console command to generate the key: php artisan key:generate
+# Otherwise application will show the following error: "Whoops, looks like something went wrong"
 APP_KEY=
 
 # Uncomment to set timezone: https://github.com/freescout-helpdesk/freescout/wiki/PHP-Timezones
