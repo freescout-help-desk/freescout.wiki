@@ -129,6 +129,8 @@ php artisan migrate
 
 ## 7. Configuring Nginx
 
+We are installing applications in `/var/www/html/` (application directory). Server web root directory must be `/var/www/html/public`
+
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
 
 ```
