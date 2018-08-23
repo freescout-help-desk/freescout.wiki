@@ -81,7 +81,7 @@ Create the new directory, set permissions (make sure to specify your system user
 
 ```
 mkdir -p /var/www/html
-sudo chown **freescout:freescout** /var/www/html
+sudo chown freescout:freescout /var/www/html
 cd /var/www/html
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
@@ -133,7 +133,7 @@ php artisan migrate
 
 We are installing application in `/var/www/html/` (application directory), so server web root directory must be `/var/www/html/public`.
 
-The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
+The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
 ```
 sudo chgrp -R www-data storage bootstrap/cache
