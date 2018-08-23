@@ -4,7 +4,7 @@
 1. [Configuring MySQL](#4-configuring-mysql)
 1. [Installing the Application](#5-installing-the-application)
 1. [Configuring the Application Environment](#6-configuring-the-application-environment)
-1. [Configuring Nginx](#7-configuring-nginx)
+1. [Configuring Web Server](#7-configuring-web-server)
 1. [Restarting Services](#8-restarting-services)
 1. [Creating Admin User](#9-creating-admin-user)
 1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
@@ -12,7 +12,7 @@
 
 ## 1. Prerequisites
 
-Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
+Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
 Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails). You will also need a mailbox email address which will be used to send outgoing emails and fetch incoming emails, so you need IMAP or POP3 access to this email.
 
@@ -127,7 +127,7 @@ Next, we have to run database migrations, which will populate the newly created 
 php artisan migrate
 ```
 
-## 7. Configuring Nginx
+## 7. Configuring Web Server
 
 We are installing application in `/var/www/html/` (application directory), so server web root directory must be `/var/www/html/public`.
 
@@ -137,6 +137,8 @@ The application directory is owned by our system user, **freescout**, and is rea
 sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
+
+### 7.1 Nginx
 
 Create a new server config file for  by copying over the default file:
 ```
@@ -157,6 +159,8 @@ server {
     index index.php index.html index.htm index.nginx-debian.html;
 
     server_name example.com www.example.com;
+
+    error_log /var/www/html/storage/logs/web-server.log;
 
     location / {
         try_files $uri $uri/ /index.php?$query_string;
@@ -186,11 +190,20 @@ server {
 }
 ```
 
+### 7.2 Apache
+
 ## 8. Restarting Services
 
+Nginx:
 ```
 nginx -t
 service nginx restart
+service php7.0-fpm restart
+```
+
+Apache:
+```
+service apache2 restart
 service php7.0-fpm restart
 ```
 
