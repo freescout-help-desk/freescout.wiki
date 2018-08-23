@@ -246,3 +246,9 @@ On some shared hostings you may need to specify full path to the PHP executable 
 Open and check your FreeScout installation at https://example.com
 
 If you get any errors, check log files in `/var/www/html/storage/logs`
+
+You can also enable debugging to see error messages in your browser by adding the following to `.env` file (don't forget to remove these lines when you finish debugging):
+```
+APP_DEBUG=true
+APP_ENV=local
+```
