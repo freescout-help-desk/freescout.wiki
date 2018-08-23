@@ -194,6 +194,22 @@ server {
 
 ### 7.2 Apache
 
+Make sure that Apache **mod_rewrite** is enabled.
+
+Apache virtual host configuration:
+
+```
+<VirtualHost *:80>
+  ServerName example.com
+  DocumentRoot "/var/www/html/public"
+  Options Indexes FollowSymLinks
+  <Directory "/var/www/html/public">
+    AllowOverride All
+    Require all granted
+  </Directory>
+</VirtualHost>
+```
+
 ## 8. Restarting Services
 
 Nginx:
