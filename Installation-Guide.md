@@ -8,7 +8,7 @@
 1. [Restarting Services](#8-restarting-services)
 1. [Creating Admin User](#9-creating-admin-user)
 1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
-
+1. [Checking Installation](#11-checking-installation)
 
 ## 1. Prerequisites
 
@@ -129,7 +129,7 @@ php artisan migrate
 
 ## 7. Configuring Nginx
 
-We are installing applications in `/var/www/html/` (application directory). Server web root directory must be `/var/www/html/public`
+We are installing application in `/var/www/html/` (application directory), so server web root directory must be `/var/www/html/public`.
 
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to www-data:
 
@@ -208,3 +208,9 @@ This will guide you through setting up a new user for your FreeScout installatio
 ```
 
 On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
+
+## 11. Checking Installation
+
+Open and check your FreeScout installation at https://example.com
+
+If you get any errors, check log files in `/var/www/html/storage/logs`
