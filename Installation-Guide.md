@@ -155,8 +155,6 @@ server {
     listen 80;
     listen [::]:80;
 
-    . . .
-
     root /var/www/html/public;
     index index.php index.html index.htm index.nginx-debian.html;
 
