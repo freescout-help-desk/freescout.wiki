@@ -11,7 +11,6 @@
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
 
 **Configuration & Troubleshooting**
-* [Configuration Options](https://github.com/freescout-helpdesk/freescout/wiki/Configuration-Options)
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
 * [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
