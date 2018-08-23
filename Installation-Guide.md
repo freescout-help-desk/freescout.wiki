@@ -98,6 +98,11 @@ sudo nano /var/www/html/.env
 Make sure to update settings with the appropriate values:
 ```
 APP_URL=https://example.com
+
+# Run the following console command to generate the key (without it application won't start): 
+# php artisan key:generate
+APP_KEY=
+
 # Uncomment to set timezone: https://github.com/freescout-helpdesk/freescout/wiki/PHP-Timezones
 # Otherwise default timezone from php.ini will be used.
 #APP_TIMEZONE=
@@ -109,7 +114,7 @@ DB_DATABASE=freescout
 DB_USERNAME=freescout
 DB_PASSWORD=XXX
 
-# System FreeScout emails will be sent to admin from this email address use PHP's mail() function
+# System FreeScout emails will be sent to admin from this email address using PHP's mail() function
 MAIL_FROM_ADDRESS=noreply@example.com
 ```
 
