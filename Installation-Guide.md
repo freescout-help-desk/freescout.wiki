@@ -186,7 +186,6 @@ server {
     location ~ /\. {
         deny  all;
     }
-    . . .
 }
 ```
 
