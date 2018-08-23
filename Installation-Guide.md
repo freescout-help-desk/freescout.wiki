@@ -33,7 +33,7 @@ sudo apt install nginx
 Install PHP7.1 in FPM mode and all required extensions.
 
 ```
-sudo apt install php7.0 php7.0-mysqli php7.0-fpm php7.0-mbstring php7.0-xml php7.0-imap php7.0-mcrypt php7.0-json
+sudo apt install php7.0 php7.0-mysqli php7.0-fpm php7.0-mbstring php7.0-xml php7.0-imap php7.0-json
 ```
 Make sure that extensions are also enabled in console version by running: `php -m`
 
