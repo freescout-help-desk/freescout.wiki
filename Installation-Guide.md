@@ -5,8 +5,8 @@
 1. [Installing the Application](#5-installing-the-application)
 1. [Configuring the Application Environment](#6-configuring-the-application-environment)
 1. [Configuring Web Server](#7-configuring-web-server)
-    1. [Nginx](#7.i-nginx) 
-    1. [Apache](#7.ii-apache) 
+    1. [Nginx](#71-nginx) 
+    1. [Apache](#72-apache) 
 1. [Restarting Services](#8-restarting-services)
 1. [Creating Admin User](#9-creating-admin-user)
 1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
@@ -140,7 +140,7 @@ sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
-### 7.i Nginx
+### 7.1 Nginx
 
 Create a new server config file for  by copying over the default file:
 ```
@@ -192,7 +192,7 @@ server {
 }
 ```
 
-### 7.ii Apache
+### 7.2 Apache
 
 ## 8. Restarting Services
 
