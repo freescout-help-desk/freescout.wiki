@@ -11,6 +11,7 @@
 1. [Creating Admin User](#9-creating-admin-user)
 1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
 1. [Checking Installation](#11-checking-installation)
+1. [Configuring Application](#12-configuring-application)
 
 ## 1. Prerequisites
 
@@ -259,3 +260,7 @@ You can also enable debugging to see error messages in your browser by adding th
 ```
 APP_DEBUG=true
 ```
+
+## 12. Configuring Application
+
+Go to `Manage » Settings » Mail Settings` and configure mail settings for sending system notifications to admin and invitation emails to users.
