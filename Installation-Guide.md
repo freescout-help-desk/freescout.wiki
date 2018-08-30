@@ -114,9 +114,6 @@ DB_PORT=3306
 DB_DATABASE=freescout
 DB_USERNAME=freescout
 DB_PASSWORD=XXX
-
-# System FreeScout emails will be sent to admin from this email address using PHP's mail() function
-MAIL_FROM_ADDRESS=noreply@example.com
 ```
 
 Set the application key in `.env` file by running:
