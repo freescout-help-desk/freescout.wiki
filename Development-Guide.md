@@ -18,7 +18,7 @@
   * Always specify length for strings in migrations.
   * Node.js is not used at all.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
-  * Class for miscellaneous function: App\Helpers\Misc
+  * Class for miscellaneous functions: App\Misc\Helper
   * In `composer.json` make sure to specify only exact versions of packages (example: 1.0.2)
   * `/vendor` directory is committed to make installation process super easy (read more <a href="https://www.codeenigma.com/build/blog/do-you-really-need-composer-production">here</a> and <a href="https://getcomposer.org/doc/faqs/should-i-commit-the-dependencies-in-my-vendor-directory.md">here</a>).
   * Do not use `--no-dev` flag when running `composer update`, all packages including dev packages must be always present and committed.
