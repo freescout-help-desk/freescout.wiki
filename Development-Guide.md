@@ -15,7 +15,7 @@
   * All strings must be translatable.
   * Design must be mobile friendly.
   * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
-  * User only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
+  * Use only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
   * Always specify length for strings in migrations.
   * Node.js is not used at all.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
