@@ -3,6 +3,7 @@
    * [Sending Test Emails](#sending-test-emails)
    * [JS Localization and PHP Variables in JS](#js-localization-and-php-variables-in-js)
    * [Background Jobs](#background-jobs)
+   * [Real-Time Notifications](#real-time-notifications)
    * [Useful Links](#useful-links)
 
 ## General Guidelines
@@ -71,6 +72,16 @@ After making changes to the code in order changes to take effect for background 
 ```
 php artisan cache:clear
 ```
+
+## Real-Time Notifications
+
+Modified version of https://github.com/leemason/polycast is used transfer notifications to JavaScript in real time:
+
+1. `App\Subscription` creates BroadcastNotification notifications using `Notification::sendNow`
+1. BroadcastNotification via custom channel RealtimeBroadcastChannel fires RealtimeBroadcastNotificationCreated broadcastable event.
+1. RealtimeBroadcastNotificationCreated event is being processed immediately and `PolycastBroadcaster->broadcast()` method is executed.
+1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
+1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as push browser notification.
 
 ## Useful Links
 
