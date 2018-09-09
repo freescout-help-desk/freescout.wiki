@@ -8,7 +8,7 @@
 
 ## General Guidelines
 
-  * Feel free to impelement and push any **HelpScout** functionality which is not implemented yet, also see [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
+  * Feel free to impelement and push any functionality which is not implemented yet, also see [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
   * Please stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides all the HelpScout features out of the box plus several [most needed extra features](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/#ideas/popular). Additional features are added by developing [plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development) for FreeScout.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
