@@ -19,6 +19,8 @@ Prerequisites required to run FreeScout are listed [here](https://github.com/fre
 
 Before you start installation of the **FreeScout** please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) and [blacklists check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check) and learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails). You will also need a mailbox email address which will be used to send outgoing emails and fetch incoming emails, so you need IMAP or POP3 access to this email.
 
+Keep in mind that for the browser **push notifications** to work, **HTTPS** protocol is required.
+
 ## 2. Installing Package Dependencies
 
 #### Nginx
