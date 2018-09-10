@@ -81,7 +81,7 @@ Modified version of https://github.com/leemason/polycast is used transfer notifi
 1. BroadcastNotification via custom channel RealtimeBroadcastChannel fires RealtimeBroadcastNotificationCreated broadcastable event.
 1. RealtimeBroadcastNotificationCreated event is being processed immediately and `PolycastBroadcaster->broadcast()` method is executed.
 1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
-1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as push browser notification.
+1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as browser push notification.
 
 ## Useful Links
 
