@@ -21,6 +21,8 @@ Before you start installation of the **FreeScout** please make sure to read abou
 
 Keep in mind that for the browser **push notifications** to work, **HTTPS** protocol is required.
 
+<img src="https://freescout-helpdesk.github.io/img/screenshots/push.png" width="362" height="82" />
+
 ## 2. Installing Package Dependencies
 
 #### Nginx
