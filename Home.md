@@ -7,7 +7,8 @@
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 
-## Support Project
+
+***
 
 You can support project by leaving a feedback at:
 * [Product Hunt](https://www.producthunt.com/posts/freescout)
