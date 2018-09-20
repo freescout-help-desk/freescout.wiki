@@ -1,6 +1,14 @@
 **FreeScout** is the first free self-hosted Help Scout alternative.
 
+## Table of Contents
+
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
+
+## Support Project
+
+You can support project by leaving a feedback at:
+* [Product Hunt](https://www.producthunt.com/posts/freescout)
+* [AlternativeTo](https://alternativeto.net/software/freescout/)
