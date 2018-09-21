@@ -91,6 +91,13 @@ cd /var/www/html
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
 
+This will install the app from `dist` branch with all the composer dependencies included. If you are planning to use composer and **contribute to the project**, run also the following commands:
+
+```
+git pull origin master
+git checkout master
+```
+
 ## 6. Configuring the Application Environment
 
 By default FreeScout comes with a .env.example file. You'll need to rename this file to just .env:
