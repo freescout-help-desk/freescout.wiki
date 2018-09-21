@@ -26,6 +26,11 @@
   * DB query caching is implemented using Watson\Rememberable trait. It uses `array` as a cache driver, i.e. queries are cached in memory for each request.
   * Polycast JS script regularly sends ajax requests, which you can see in Laravel debugbar. To stop these requests you can type `poly.disconnect();` in the browser console.
 
+## GitHub Workflow
+
+1. **dist** branch is set the default branch that people see when they visit project's Github page and download a ready to go build. `/vendor` directory is committed in this branch. 
+2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
+
 ## Step-by-Step Instruction
 
 1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
