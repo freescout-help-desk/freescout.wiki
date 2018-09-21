@@ -28,7 +28,8 @@
 
 ## Step-by-Step Instruction
 
-1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application.
+1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
+1. Run `composer install`
 1. Run the following command to populate test data into your database: `php artisan db:seed`
 1. Enable debugging via `.env` file:
 ```
@@ -37,10 +38,10 @@ APP_DEBUG=true
 ```
 4. Make sure that the feature you are going to develop is not being currently developed by someone else by checking [Tasks](https://github.com/freescout-helpdesk/freescout/projects/1) (`In progress`).
 1. Comment on the current task or create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature. Make sure to assign `contributing` label to the issue.
-1. [Fork](https://help.github.com/articles/fork-a-repo/) the project.
+1. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
 1. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
 1. Write or adapt tests as needed.
-1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/).
+1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
 
 ## JS Localization and PHP Variables in JS
 
