@@ -2,10 +2,11 @@
    * [GitHub Workflow](#github-workflow)
    * [Step-by-Step Instruction](#step-by-step-instruction)
    * [Sending Test Emails](#sending-test-emails)
-   * [JS Localization and PHP Variables in JS](#js-localization-and-php-variables-in-js)
-   * [Background Jobs](#background-jobs)
-   * [Real-Time Notifications](#real-time-notifications)
-   * [Useful Links](#useful-links)
+   * [Information for Developers](#information-for-developers)
+	   * [JS localization and PHP variables in JS](#js-localization-and-php-variables-in-js)
+	   * [Background jobs](#background-jobs)
+	   * [Real-time notifications](#real-time-notifications)
+	   * [Useful links](#useful-links)
 
 ## General Guidelines
 
@@ -20,7 +21,7 @@
   * Always specify length for strings in migrations.
   * Node.js is not used at all.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
-  * Class for miscellaneous functions: App\Misc\Helper
+  * Class for miscellaneous functions - `App\Misc\Helper`, available via `\Helper` alias.
   * In `composer.json` make sure to specify only exact versions of packages (example: 1.0.2)
   * DB query caching is implemented using Watson\Rememberable trait. It uses `array` as a cache driver, i.e. queries are cached in memory for each request.
   * Polycast JS script regularly sends ajax requests, which you can see in Laravel debugbar. To stop these requests you can type `poly.disconnect();` in the browser console.
@@ -47,7 +48,9 @@ APP_DEBUG=true
 1. Write or adapt tests as needed.
 1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
 
-## JS Localization and PHP Variables in JS
+## Information for Developers
+
+### JS localization and PHP variables in JS
 
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:build`
@@ -62,10 +65,10 @@ Retrieving variables in JS:
 alert(Vars.sample);
 ```
 
-## Sending Test Emails
+### Sending test emails
 You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and the SMTP as sending method to send email messages to a ["dummy" mailbox](https://mailtrap.io/inboxes) where you may view them in a true email client. 
 
-## Background Jobs
+### Background jobs
 
 FreeScout uses `schedule:run` to process queued jobs. `queue:work` command uses cache mutex which uses cache to prevent process overlapping. If you run `schedule:run` in console and terminate it, the cache mutex will not be removed, so you need to clear cache to remove mutex: `cache:clear`
 
@@ -79,7 +82,7 @@ After making changes to the code in order changes to take effect for background 
 php artisan cache:clear
 ```
 
-## Real-Time Notifications
+### Real-time notifications
 
 Modified version of https://github.com/leemason/polycast is used transfer notifications to JavaScript in real time:
 
@@ -89,7 +92,7 @@ Modified version of https://github.com/leemason/polycast is used transfer notifi
 1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
 1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as browser push notification.
 
-## Useful Links
+### Useful links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
 * [Bootstrap 3.3.7](https://getbootstrap.com/docs/3.3/)
