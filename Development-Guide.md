@@ -1,4 +1,5 @@
    * [General Guidelines](#general-guidelines)
+   * [GitHub Workflow](#github-workflow)
    * [Step-by-Step Instruction](#step-by-step-instruction)
    * [Sending Test Emails](#sending-test-emails)
    * [JS Localization and PHP Variables in JS](#js-localization-and-php-variables-in-js)
@@ -21,8 +22,6 @@
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
   * Class for miscellaneous functions: App\Misc\Helper
   * In `composer.json` make sure to specify only exact versions of packages (example: 1.0.2)
-  * `/vendor` directory is committed to make installation process super easy (read more <a href="https://www.codeenigma.com/build/blog/do-you-really-need-composer-production">here</a> and <a href="https://getcomposer.org/doc/faqs/should-i-commit-the-dependencies-in-my-vendor-directory.md">here</a>).
-  * Do not use `--no-dev` flag when running `composer update`, all packages including dev packages must be always present and committed.
   * DB query caching is implemented using Watson\Rememberable trait. It uses `array` as a cache driver, i.e. queries are cached in memory for each request.
   * Polycast JS script regularly sends ajax requests, which you can see in Laravel debugbar. To stop these requests you can type `poly.disconnect();` in the browser console.
 
