@@ -21,6 +21,7 @@
   * Always specify length for strings in migrations.
   * Node.js is not used at all.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
+  * Scripts and styles must be included using `Minify::stylesheet` or `Minify::javascript`, as in .htaccess browser caching is enabled in `css` and `js` folders.
   * Class for miscellaneous functions - `App\Misc\Helper`, available via `\Helper` alias.
   * In `composer.json` make sure to specify only exact versions of packages (example: 1.0.2)
   * DB query caching is implemented using Watson\Rememberable trait. It uses `array` as a cache driver, i.e. queries are cached in memory for each request.
