@@ -42,4 +42,4 @@ If you need to add some action/filter to the application to use in your module, 
 
 ## Module Composer Dependencies
 
-No composer dependencies (`require` or `require-dev`) in modules is allowed, as eventually it will lead to requirements conflicts between different plugins and end user will have to deal with this, this is the last thing we want for the end user.
+Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually it will lead to requirements conflicts between different plugins and end user will have to deal with this, this is the last thing we want for the end user.
