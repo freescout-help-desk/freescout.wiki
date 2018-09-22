@@ -42,5 +42,8 @@ If you need to add some action/filter to the application to use in your module, 
 
 ## Module Assets
 
+## Module Composer Dependencies
+
+Composer dependencies (require or require-dev) are not allowed in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
 
 
