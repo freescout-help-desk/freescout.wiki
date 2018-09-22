@@ -12,6 +12,8 @@ Modules allow to extend application's core functionality (just like WordPress pl
 * Module can store it's settings using `\Option:get()` and `\Option::set()`.
 * Module options **must be prefixed** with the lowercased module name (for example, `work_shop.photo_max_width`)
 
+## Module Assets
+
 ## Module Composer Dependencies
 
 No composer dependencies (`require` or `require-dev`) in modules is allowed, as eventually it will lead to requirements conflicts between different plugins and end user will have to deal with this, this is the last thing we want for the end user.
