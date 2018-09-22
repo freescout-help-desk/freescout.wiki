@@ -20,4 +20,4 @@
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
-* [Plugins Development](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins-Development)
+* [Modules Development](https://github.com/freescout-helpdesk/freescout/wiki/FresScout-Modules-Development)
