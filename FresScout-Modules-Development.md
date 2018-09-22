@@ -7,11 +7,12 @@ Modules allow to extend application's core functionality (just like WordPress pl
 
 ## Sample Module
 
-Sample FreeScout modules is available [here](https://github.com/AsgardCms/Blog).
+Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 
 ## Development Guidelines
 
-* Module name must be in a singular form (for example, `TelegramNotification`)
+* Module name must be in a singular form (for example, `TelegramNotification`).
+* Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
 
 ## Module Settings
 
@@ -43,6 +44,3 @@ If you need to add some action/filter to the application to use in your module, 
 
 
 
-## Module Composer Dependencies
-
-Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually it will lead to requirements conflicts between different plugins and end user will have to deal with this, this is the last thing we want for the end user.
