@@ -3,7 +3,6 @@ Modules allow to extend application functionality (just like WordPress plugins).
 ## Documentation
 
 * [Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v2/introduction)
-* [Creating a module](https://nwidart.com/laravel-modules/v2/basic-usage/creating-a-module)
 
 ## Sample Module
 
@@ -24,12 +23,13 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 php artisan module:make SampleModule
 ```
 
-2. Set parameters in `module.json`:
+2. Change parameters in `module.json`:
 ```
     "name": "Sample Module",
     "alias": "SampleModule",
     "description": "Sample module which displays a text in the dashboard",
 ```
+You can set any name as you wish. `alias` parameter will be automatically converted to lowercase, you need to change it back to Studly case (`SampleModule`).
 
 3. Develop your module.
 
