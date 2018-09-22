@@ -9,7 +9,7 @@ Modules allow to extend application's core functionality (just like WordPress pl
 ## Module Settings
 
 * Module name must be in a singular form (for example, `WorkShop`)
-* Modules can store their settings using `\Option:get()` and `\Option::set()`.
+* Module can store it's settings using `\Option:get()` and `\Option::set()`.
 * Module options **must be prefixed** with the lowercased module name (for example, `work_shop.photo_max_width`)
 
 ## Module Composer Dependencies
