@@ -31,6 +31,13 @@ php artisan module:make SampleModule
     "description": "Sample module which displays a text in the dashboard",
 ```
 
+3. Develop your module.
+
+4. Run the following console command to create public symlinks and migrate DB:
+```
+php artisan freescout:install-module
+```
+
 ## Module Settings
 
 Default module settings can be set in module's `Config/config.php`:
