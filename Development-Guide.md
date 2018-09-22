@@ -72,12 +72,12 @@ alert(Vars.sample);
 ### Routes in JavaScript
 
 In order to have access to the route in JS, add `laroute => true` to the route:
-```
-Route::get('/conversation/{id}', ['uses' => 'ConversationsController@view', 'laroute' => true])->name('conversations.view');
-```
+
+`Route::get('/conversation/{id}', ['uses' => 'ConversationsController@view', 'laroute' => true])->name('conversations.view');`
+
 Usage in JS:
 ```
-    Lang.get('conversations.view', { id: 7' });
+Lang.get('conversations.view', { id: 7' });
 ```
 
 ### Sending test emails
