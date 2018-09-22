@@ -1,6 +1,8 @@
 ## Available Modules
 * Coming soon
 
+If you want to add your module to the list, please create an [issue](https://github.com/freescout-helpdesk/freescout/issues).
+
 ## Installing Modules
 
 1. Unpack module into `/Modules` folder.
