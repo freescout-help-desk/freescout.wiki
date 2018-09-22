@@ -2,9 +2,12 @@ Modules allow to extend application's core functionality (just like WordPress pl
 
 ## Documentation
 
-* [Documentation](https://nwidart.com/laravel-modules/v3/introduction)
+* [Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v3/introduction)
 * [Creating a module](https://nwidart.com/laravel-modules/v3/basic-usage/creating-a-module)
-* [Sample module](https://github.com/AsgardCms/Blog)
+
+## Sample Module
+
+Sample FreeScout modules is available [here](https://github.com/AsgardCms/Blog).
 
 ## Development Guidelines
 
