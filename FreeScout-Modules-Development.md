@@ -70,7 +70,22 @@ Modules interact with the application via **actions & filters** ([read more](htt
 
 If you need to add some action/filter to the application to use in your module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
 
-## Module Assets
+## Public Assets
+
+Module's public files can be added to the application in the module's service provider:
+```
+// Add module's css file to the application layout
+\Eventy::addFilter('stylesheets', function($value) {
+	array_push($value, '/modules/'.SAMPLE_MODULE.'/css/style.css');
+	return $value;
+}, 20, 1);
+
+// Add module's JS file to the application layout
+\Eventy::addFilter('javascripts', function($value) {
+	array_push($value, '/modules/'.SAMPLE_MODULE.'/js/main.js');
+	return $value;
+}, 20, 1);
+```
 
 ## Module Composer Dependencies
 
