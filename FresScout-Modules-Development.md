@@ -12,6 +12,13 @@ Modules allow to extend application's core functionality (just like WordPress pl
 
 ## Module Settings
 
+Default module settings can be set in module's `Config/config.php`:
+```
+return [
+    'title_max_length' => '190'
+];
+```
+
 Get single module option:
 ```
 \Module::getOption('telegramnotification', 'title_max_length')
