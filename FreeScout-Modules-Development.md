@@ -17,6 +17,20 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 * To search modules in FreeScout use only `\Module::findByAlias('alias')` function, as other functions like `Module::find('Name')` as searching modules by `name` which may change.
 * Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
 
+## Step-by-Step Instruction
+
+1. Generate module files in /Modules folder:
+```
+php artisan module:make SampleModule
+```
+
+2. Set parameters in `module.json`:
+```
+    "name": "Sample Module",
+    "alias": "SampleModule",
+    "description": "Sample module which displays a text in the dashboard",
+```
+
 ## Module Settings
 
 Default module settings can be set in module's `Config/config.php`:
