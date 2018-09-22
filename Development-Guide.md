@@ -6,6 +6,7 @@
   * [Sending test emails](#sending-test-emails)
   * [Background jobs](#background-jobs)
   * [Real-time notifications](#real-time-notifications)
+  * [Action and Filters](#action-and-filters)
   * [Useful links](#useful-links)
 
 ## General Guidelines
