@@ -96,11 +96,11 @@ Modified version of https://github.com/leemason/polycast is used transfer notifi
 
 ### Action and Filters
 
-Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via [Eventy](https://github.com/tormjens/eventy)
+Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy. Documentation is available [here](https://github.com/tormjens/eventy).
 
-Actions are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up.
+**Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up.
 
-Filters are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too.
+**Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too.
 
 ### Useful links
 
