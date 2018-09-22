@@ -1,6 +1,6 @@
 **About**
 * [Home](https://github.com/freescout-helpdesk/freescout/wiki)
-* [Plugins](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Plugins)
+* [Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules)
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 
 **Installation**
