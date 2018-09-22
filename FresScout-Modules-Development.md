@@ -30,6 +30,10 @@ Save module option:
 \Module::setOption('telegramnotification', 'title_max_length', 255);
 ```
 
+## Actions and Filters
+
+https://github.com/tormjens/eventy
+
 ## Module Assets
 
 
