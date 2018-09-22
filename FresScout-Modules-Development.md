@@ -6,11 +6,22 @@ Modules allow to extend application's core functionality (just like WordPress pl
 * [Creating a module](https://nwidart.com/laravel-modules/v3/basic-usage/creating-a-module)
 * [Sample module](https://github.com/AsgardCms/Blog)
 
+## Development Guidelines
+
+* Module name must be in a singular form (for example, `TelegramNotification`)
+
 ## Module Settings
 
-* Module name must be in a singular form (for example, `WorkShop`)
-* Module can store it's settings using `\Option:get()` and `\Option::set()`.
-* Module options **must be prefixed** with the lowercased module name (for example, `work_shop.photo_max_width`)
+Get single module option:
+```
+\Module::getOption('telegramnotification', 'max_title_length')
+```
+_where the first argument is the module's alias from `module.json`, the second - option name._
+
+Save module option:
+```
+\Module::setOption('telegramnotification', 'max_title_length', 255);
+```
 
 ## Module Assets
 
