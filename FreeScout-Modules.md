@@ -11,7 +11,7 @@ If you want to add your module to the list, please create an [issue](https://git
 
 2. Run the following console command:
 ```
-php artisan freescout:install-module
+php artisan freescout:module-install
 ```
 
 ## Developing Modules
