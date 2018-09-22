@@ -9,12 +9,9 @@ If you want to add your module to the list, please create an [issue](https://git
 
 2. Go to `Manage » Modules` and enable the module.
 
-2. Run the following console commands:
+2. Run the following console command:
 ```
-php artisan cache:clear
-php artisan config:cache
-php artisan migrate
-php artisan queue:restart
+php artisan freescout:install-module
 ```
 
 ## Developing Modules
