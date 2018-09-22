@@ -2,7 +2,7 @@ Modules allow to extend application functionality (just like WordPress plugins).
 
 ## Documentation
 
-* [Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v2/introduction)
+[Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v2/introduction)
 
 ## Sample Module
 
@@ -12,7 +12,7 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 
 * Module folder name must be in a singular form (for example, `TelegramNotification`), it never changes and must be unique.
 * Module `name` in module.json can be any text, it can be changed in future, no quotes allowed.
-* Module `alias` in module.json is the identifier of the module, it must be equal to the module folder name, it never changes and must be unique, no spaces allowed.
+* Module `alias` in module.json is the identifier of the module, it must be equal to the module folder name, lowercase, it never changes and must be unique, no spaces allowed.
 * To search modules in FreeScout use only `\Module::findByAlias('ModulAlias')` function, as other functions like `Module::find('Name')` as searching modules by `name` which may change.
 * Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
 
@@ -22,18 +22,24 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 ```
 php artisan module:make SampleModule
 ```
+where `SampleModule` will be the name of the module folder and alias.
 
 2. Change parameters in `module.json`:
 ```
     "name": "Sample Module",
-    "alias": "SampleModule",
+    "alias": "samplemodule",
     "description": "Sample module which displays a text in the dashboard",
 ```
-You can set any name as you wish. `alias` parameter will be automatically converted to lowercase, you need to change it back to Studly case (`SampleModule`).
+You can set any name as you wish.
 
-3. Develop your module.
+3. In generated server provide create a constant containing the alias of your module to use it in your module:
+```
+define('SAMPLE_MODULE', 'samplemodule');
+```
 
-4. Run the following console command to create public symlinks and migrate DB:
+4. Develop the module.
+
+5. Run the following console command to create public symlinks and migrate DB:
 ```
 php artisan freescout:install-module
 ```
