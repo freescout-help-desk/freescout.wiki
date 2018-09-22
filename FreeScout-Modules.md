@@ -18,4 +18,4 @@ php artisan queue:restart
 ```
 
 ## Developing Modules
-[FreeScout Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules-Development)
+[Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules-Development)
