@@ -14,13 +14,13 @@ Modules allow to extend application's core functionality (just like WordPress pl
 
 Get single module option:
 ```
-\Module::getOption('telegramnotification', 'max_title_length')
+\Module::getOption('telegramnotification', 'title_max_length')
 ```
 _where the first argument is the module's alias from `module.json`, the second - option name._
 
 Save module option:
 ```
-\Module::setOption('telegramnotification', 'max_title_length', 255);
+\Module::setOption('telegramnotification', 'title_max_length', 255);
 ```
 
 ## Module Assets
