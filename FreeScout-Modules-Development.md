@@ -70,7 +70,7 @@ Modules interact with the application via **actions & filters** ([read more](htt
 
 If you need to add some action/filter to the application to use in your module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
 
-### JavaScript localization and PHP variables
+## JavaScript localization and PHP variables
 
 1. Add strings or variables to `/Resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:module-build`
