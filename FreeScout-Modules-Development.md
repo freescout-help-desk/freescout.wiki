@@ -1,9 +1,9 @@
-Modules allow to extend application's core functionality (just like WordPress plugins). Modules are developed using [Laravel-Modules](https://github.com/nWidart/laravel-modules) package.
+Modules allow to extend application's core functionality (just like WordPress plugins). Modules are developed using [Laravel-Modules v2](https://github.com/nWidart/laravel-modules) package.
 
 ## Documentation
 
-* [Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v3/introduction)
-* [Creating a module](https://nwidart.com/laravel-modules/v3/basic-usage/creating-a-module)
+* [Laravel-Modules Documentation](https://nwidart.com/laravel-modules/v2/introduction)
+* [Creating a module](https://nwidart.com/laravel-modules/v2/basic-usage/creating-a-module)
 
 ## Sample Module
 
