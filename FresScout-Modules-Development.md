@@ -34,7 +34,7 @@ Save module option:
 
 Modules interact with the application via **actions & filters** ([read more](https://github.com/tormjens/eventy)).
 
-If you need to have some action/filter for you module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
+If you need to add some action/filter to the application to use in your module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
 
 ## Module Assets
 
