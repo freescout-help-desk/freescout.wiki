@@ -11,7 +11,10 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 
 ## Development Guidelines
 
-* Module name must be in a singular form (for example, `TelegramNotification`).
+* Module folder name must be in a singular form (for example, `TelegramNotification`).
+* Module `name` in module.json can be any text.
+* Module `alias` in module.json is the identifier of the module, it never changes and must be unique lowercase string.
+* To search modules in FreeScout use only `\Module::findByAlias('alias')` function, as other functions like `Module::find('Name')` as searching modules by `name` which may change.
 * Composer dependencies (`require` or `require-dev`) are **not allowed** in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
 
 ## Module Settings
