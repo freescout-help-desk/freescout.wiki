@@ -8,7 +8,7 @@ Modules allow to extend application functionality (just like WordPress plugins).
 
 Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 
-## Development Guidelines
+## Module Naming
 
 * Module folder name must be in a singular form (for example, `TelegramNotification`), it never changes and must be unique.
 * Module `name` in module.json can be any text, it can be changed in future, no quotes allowed.
@@ -28,8 +28,9 @@ where `SampleModule` will be the name of the module folder and alias.
     "name": "Sample Module",
     "alias": "samplemodule",
     "description": "Sample module which displays a text in the dashboard",
+    "version": "1.0.0",
 ```
-You can set any name as you wish.
+You can set any name as you wish. `version` parameter need to be added manually.
 
 3. In generated server provide create a constant containing the alias of your module to use it in your module:
 ```
