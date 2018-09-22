@@ -3,6 +3,7 @@
 * [Step-by-Step Instruction](#step-by-step-instruction)
 * [Information for Developers](#information-for-developers)
   * [JS localization and PHP variables in JS](#js-localization-and-php-variables-in-js)
+  * [Routes in JavaScript](#routes-in-javascript)
   * [Sending test emails](#sending-test-emails)
   * [Background jobs](#background-jobs)
   * [Real-time notifications](#real-time-notifications)
@@ -66,6 +67,17 @@ Lang.get('messages.ajax_error', { name: 'Joe' });
 Retrieving variables in JS:
 ```
 alert(Vars.sample);
+```
+
+### Routes in JavaScript
+
+In order to have access to the route in JS, add `laroute => true` to the route:
+```
+Route::get('/conversation/{id}', ['uses' => 'ConversationsController@view', 'laroute' => true])->name('conversations.view');
+```
+Usage in JS:
+```
+    Lang.get('conversations.view', { id: 7' });
 ```
 
 ### Sending test emails
