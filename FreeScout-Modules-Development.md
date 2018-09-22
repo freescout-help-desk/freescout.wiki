@@ -54,13 +54,13 @@ return [
 
 Get single module option:
 ```
-\Module::getOption('telegramnotification', 'title_max_length')
+\Module::getOption(SAMPLE_MODULE', 'title_max_length')
 ```
 _where the first argument is the module's alias from `module.json`, the second - option name._
 
 Save module option:
 ```
-\Module::setOption('telegramnotification', 'title_max_length', 255);
+\Module::setOption(SAMPLE_MODULE', 'title_max_length', 255);
 ```
 
 ## Actions and Filters
