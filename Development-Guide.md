@@ -6,7 +6,7 @@
   * [Sending test emails](#sending-test-emails)
   * [Background jobs](#background-jobs)
   * [Real-time notifications](#real-time-notifications)
-  * [Action and Filters](#action-and-filters)
+  * [Actions and Filters](#action-and-filters)
   * [Useful links](#useful-links)
 
 ## General Guidelines
@@ -95,9 +95,9 @@ Modified version of https://github.com/leemason/polycast is used transfer notifi
 1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
 1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as browser push notification.
 
-### Action and Filters
+### Actions and Filters
 
-Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy. Documentation is available [here](https://github.com/tormjens/eventy).
+Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)).
 
 **Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up.
 
