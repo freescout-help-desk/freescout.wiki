@@ -75,7 +75,7 @@ In order to have access to the route in JS, add `laroute => true` to the route:
 
 `Route::get('/conversation/{id}', ['uses' => 'ConversationsController@view', 'laroute' => true])->name('conversations.view');`
 
-Usage in JS:
+Using in JS:
 ```
 laroute.route('conversations.view', { id: 7' });
 ```
