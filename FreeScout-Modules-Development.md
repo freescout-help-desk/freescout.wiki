@@ -11,8 +11,8 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 ## Module Naming
 
 * Module folder name must be in a singular form (for example, `TelegramNotification`), it never changes and must be unique.
-* Module `name` in module.json can be any text, it can be changed in future, no quotes allowed.
 * Module `alias` in module.json is the identifier of the module, it must be equal to the module folder name, lowercase, it never changes and must be unique, no spaces allowed.
+* Module `name` in module.json can be any text, it can be changed in future, no quotes allowed.
 * To search modules in FreeScout use only `\Module::findByAlias('modulealias')` function, as other functions like `Module::find('Name')` are searching modules by `name` which may change.
 
 ## Step-by-Step Instruction
