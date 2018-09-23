@@ -21,7 +21,7 @@ Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
 ```
 php artisan module:make SampleModule
 ```
-where `SampleModule` will be the name of the module folder and alias.
+where `SampleModule` will be the name of the module folder and module's alias.
 
 2. Change parameters in `module.json`:
 ```
