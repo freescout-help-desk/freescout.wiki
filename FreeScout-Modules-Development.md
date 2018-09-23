@@ -89,9 +89,11 @@ alert(Vars.hello_world);
 
 In order to have access to the route in JS, add `laroute => true` to the route:
 
-`Route::group(['middleware' => 'web', 'prefix' => 'samplemodule', 'namespace' => 'Modules\SampleModule\Http\Controllers'], function() {
+```
+Route::group(['middleware' => 'web', 'prefix' => 'samplemodule', 'namespace' => 'Modules\SampleModule\Http\Controllers'], function() {
      Route::get('/{id}', ['uses' => 'SampleModuleController@index', 'laroute' => true])->name('samplemodule_index');
-});`
+});
+```
 
 Using in JS:
 ```
