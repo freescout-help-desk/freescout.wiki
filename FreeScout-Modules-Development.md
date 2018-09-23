@@ -89,14 +89,13 @@ alert(Vars.hello_world);
 
 In order to have access to the route in JS, add `laroute => true` to the route:
 
-> Route::group(['middleware' => 'web', 'prefix' => 'samplemodule', 'namespace' => 'Modules\SampleModule\Http\Controllers'], function()
-> {
->     Route::get('/{id}', ['uses' => 'SampleModuleController@index', **'laroute' => true**])->name('samplemodule_index');
-> });
+`Route::group(['middleware' => 'web', 'prefix' => 'samplemodule', 'namespace' => 'Modules\SampleModule\Http\Controllers'], function() {
+     Route::get('/{id}', ['uses' => 'SampleModuleController@index', 'laroute' => true])->name('samplemodule_index');
+});`
 
-Usage in JS:
+Using in JS:
 ```
-laroute.route('samplemodule_index', { id: 7' });
+laroute.route('samplemodule_index', {id: 7'});
 ```
 
 ## Public Assets
