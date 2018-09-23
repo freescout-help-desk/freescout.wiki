@@ -120,6 +120,16 @@ Module's public files can be added to the application in the module's service pr
 
 ## Module Composer Dependencies
 
-Composer dependencies (require or require-dev) are not allowed in modules, as eventually they will lead to requirements conflicts between different plugins and end user will have to deal with this, which is not acceptable.
+Module may include composer packages, they are stored in the module's `vendor` folder and committed with the module:
+```
+    "require": {
+        "rivsen/hello-world": "0.1.0"
+    }
+```
 
+Add the following `.gitignore` file to your module to ignore `.git` folders inside module's `vendor` directory:
+```
+/vendor/**/.git
+```
 
+> ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json.
