@@ -132,4 +132,14 @@ Add the following `.gitignore` file to your module to ignore `.git` folders insi
 /vendor/**/.git
 ```
 
+Include autoload in `start.php` file:
+```
+require __DIR__.'/vendor/autoload.php';
+```
+
+Now you can access added classes as usually:
+```
+\Rivsen\Demo\Hello
+```
+
 > ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json.
