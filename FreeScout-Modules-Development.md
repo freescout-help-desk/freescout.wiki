@@ -36,6 +36,7 @@ You can set any name as you wish. `version` parameter need to be added manually.
 ```
 define('SAMPLE_MODULE', 'samplemodule');
 ```
+This constant can be used anywhere: in module controllers, views, etc.
 
 4. Develop the module.
 
