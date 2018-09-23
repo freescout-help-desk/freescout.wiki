@@ -85,6 +85,20 @@ Retrieving variables in JS:
 alert(Vars.hello_world);
 ```
 
+### Routes in JavaScript
+
+In order to have access to the route in JS, add `laroute => true` to the route:
+
+> Route::group(['middleware' => 'web', 'prefix' => 'samplemodule', 'namespace' => 'Modules\SampleModule\Http\Controllers'], function()
+> {
+>     Route::get('/{id}', ['uses' => 'SampleModuleController@index', **'laroute' => true**])->name('samplemodule_index');
+> });
+
+Usage in JS:
+```
+laroute.route('samplemodule_index', { id: 7' });
+```
+
 ## Public Assets
 
 Module's public files can be added to the application in the module's service provider:
