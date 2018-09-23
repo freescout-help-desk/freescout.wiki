@@ -1,8 +1,8 @@
 * [General Guidelines](#general-guidelines)
 * [GitHub Workflow](#github-workflow)
 * [Step-by-Step Instruction](#step-by-step-instruction)
-* [Information for Developers](#information-for-developers)
-  * [JS localization and PHP variables in JS](#js-localization-and-php-variables-in-js)
+* [Additional Information](#additional-information)
+  * [JavaScript localization and PHP variables](#javascript-localization-and-php-variables)
   * [Routes in JavaScript](#routes-in-javascript)
   * [Sending test emails](#sending-test-emails)
   * [Background jobs](#background-jobs)
@@ -52,9 +52,9 @@ APP_DEBUG=true
 1. Write or adapt tests as needed.
 1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
 
-## Information for Developers
+## Additional Information
 
-### JS localization and PHP variables in JS
+### JavaScript localization and PHP variables
 
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:build`
