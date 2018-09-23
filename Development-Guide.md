@@ -77,7 +77,7 @@ In order to have access to the route in JS, add `laroute => true` to the route:
 
 Usage in JS:
 ```
-Lang.get('conversations.view', { id: 7' });
+laroute.route('conversations.view', { id: 7' });
 ```
 
 ### Sending test emails
