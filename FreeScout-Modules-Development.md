@@ -142,4 +142,4 @@ Now you can access added classes as usually:
 \Rivsen\Demo\Hello
 ```
 
-> ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json.
+> ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json, which is not allowed.
