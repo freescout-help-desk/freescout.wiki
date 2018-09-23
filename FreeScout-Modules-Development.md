@@ -127,6 +127,13 @@ Module may include composer packages, they are stored in the module's `vendor` f
     }
 ```
 
+If some package requires a package which is already loaded in the main composer.json, just ignore it like this:
+```
+    "replace": {
+        "laravel/framework": "*"
+    }
+```
+
 Add the following `.gitignore` file to your module to ignore `.git` folders inside module's `vendor` directory:
 ```
 /vendor/**/.git
