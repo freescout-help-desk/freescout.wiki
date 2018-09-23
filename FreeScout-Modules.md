@@ -1,3 +1,5 @@
+Modules allow to extend FreeScout functionality according to your needs.
+
 ## Available Modules
 * Coming soon
 
