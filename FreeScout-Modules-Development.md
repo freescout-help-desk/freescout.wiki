@@ -6,7 +6,7 @@ Modules allow to extend application functionality (just like WordPress plugins).
 
 ## Sample Module
 
-Sample FreeScout module is available [here](https://github.com/AsgardCms/Blog).
+Sample FreeScout module is available [here](https://github.com/freescout-helpdesk/SampleModule).
 
 ## Module Naming
 
