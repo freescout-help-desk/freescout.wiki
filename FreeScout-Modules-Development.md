@@ -47,22 +47,22 @@ php artisan freescout:install-module
 
 ## Module Settings
 
-Default module settings can be set in module's `Config/config.php`:
-```
-return [
-    'title_max_length' => '190'
-];
-```
-
-Get single module option:
+Get module option:
 ```
 \Module::getOption(SAMPLE_MODULE', 'title_max_length')
 ```
-_where the first argument is the module's alias from `module.json`, the second - option name._
+where the first argument is the module's alias from `module.json`, the second - option name.
 
 Save module option:
 ```
-\Module::setOption(SAMPLE_MODULE', 'title_max_length', 255);
+\Module::setOption(SAMPLE_MODULE, 'title_max_length', 255);
+```
+
+Default module settings can be set in module's `Config/config.php`:
+```
+'options' => [
+    'title_max_length' => ['default' => 90],
+],
 ```
 
 ## Actions and Filters
