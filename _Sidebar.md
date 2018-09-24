@@ -4,8 +4,8 @@
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 
 **Installation**
-* [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
+* [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 * [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
