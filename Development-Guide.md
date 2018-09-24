@@ -27,7 +27,7 @@
   * Class for miscellaneous functions - `App\Misc\Helper`, available via `\Helper` alias.
   * In `composer.json` make sure to specify only exact versions of packages (example: 1.0.2)
   * DB query caching is implemented using Watson\Rememberable trait. It uses `array` as a cache driver, i.e. queries are cached in memory for each request.
-  * Custom settings are stored using `\Option::get()` and `\Option::set()`, default values can be set in `options` parameter of `config/app.php`
+  * Custom settings are stored using `\Option::get()` and `\Option::set()`, default values can be set in `config/app.php` in `options` parameter.
   * Polycast JS script regularly sends ajax requests, which you can see in Laravel debugbar. To stop these requests you can type `poly.disconnect();` in the browser console.
 
 ## GitHub Workflow
