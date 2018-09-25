@@ -36,9 +36,15 @@ You can set any name as you wish. `version` parameter need to be added manually.
 ```
 define('SAMPLE_MODULE', 'samplemodule');
 ```
+You can give any name to your constant, just make sure that it is ending with `_MODULE`:
+```
+define('TELEGRAM_NOTIFICATIONS_MODULE', 'telegramnotifications');
+define('TN_MODULE', 'telegramnotifications');
+```
+
 This constant can be used anywhere: in module controllers, views, etc.
 
-4. Develop the module.
+4. Develop your module.
 
 5. Run the following console command to create public symlinks and migrate DB:
 ```
