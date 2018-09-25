@@ -38,8 +38,8 @@ define('SAMPLE_MODULE', 'samplemodule');
 ```
 You can give any name to your constant, just make sure that it is ending with `_MODULE`:
 ```
-define('TELEGRAM_NOTIFICATIONS_MODULE', 'telegramnotifications');
-define('TN_MODULE', 'telegramnotifications');
+define('TELEGRAM_NOTIFICATION_MODULE', 'telegramnotification');
+define('TN_MODULE', 'telegramnotification');
 ```
 
 This constant can be used anywhere: in module controllers, views, etc.
