@@ -36,7 +36,7 @@ You can set any name as you wish. `version` parameter need to be added manually.
 ```
 define('SAMPLE_MODULE', 'samplemodule');
 ```
-You can give any name to your constant, just make sure that it is ending with `_MODULE`:
+You can give any name to your constant, just make sure that it is ending with `_MODULE` and not the same as in some [other FreeScout module](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules):
 ```
 define('TELEGRAM_NOTIFICATION_MODULE', 'telegramnotification');
 define('TN_MODULE', 'telegramnotification');
