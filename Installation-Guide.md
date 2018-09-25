@@ -138,7 +138,7 @@ php artisan config:cache
 php artisan storage:link
 ```
 
-> ATTENTION: Now every time you are making changes to .env file, you need run:
+> ATTENTION: Every time you are making changes to .env file, in order changes to take an effect you need run:
 > `php artisan config:cache`
 
 Next, we have to run database migrations, which will populate the newly created database with necessary tables:
