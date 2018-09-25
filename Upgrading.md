@@ -5,6 +5,7 @@ git pull
 
 2. Run the following console commands:
 ```
+php artisan clear-compiled
 php artisan cache:clear
 php artisan config:cache
 php artisan migrate
