@@ -30,6 +30,7 @@
   * Custom settings are stored using `\Option::get()` and `\Option::set()`, default values can be set in `config/app.php` in `options` parameter (don't forget to clear cache after editing `app.php`)
   * Polycast JS script regularly sends ajax requests, which you can see in Laravel debugbar. To stop these requests you can type `poly.disconnect();` in the browser console.
   * In forms make sure to have same size units for label and input container (for example, `col-sm-2` and `col-sm-6`), if they are different (for example, `col-sm-2` and `col-md-6`), the form will be broken when resized.
+  * Do not use `env()` function to get config parameters, use `\Config::get()` instead, as [config is cached](https://laravel.com/docs/5.5/configuration#configuration-caching).
 
 ## GitHub Workflow
 
