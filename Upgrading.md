@@ -1,3 +1,16 @@
+Before upgrading make sure to backup your application.
+
+## Method 1. Upgrading using upgrade script
+
+1. Go to the root of your FreeScout application.
+2. Run:
+```
+tools/upgrade.sh
+```
+3. Follow instructions.
+
+## Method 2. Manual upgrading
+
 1. Pull updates from GitHub:
 ```
 git pull
