@@ -3,7 +3,7 @@ Before upgrading make sure to backup your application.
 ## Method 1. Upgrading using upgrade script
 
 1. Go to the root of your FreeScout application.
-2. Run:
+2. Run upgrade script:
 ```
 tools/upgrade.sh
 ```
