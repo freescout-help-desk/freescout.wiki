@@ -8,6 +8,7 @@ git pull
 php artisan clear-compiled
 php artisan cache:clear
 php artisan config:cache
+php artisan package:discover
 php artisan migrate
 php artisan queue:restart
 ```
