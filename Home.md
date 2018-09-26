@@ -6,6 +6,7 @@
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
+* [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate)
 
 
 ***
