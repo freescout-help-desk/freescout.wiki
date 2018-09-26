@@ -1,4 +1,4 @@
-Before upgrading make sure to backup application file and database.
+Before upgrading make sure to backup application files and database.
 
 ## Method 1. Upgrade using script
 
