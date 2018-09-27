@@ -20,6 +20,7 @@ git pull
 ```
 php artisan clear-compiled
 php artisan cache:clear
+php artisan view:clear
 php artisan config:cache
 php artisan migrate
 php artisan queue:restart
