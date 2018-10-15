@@ -76,7 +76,7 @@ Create FreeScout database and user:
 
 ```sql
 CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
-GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhot` IDENTIFIED BY "XXX";
+GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhost` IDENTIFIED BY "XXX";
 EXIT;
 ```
 
