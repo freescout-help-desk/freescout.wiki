@@ -148,7 +148,7 @@ php artisan migrate
 
 ## 7. Configuring Web Server
 
-We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
+We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`. We server runs as `www-data` user.
 
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
