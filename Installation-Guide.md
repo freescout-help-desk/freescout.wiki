@@ -263,6 +263,12 @@ On some shared hostings you may need to specify full path to the PHP executable 
 
 Open and check your FreeScout installation at https://example.com
 
+If you are receiving the following error message: `file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory`, just run again the following commands:
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
 Make sure that your system configuration is fine in `Manage » System`
 
 If you get any errors, check log files in `/var/www/html/storage/logs`
