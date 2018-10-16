@@ -263,7 +263,7 @@ On some shared hostings you may need to specify full path to the PHP executable 
 
 Open and check your FreeScout installation at https://example.com
 
-If you are receiving the following error message:
+If you are receiving the following error message upon logging in:
 ```
 file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 ```
