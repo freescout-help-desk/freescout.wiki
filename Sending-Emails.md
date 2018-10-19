@@ -1,19 +1,19 @@
-Each mailbox in **FreeScout** has an email address. This email is set as sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so it is not recommended to use them as mailbox emails.
+Each mailbox in **FreeScout** has an email address. This email is set as a sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so keep this in mind.
 
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via PHP's `mail()` function or sendmail).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
-* Use one of the email service providers to send emails ([see below](#user-content-email-service-providers)).
+* Use one of the email delivery platforms to send emails ([see below](#email-delivery-platforms)).
 
 ## FreeScout Email Sending Methods 
 
 **FreeScout** provides out of the box the following methods of sending emails to customers and support agents:
 * PHP's `mail()` function - emails are sent from your server.
 * Sendmail - emails are sent from your server.
-* SMTP - emails are sent from your SMTP server or by email service provider.
+* SMTP - emails are sent from your SMTP server or by webmail provider.
 
-## Email Service Providers
-You are free to use any of the existing email delivery services to send emails from FreeScout:
+## Email Delivery Platforms
+You are free to use any of the existing email delivery platforms to send emails from FreeScout:
 * [Elastic Email](https://elasticemail.com/account#/create-account?r=bc0975e9-3d6b-462f-be7c-629e7672a4a8) - 150,000 free emails per month (5,000 per day).
 * [Amazon SES](https://aws.amazon.com/ses/pricing/) - If your are using their [EC2 server](https://aws.amazon.com/ec2/) you get free 62,000 emails sent per month, and $0.10 per 1,000 emails sent thereafter.
 * [Mailgun](https://www.mailgun.com) - 10,000 free emails per month.
