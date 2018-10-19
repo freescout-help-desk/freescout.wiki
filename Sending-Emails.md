@@ -3,17 +3,17 @@ Each mailbox in **FreeScout** has an email address. This email is set as a sende
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via `PHP's mail() function` or `sendmail`).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
-* Use one of the email delivery platforms to send emails ([see below](#email-delivery-platforms)).
+* Use one of the email delivery service to send emails ([see below](#email-delivery-services)).
 
 ## FreeScout Email Sending Methods 
 
 **FreeScout** provides out of the box the following methods of sending emails to customers and support agents:
 * `PHP's mail() function` - emails are sent from your server.
 * `Sendmail` - emails are sent from your server.
-* `SMTP` - emails are sent from your SMTP server, by webmail provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery platform (Mailgun, SendGrid, etc).
+* `SMTP` - emails are sent from your SMTP server, by webmail provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery service (Mailgun, SendGrid, etc).
 
-## Email Delivery Platforms
-You are free to use any of the existing email delivery platforms to send emails from FreeScout:
+## Email Delivery Services
+You are free to use any of the existing email delivery services to send emails from FreeScout:
 * [Elastic Email](https://elasticemail.com/account#/create-account?r=bc0975e9-3d6b-462f-be7c-629e7672a4a8) - 150,000 free emails per month (5,000 per day).
 * [Amazon SES](https://aws.amazon.com/ses/pricing/) - If your are using their [EC2 server](https://aws.amazon.com/ec2/) you get free 62,000 emails sent per month, and $0.10 per 1,000 emails sent thereafter.
 * [Mailgun](https://www.mailgun.com) - 10,000 free emails per month.
