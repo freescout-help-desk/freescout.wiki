@@ -31,7 +31,7 @@ Just sign up with any of them and fill out SMTP connection settings in your Free
 ## Popular Webmail Providers SMTP Configuration
 
 ### Gmail
-SMTP Server: smtp.gmail.com
-Port: 465
-Username: example@gmail.com
-Encryption: SSL
+* SMTP Server: smtp.gmail.com
+* Port: 465
+* Username: example@gmail.com
+* Encryption: SSL
