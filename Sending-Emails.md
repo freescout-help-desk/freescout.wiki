@@ -21,7 +21,7 @@ You are free to use any of the existing email delivery services to send emails f
 * [SendGrid](https://sendgrid.com) — 3,000 free emails per month (100 per day).
 * etc.
 
-Just sign up with any of them and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
+Just sign up with any email delivery service and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
 
 ## Send Email Rate Limits for Webmail Providers
 * **Gmail**: 100-150 emails per day
