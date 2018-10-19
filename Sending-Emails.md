@@ -1,16 +1,16 @@
 Each mailbox in **FreeScout** has an email address. This email is set as a sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so keep this in mind.
 
 There are 3 main approaches for sending emails:
-* Send emails from the server where FreeScout is installed (via PHP's `mail()` function or sendmail).
+* Send emails from the server where FreeScout is installed (via `PHP's mail() function` or `sendmail`).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
 * Use one of the email delivery platforms to send emails ([see below](#email-delivery-platforms)).
 
 ## FreeScout Email Sending Methods 
 
 **FreeScout** provides out of the box the following methods of sending emails to customers and support agents:
-* PHP's `mail()` function - emails are sent from your server.
-* Sendmail - emails are sent from your server.
-* SMTP - emails are sent from your SMTP server or by webmail provider.
+* `PHP's mail() function` - emails are sent from your server.
+* `Sendmail` - emails are sent from your server.
+* `SMTP` - emails are sent from your SMTP server or by webmail provider.
 
 ## Email Delivery Platforms
 You are free to use any of the existing email delivery platforms to send emails from FreeScout:
