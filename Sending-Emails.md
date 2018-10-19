@@ -27,3 +27,11 @@ Just sign up with any of them and fill out SMTP connection settings in your Free
 * **Gmail**: 100-150 emails per day
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
+
+## Popular Webmail Providers SMTP Configuration
+
+### Gmail
+SMTP Server: smtp.gmail.com
+Port: 465
+Username: example@gmail.com
+Encryption: SSL
