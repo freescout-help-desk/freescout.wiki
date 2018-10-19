@@ -35,3 +35,4 @@ Just sign up with any email delivery service and fill out SMTP connection settin
 * Port: 465
 * Username: example@gmail.com
 * Encryption: SSL
+Enable less secure apps [here](https://myaccount.google.com/lesssecureapps?pli=1)
