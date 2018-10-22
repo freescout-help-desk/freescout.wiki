@@ -3,15 +3,13 @@
 1. [Configuring PHP7](#3-configuring-php7)
 1. [Configuring MySQL](#4-configuring-mysql)
 1. [Downloading the Application](#5-downloading-the-application)
-1. [Installing the Application Environment](#6-configuring-the-application-environment)
-1. [Configuring Web Server](#7-configuring-web-server)
-    1. [Nginx](#71-nginx) 
-    1. [Apache](#72-apache) 
-1. [Restarting Services](#8-restarting-services)
-1. [Creating Admin User](#9-creating-admin-user)
-1. [Configuring Cron Jobs](#10-configuring-cron-jobs)
-1. [Checking Installation](#11-checking-installation)
-1. [Configuring Application](#12-configuring-application)
+1. [Configuring Web Server](#6-configuring-web-server)
+    1. [Nginx](#61-nginx) 
+    1. [Apache](#62-apache) 
+1. [Restarting Services](#7-restarting-services)
+1. [Installing the Application](#8-installing-the-application)
+1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
+1. [Checking Installation](#10-checking-installation)
 
 ## 1. Prerequisites
 
@@ -103,55 +101,7 @@ git pull origin master
 git checkout master
 ```
 
-## 6. Configuring the Application Environment
-
-By default FreeScout comes with a .env.example file. You'll need to rename this file to just .env:
-
-```
-sudo cp /var/www/html/.env.example /var/www/html/.env
-sudo nano /var/www/html/.env
-```
-
-Make sure to update settings with the appropriate values:
-```
-APP_URL=https://example.com
-
-# Run the following console command to generate the key: php artisan key:generate
-# Otherwise application will show the following error: "Whoops, looks like something went wrong"
-APP_KEY=
-
-# Uncomment to set timezone: https://github.com/freescout-helpdesk/freescout/wiki/PHP-Timezones
-# Otherwise default timezone from php.ini will be used.
-#APP_TIMEZONE=
-
-DB_CONNECTION=mysql
-DB_HOST=localhost
-DB_PORT=3306
-DB_DATABASE=freescout
-DB_USERNAME=freescout
-DB_PASSWORD=XXX
-```
-
-Set the application key in `.env` file by running:
-```
-php artisan key:generate
-```
-
-Create a cache file for faster configuration loading and link to storage in your `public` folder:
-```
-php artisan config:cache
-php artisan storage:link
-```
-
-> ATTENTION: Every time you are making changes in .env file, in order changes to take an effect you need to run:
-> `php artisan config:cache`
-
-Next, we have to run database migrations, which will populate the newly created database with necessary tables:
-```
-php artisan migrate
-```
-
-## 7. Configuring Web Server
+## 6. Configuring Web Server
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`. Web server runs as `www-data` user.
 
@@ -162,9 +112,9 @@ sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
-### 7.1 Nginx
+### 6.1 Nginx
 
-Create a new server config file for  by copying over the default file:
+Create a new server config file by copying over the default file:
 ```
 sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/example.com
 sudo nano /etc/nginx/sites-enabled/example.com
@@ -211,7 +161,7 @@ server {
 }
 ```
 
-### 7.2 Apache
+### 6.2 Apache
 
 Make sure that Apache **mod_rewrite** is enabled.
 
@@ -230,7 +180,7 @@ Apache virtual host configuration:
 </VirtualHost>
 ```
 
-## 8. Restarting Services
+## 7. Restarting Services
 
 Nginx:
 ```
@@ -245,14 +195,11 @@ service apache2 restart
 service php7.0-fpm restart
 ```
 
-## 9. Creating Admin User
+## 8. Installing the Application
 
-```
-php artisan freescout:create-user
-```
-This will guide you through setting up a new user for your FreeScout installation. You'll be prompted for a role (make sure to choose “admin”), first and last name, e-mail address and password. You can then use these when you first login.
+Open https://example.com/install and follow instructions:
 
-## 10. Configuring Cron Jobs
+## 9. Configuring Cron Jobs
 
 Set up a cron task for your SSH user (in our installation example it is **freescout** user). If you don't know how to do it, contact your hosting provider.
 
@@ -264,7 +211,7 @@ crontab -e
 
 Make sure to replace `/var/www/html/` with the path your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
 
-## 11. Checking Installation
+## 10. Checking Installation
 
 Open and check your FreeScout installation at https://example.com
 
@@ -286,7 +233,3 @@ You can also enable debugging to see error messages in your browser by uncomment
 ```
 APP_DEBUG=true
 ```
-
-## 12. Configuring Application
-
-Go to `Manage » Settings » Mail Settings` and configure mail settings for sending system notifications to admin and invitation emails to users.
