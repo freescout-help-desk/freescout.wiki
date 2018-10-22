@@ -16,6 +16,7 @@
 * [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
+* [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
 
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
