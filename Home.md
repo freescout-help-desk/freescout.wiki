@@ -1,6 +1,6 @@
 ![FreeScout](https://raw.githubusercontent.com/freescout-helpdesk/freescout/master/public/img/banner.png)
 
-**FreeScout** is the first free self-hosted Help Scout alternative.
+**FreeScout** is the free self-hosted Help Scout & Zendesk alternative.
 
 ## Table of Contents
 
