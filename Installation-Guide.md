@@ -87,7 +87,7 @@ sudo chown freescout:freescout /var/www/html
 cd /var/www/html
 ```
 
-Download the application using Git:
+Download the application using Git into current directory (it must be empty):
 ```
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
