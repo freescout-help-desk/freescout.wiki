@@ -2,8 +2,8 @@
 1. [Installing Package Dependencies](#2-installing-package-dependencies)
 1. [Configuring PHP7](#3-configuring-php7)
 1. [Configuring MySQL](#4-configuring-mysql)
-1. [Installing the Application](#5-installing-the-application)
-1. [Configuring the Application Environment](#6-configuring-the-application-environment)
+1. [Downloading the Application](#5-downloading-the-application)
+1. [Installing the Application Environment](#6-configuring-the-application-environment)
 1. [Configuring Web Server](#7-configuring-web-server)
     1. [Nginx](#71-nginx) 
     1. [Apache](#72-apache) 
@@ -80,18 +80,23 @@ GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhost` IDENTIFIED BY "
 EXIT;
 ```
 
-## 5. Installing the Application
+## 5. Downloading the Application
 
-Create the new directory, set permissions (make sure to specify your system user instead of **freescout**) and clone the application using Git:
-
+Create the new directory, set permissions (make sure to specify your system user instead of **freescout**):
 ```
 mkdir -p /var/www/html
 sudo chown freescout:freescout /var/www/html
 cd /var/www/html
+```
+
+Download the application using Git:
+```
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
 
-This will install the app from `dist` branch with all the composer dependencies included. If you are planning to use composer and **contribute to the project**, run also the following commands:
+This will install the app from `dist` branch with all the composer dependencies included.
+
+If you are planning to use composer and **contribute to the project**, run also the following commands:
 
 ```
 git pull origin master
