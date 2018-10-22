@@ -201,7 +201,7 @@ Open https://example.com/install and follow instructions:
 
 ## 9. Configuring Cron Jobs
 
-Set up a cron task for your SSH user (in our installation example it is **freescout** user). If you don't know how to do it, contact your hosting provider.
+Set up a cron task for your SSH user (if you don't know how to do it, contact your hosting provider).
 
 ```
 crontab -e
