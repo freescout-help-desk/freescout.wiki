@@ -197,7 +197,17 @@ service php7.0-fpm restart
 
 ## 8. Installing the Application
 
-Open https://example.com/install and follow instructions:
+Open installation wizard https://example.com/install and follow instructions:
+
+<img src="https://freescout-helpdesk.github.io/img/screenshots/installer.png" />
+
+Web installer will guide you through setting up the application:
+
+1. Check PHP extensions
+1. Check folders permissions
+1. Enter database details
+1. Choose application timezone
+1. Create admin user
 
 ## 9. Configuring Cron Jobs
 
