@@ -201,7 +201,7 @@ Open web installer https://example.com/install and follow instructions:
 
 <img src="https://freescout-helpdesk.github.io/img/screenshots/installer.png" />
 
-Installation wizard will guide you through the installation process steps:
+Installation wizard will guide you through the steps of installation process:
 
 1. Check PHP extensions
 1. Check folders permissions
