@@ -197,11 +197,11 @@ service php7.0-fpm restart
 
 ## 8. Installing the Application
 
-Open installation wizard https://example.com/install and follow instructions:
+Open web installer https://example.com/install and follow instructions:
 
 <img src="https://freescout-helpdesk.github.io/img/screenshots/installer.png" />
 
-Web installer will guide you through setting up the application:
+Installation wizard will guide you through the installation process steps:
 
 1. Check PHP extensions
 1. Check folders permissions
