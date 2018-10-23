@@ -7,7 +7,7 @@ This will guide you through setting up a new user for your FreeScout installatio
 
 ### Clear cache
 ```
-php artisan freescout:clear-cache --cache_config=true
+php artisan freescout:clear-cache
 ```
 
 Clear application cache and cache the config.
