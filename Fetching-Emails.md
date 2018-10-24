@@ -13,8 +13,6 @@
 * Password: your-password
 * Encryption: SSL
 
-Your "Fetch From" and "Username" **must** be a Gmail address: `your-email@gmail.com`
-
 If you get the following error:
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
 
