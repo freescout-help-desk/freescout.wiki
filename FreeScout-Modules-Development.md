@@ -29,6 +29,10 @@ where `SampleModule` will be the name of the module folder and module's alias.
     "alias": "samplemodule",
     "description": "Sample module which displays a text in the dashboard",
     "version": "1.0.0",
+    "detailsUrl": "https://github.com/freescout-helpdesk/SampleModule",
+    "author": "FreeScout",
+    "authorUrl": "https://freescout.net",
+    "license": "GPLv2 or later",
 ```
 You can set any name as you wish. `version` parameter need to be added manually.
 
