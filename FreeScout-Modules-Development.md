@@ -145,7 +145,7 @@ If some package requires a package which is already loaded in the main composer.
     }
 ```
 
-Add the following `.gitignore` file to your module to ignore `.git` folders inside module's `vendor` directory:
+Create `.gitignore` file in the root of your module with the following content (to ignore `.git` folders inside module's `vendor` directory):
 ```
 /vendor/**/.git
 ```
