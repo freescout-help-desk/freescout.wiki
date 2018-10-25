@@ -130,7 +130,7 @@ Module's public files can be added to the application in the module's service pr
 
 ## Module Composer Dependencies
 
-Module may include composer packages, they are stored in the module's `vendor` folder, committed and distributed with the module:
+Module may include composer packages in it's `composer.json`. Module's packages are stored in the it's `vendor` folder, committed and distributed with the module:
 ```
     "require": {
         "rivsen/hello-world": "0.1.0"
