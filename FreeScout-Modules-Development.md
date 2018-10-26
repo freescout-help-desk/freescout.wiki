@@ -96,7 +96,9 @@ Retrieving variables in JS:
 alert(Vars.hello_world);
 ```
 
-### Routes in JavaScript
+### Routes
+
+Routes configuration file is located in `/Modules/ModuleName/Http/routes.php`
 
 In order to have access to the route in JS, add `laroute => true` to the route:
 
