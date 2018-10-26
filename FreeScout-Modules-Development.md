@@ -81,6 +81,31 @@ Modules interact with the application via **actions & filters** ([read more](htt
 
 If you need to add some action/filter to the application to use in your module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
 
+Fire action:
+```
+Eventy::action('sample.action', 'awesome');
+```
+
+Process action:
+```
+Eventy::addAction('sample.action', function($what) {
+    echo 'You are '. $what;
+}, 10, 1);
+```
+
+Run filter:
+```
+$value = Eventy::filter('sample.filter', 'awesome');
+```
+
+Process filter:
+```
+Eventy::addFilter('sample.filter', function($what) {
+    $what = 'not '. $what;
+    return $what;
+}, 10, 1);
+```
+
 ## JavaScript localization and PHP variables
 
 1. Add strings or variables to `/Resources/views/js/vars.blade.php`
