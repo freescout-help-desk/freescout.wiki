@@ -150,7 +150,7 @@ Module's public files can be added to the application in the module's service pr
 
 // Add module's JS file to the application layout
 \Eventy::addFilter('javascripts', function($value) {
-	array_push($value, '/modules/'.SAMPLE_MODULE.'/js/main.js');
+	array_push($value, '/modules/'.SAMPLE_MODULE.'/js/module.js');
 	return $value;
 }, 20, 1);
 ```
