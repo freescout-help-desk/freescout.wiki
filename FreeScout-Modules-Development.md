@@ -85,6 +85,10 @@ Fire action:
 ```
 Eventy::action('sample.action', 'awesome');
 ```
+in blade:
+```
+@action('sample.action', 'awesome')
+```
 
 Process action:
 ```
@@ -96,6 +100,10 @@ Eventy::addAction('sample.action', function($what) {
 Run filter:
 ```
 $value = Eventy::filter('sample.filter', 'awesome');
+```
+in blade:
+```
+@filter('sample.filter', 'awesome')
 ```
 
 Process filter:
