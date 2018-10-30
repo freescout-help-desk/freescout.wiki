@@ -1,6 +1,6 @@
 ![FreeScout](https://raw.githubusercontent.com/freescout-helpdesk/freescout/master/public/img/banner.png)
 
-**FreeScout** is an open source help desk and shared mailbox - free self-hosted Zendesk & Help Scout alternative.
+**FreeScout** is an open source help desk and shared mailbox — free self-hosted Zendesk & Help Scout alternative.
 
 ## Table of Contents
 
