@@ -1,1 +1,1 @@
-[FreeScout](https://freescout.net) — Help desk & shared mailbox, free Zendesk & Help Scout alternative
+[FreeScout](https://freescout.net) — Help desk & shared mailbox, [free Zendesk & Help Scout alternative](https://freescout.net)
