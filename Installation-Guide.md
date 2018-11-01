@@ -151,9 +151,9 @@ server {
 	add_header Cache-Control "public";
     }
     location ~* \.(?:css|js)$ {
-	expires 7d;
+	expires 2d;
 	access_log off;
-	add_header Cache-Control "public";
+	add_header Cache-Control "public, must-revalidate";
     }
     location ~ /\. {
         deny  all;
