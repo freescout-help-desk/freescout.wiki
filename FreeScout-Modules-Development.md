@@ -34,9 +34,9 @@ where `SampleModule` will be the name of the module folder and module's alias.
     "detailsUrl": "https://github.com/freescout-helpdesk/SampleModule",
     "author": "FreeScout",
     "authorUrl": "https://freescout.net",
-    "testedUpTo": "1.0",
+    "requiredAppVersion": "1.0",
 ```
-You can set any name as you wish. `version` parameter need to be added manually.
+You can set any name as you wish. `active` parameter is not taken into account by the app, modules `active` flag is stored in DB `modules` table.
 
 3. In generated server provide create a constant containing the alias of your module to use it in your module:
 ```
