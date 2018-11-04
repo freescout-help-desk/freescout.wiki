@@ -32,6 +32,8 @@
   * In forms make sure to have same size units for label and input container (for example, `col-sm-2` and `col-sm-6`), if they are different (for example, `col-sm-2` and `col-md-6`), the form will be broken when resized.
   * Do not use `env()` function to get config parameters, use `\Config::get()` instead, as [config is cached](https://laravel.com/docs/5.5/configuration#configuration-caching).
   * After changing config files in `/config` don't forget to run `php artisan config:clear`.
+  * If using `select('field')` and `orderBy()` in query make sure that all fields from order clause are present in `select()`.
+  * When fetching users from DB keep in mind that user can be deleted.
 
 ## GitHub Workflow
 
