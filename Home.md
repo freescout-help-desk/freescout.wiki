@@ -15,6 +15,6 @@
 ***
 ### Support Project
 You can support project by leaving a feedback at:
-* [Product Hunt](https://www.producthunt.com/posts/freescout)
 * [AlternativeTo](https://alternativeto.net/software/freescout/)
+* [Product Hunt](https://www.producthunt.com/posts/freescout)
 * [Medium](https://medium.com/@freescout)
