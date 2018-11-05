@@ -111,11 +111,16 @@ git checkout master
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`. Web server runs as `www-data` user.
 
-The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
+The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server (**www-data**).  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
 ```
 sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
 sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
+```
+Web installer will need to create `.env` file for you in the root `/var/www/html/` of your application:
+```
+sudo chgrp www-data storage /var/www/html
+sudo chmod ug+rwx storage /var/www/html
 ```
 
 ### 6.1 Nginx
