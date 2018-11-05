@@ -119,8 +119,8 @@ sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 ```
 Web installer will need to create `.env` file for you in the root `/var/www/html/` of your application:
 ```
-sudo chgrp www-data storage /var/www/html
-sudo chmod ug+rwx storage /var/www/html
+sudo chgrp www-data /var/www/html
+sudo chmod ug+rwx /var/www/html
 ```
 
 ### 6.1 Nginx
