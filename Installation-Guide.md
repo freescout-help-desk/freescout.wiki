@@ -114,8 +114,8 @@ We are installing application in `/var/www/html/` (application directory), so se
 The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server.  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
 ```
-sudo chgrp -R www-data storage bootstrap/cache
-sudo chmod -R ug+rwx storage bootstrap/cache
+sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
+sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 ```
 
 ### 6.1 Nginx
@@ -237,8 +237,8 @@ Open and check your FreeScout installation at https://example.com
 > ```
 > just run again the following commands:
 > ```
-> sudo chgrp -R www-data storage bootstrap/cache
-> sudo chmod -R ug+rwx storage bootstrap/cache
+> sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
+> sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 > ```
 
 Make sure that your system configuration is fine in `Manage » System`
