@@ -93,11 +93,14 @@ sudo chown freescout:freescout /var/www/html
 cd /var/www/html
 ```
 
-Download the application using Git into current directory (it must be empty):
+Now you need to download the app. There are two ways to do it:
+
+1) Download application build https://freescout.net/download/ and extract. This method can be used if installing via cPanel for example.
+
+2) Download the application using Git into current directory (it must be empty):
 ```
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
-
 This will install the app from `dist` branch with all the composer dependencies included.
 
 If you are planning to use composer and **contribute to the project**, run also the following commands:
