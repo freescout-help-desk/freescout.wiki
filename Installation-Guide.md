@@ -112,11 +112,16 @@ git checkout master
 
 ## 6. Configuring Web Server
 
-We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`. Web server runs as `www-data` user.
+We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
 
-> **REPEATING ONE MORE TIME TO ATTRACT ATTENTION TO THIS:** Web root directory of the web server must be set to **/var/www/html/public**
+***
 
-The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server (**www-data**).  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
+**REPEATING AGAIN TO ATTRACT ATTENTION TO THIS:**
+Web root directory of the web server must be set to **public** folder `/var/www/html/public`, not just `/var/www/html/`.
+
+***
+
+Web server runs as `www-data` user. The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server (**www-data**).  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
 ```
 sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
