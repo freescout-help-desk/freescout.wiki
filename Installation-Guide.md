@@ -95,9 +95,9 @@ cd /var/www/html
 
 Now you need to download the app. There are two ways to do it:
 
-1) Download application build https://freescout.net/download/ and extract. This method can be used if installing via cPanel for example.
+1) Download the application build from https://freescout.net/download/ and extract it into `/var/www/html`. This method can be used if installing via cPanel for example.
 
-2) Download the application using Git into current directory (it must be empty):
+2) Download the app using Git into the current directory (it must be empty):
 ```
 git clone https://github.com/freescout-helpdesk/freescout .
 ```
