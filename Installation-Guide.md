@@ -246,15 +246,21 @@ Make sure to replace `/var/www/html/` with the path your installation. On some s
 
 Open and check your FreeScout installation at https://example.com
 
-> If you are receiving the following error message upon logging in:
+If you are receiving the following error message upon logging in:
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
-> just run again the following commands:
+
+just run again the following commands:
 > ```
 > sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
 > sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 > ```
+
+If you forgot your admin password, just create a new admin user via console:
+```
+php artisan freescout:create-user
+```
 
 Make sure that your system configuration is fine in `Manage » System`
 
