@@ -10,6 +10,11 @@
   * [Actions and Filters](#action-and-filters)
   * [Useful links](#useful-links)
 
+
+***
+**This guide is for developers only. If you just want to install the FreeScout, please follow [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide).**
+***
+
 ## General Guidelines
 
   * Feel free to impelement and push any functionality which is not implemented yet, also see [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
