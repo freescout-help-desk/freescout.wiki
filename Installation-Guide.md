@@ -86,7 +86,7 @@ EXIT;
 
 ## 5. Downloading the Application
 
-Create the new directory, set permissions. Make sure to specify your system user instead of **freescout** and change `/var/www/html` with the path on your server (this is just an example):
+Create the new directory, set permissions. Make sure to specify your system user instead of **freescout** and replace `/var/www/html` with the path on your server (this is just an example):
 ```
 mkdir -p /var/www/html
 sudo chown freescout:freescout /var/www/html
