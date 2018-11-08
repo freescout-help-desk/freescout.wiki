@@ -26,16 +26,7 @@ php artisan module:make SampleModule
 where `SampleModule` will be the name of the module folder and module's alias.
 
 2. Change parameters in `module.json`:
-```
-    "name": "Sample Module",
-    "alias": "samplemodule",
-    "description": "Sample module which displays a text in the dashboard",
-    "version": "1.0.0",
-    "detailsUrl": "https://github.com/freescout-helpdesk/SampleModule",
-    "author": "FreeScout",
-    "authorUrl": "https://freescout.net",
-    "requiredAppVersion": "1.0",
-```
+
 You can set any name as you wish. `active` parameter is not taken into account by the app, modules `active` flag is stored in DB `modules` table.
 
 3. In generated server provide create a constant containing the alias of your module to use it in your module:
