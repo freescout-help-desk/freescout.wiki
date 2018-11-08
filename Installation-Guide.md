@@ -217,6 +217,8 @@ There are two ways to install the app: use web installer and install manually.
 
 ### 8.1 Using Web Installer
 
+> If you want to use web installer **DO NOT** create `.env` file manually. If this file exists, web installer will not open.
+
 Open web installer https://example.com/install and follow instructions:
 
 <img src="https://freescout-helpdesk.github.io/img/screenshots/installer.png" />
