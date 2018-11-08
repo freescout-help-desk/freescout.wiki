@@ -38,7 +38,7 @@
   * Do not use `env()` function to get config parameters, use `\Config::get()` instead, as [config is cached](https://laravel.com/docs/5.5/configuration#configuration-caching).
   * After changing config files in `/config` don't forget to run `php artisan config:clear`.
   * If using `select('field')` and `orderBy()` in query make sure that all fields from order clause are present in `select()`.
-  * When fetching users from DB keep in mind that user can be deleted.
+  * Every time you create some route, make sure to add it to the \Helper::$menu to properly highlight menu item.
 
 ## GitHub Workflow
 
