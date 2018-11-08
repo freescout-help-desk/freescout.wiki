@@ -214,8 +214,8 @@ service php7.0-fpm restart
 ## 8. Installing the Application
 
 There are two ways to install the app: 
-- Use web installer (recommended)
-- Install manually
+- Use web installer (recommended).
+- Install manually.
 
 ### 8.1 Using web installer
 
