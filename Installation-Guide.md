@@ -8,8 +8,8 @@
     1. [Apache](#62-apache) 
 1. [Restarting Services](#7-restarting-services)
 1. [Installing the Application](#8-installing-the-application)
-    1. [Using Web Installer](#81-using-web-installer) 
-    1. [Manual Installation](#82-manual-installation) 
+    1. [Using web installer](#81-using-web-installer) 
+    1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Checking Installation](#10-checking-installation)
 
@@ -217,7 +217,7 @@ There are two ways to install the app:
 - Use web installer (recommended)
 - Install manually
 
-### 8.1 Using Web Installer
+### 8.1 Using web installer
 
 > If you want to use web installer **DO NOT** create `.env` file manually. If `.env` file exists in the root of your app, web installer won't run.
 
@@ -233,7 +233,7 @@ Installation wizard will guide you through the steps of installation process:
 1. Choose application timezone
 1. Create admin user
 
-### 8.2 Manual Installation
+### 8.2 Manual installation
 
 This method is for advanced users who can use SSH console.
 
