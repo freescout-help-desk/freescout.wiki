@@ -8,6 +8,8 @@
     1. [Apache](#62-apache) 
 1. [Restarting Services](#7-restarting-services)
 1. [Installing the Application](#8-installing-the-application)
+    1. [Using Web Installer](#81-using-web-installer) 
+    1. [Manual Installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Checking Installation](#10-checking-installation)
 
@@ -211,6 +213,10 @@ service php7.0-fpm restart
 
 ## 8. Installing the Application
 
+There are two ways to install the app: use web installer and install manually.
+
+### 8.1 Using Web Installer
+
 Open web installer https://example.com/install and follow instructions:
 
 <img src="https://freescout-helpdesk.github.io/img/screenshots/installer.png" />
@@ -222,6 +228,20 @@ Installation wizard will guide you through the steps of installation process:
 1. Enter database details
 1. Choose application timezone
 1. Create admin user
+
+### 8.2 Manual Installation
+
+This method is for advanced users who can use SSH console.
+
+1. Copy `.env.example` as `.env` and make appropriate changes in the file.
+2. Clear application cache and apply `.env` file changes:
+```
+php artisan freescout:clear-cache
+```
+3. Create admin user:
+```
+php artisan freescout:create-user
+```
 
 ## 9. Configuring Cron Jobs
 
