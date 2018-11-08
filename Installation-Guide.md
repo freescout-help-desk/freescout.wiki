@@ -242,7 +242,11 @@ This method is for advanced users who can use SSH console.
 ```
 php artisan freescout:clear-cache
 ```
-3. Create admin user:
+3. Create tables:
+```
+php artisan migrate
+```
+4. Create admin user:
 ```
 php artisan freescout:create-user
 ```
