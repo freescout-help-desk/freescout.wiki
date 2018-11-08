@@ -283,7 +283,7 @@ Make sure that your system configuration is fine in `Manage » System`
 
 Got to `Settings » Mail Settings` and set `Mail From` for outgoing system emails (alerts to admin and invitation emails to users).
 
-If you get any errors, check log files in `/var/www/html/storage/logs`
+If you get any errors, check app logs in `Manage » Logs`
 
 You can also enable debugging to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_):
 ```
