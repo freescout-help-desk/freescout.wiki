@@ -1,4 +1,4 @@
-Before apdating make sure to backup application files and database.
+> **Before apdating make sure to backup application files and database.**
 
 ## Method 1. Update Using Script
 
