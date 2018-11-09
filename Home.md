@@ -7,7 +7,7 @@
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 * [Installation](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
-* [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
+* [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate)
 
