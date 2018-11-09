@@ -1,4 +1,4 @@
-Before upgrading make sure to backup application files and database.
+Before apdating make sure to backup application files and database.
 
 ## Method 1. Upgrade using script
 
@@ -18,10 +18,5 @@ git pull
 
 2. Run the following console commands:
 ```
-php artisan clear-compiled
-php artisan cache:clear
-php artisan view:clear
-php artisan config:cache
-php artisan migrate
-php artisan queue:restart
+php artisan freescout:after-app-update
 ```
