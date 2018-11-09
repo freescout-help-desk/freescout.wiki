@@ -16,7 +16,7 @@ tools/upgrade.sh
 git pull
 ```
 
-2. Run the following console commands:
+2. Run the following console command:
 ```
 php artisan freescout:after-app-update
 ```
