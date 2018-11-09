@@ -8,7 +8,7 @@
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
-* [Upgrading](https://github.com/freescout-helpdesk/freescout/wiki/Upgrading)
+* [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 
 **Configuration & Troubleshooting**
 * [Configuration Options](https://github.com/freescout-helpdesk/freescout/wiki/Configuration-Options)
