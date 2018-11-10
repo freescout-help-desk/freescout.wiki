@@ -3,7 +3,12 @@
 * [Method 3. Update using GIT](#method-3-update-using-git)
 * [Method 4. Manual updating](#method-4-manual-updating)
 
-> **Before apdating make sure to backup application files and database.**
+
+***
+
+**Before apdating make sure to backup application files and database.**
+
+***
 
 ## Method 1. Update from web interface
 
