@@ -238,15 +238,19 @@ Installation wizard will guide you through the steps of installation process:
 This method is for advanced users who can use SSH console.
 
 1. Copy `.env.example` as `.env` and make appropriate changes in the file.
-2. Clear application cache and apply `.env` file changes:
+2. Generate APP_KEY in the `.env` file:
+```
+php artisan key:generate
+```
+3. Clear application cache and apply `.env` file changes:
 ```
 php artisan freescout:clear-cache
 ```
-3. Create tables:
+4. Create tables:
 ```
 php artisan migrate
 ```
-4. Create admin user:
+5. Create admin user:
 ```
 php artisan freescout:create-user
 ```
