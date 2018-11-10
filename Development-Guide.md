@@ -60,7 +60,7 @@ APP_ENV=local
 APP_DEBUG=true
 ```
 4. Make sure that the feature you are going to develop is not being currently developed by someone else by checking [Tasks](https://github.com/freescout-helpdesk/freescout/projects/1) (`In progress`).
-1. Comment on the current task or create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature.
+1. **Comment on the current task or create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature.**
 1. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
 1. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
 1. Write or adapt tests as needed.
