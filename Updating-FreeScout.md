@@ -10,6 +10,7 @@
 This method is supported starting from FreeScout `1.0.3`.
 
 Open FreeScout and go to `System » Status`. In `App Version` click `Check for updates` and follow instructions:
+
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
 ## Method 2. Update using console script
