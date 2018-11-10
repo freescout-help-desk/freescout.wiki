@@ -42,7 +42,7 @@ php artisan freescout:after-app-update
 Use this method only if you can not use console and GIT.
 
 1. [Download](https://freescout.net/download/) latest release.
-2. Extract archive and copy files into your FreeScout folder replacing existing files.
+2. Extract archive into your FreeScout folder replacing existing files.
 3. Open https://example.com/update.php
 4. Enter APP_KEY from your `.env` file and click **Update App** button.
 4. Open and check application.
