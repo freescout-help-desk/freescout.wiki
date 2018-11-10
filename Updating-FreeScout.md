@@ -1,6 +1,6 @@
 * [Method 1. Update from web interface](#method-1-update-from-web-interface) (recommended)
 * [Method 2. Update using console script](#method-2-update-using-console-script)
-* [Method 3. Updating using GIT](#method-3-updating-using-git)
+* [Method 3. Update using GIT](#method-3-update-using-git)
 * [Method 4. Manual updating](#method-4-manual-updating)
 
 > **Before apdating make sure to backup application files and database.**
@@ -23,7 +23,7 @@ tools/upgrade.sh
 ```
 3. Follow instructions.
 
-## Method 3. Updating using GIT
+## Method 3. Update using GIT
 
 This method requires SSH console and GIT.
 
@@ -39,11 +39,12 @@ php artisan freescout:after-app-update
 
 ## Method 4. Manual updating
 
-Use this method only if you can not use console and GIT.
+Use this method only if you can not use console or GIT.
 
-1. [Download](https://freescout.net/download/) latest release.
-2. Extract archive into your FreeScout folder replacing existing files.
-3. Open https://example.com/update.php
-4. Enter APP_KEY from your `.env` file and click **Update App** button.
-4. Open and check application.
+1. Open https://example.com/update.php
+
+![](https://freescout-helpdesk.github.io/img/screenshots/update.png)
+
+2. Enter APP_KEY from your `.env` file and click **Update App** button.
+3. Open and check application.
 
