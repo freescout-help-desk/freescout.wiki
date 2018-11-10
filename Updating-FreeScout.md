@@ -1,6 +1,13 @@
+* [Method 1. Update from web interface](#method-1-update-from-web-interface) (recommended)
+* [Method 2. Update using console script](#method-2-update-using-console-script)
+* [Method 3. Updating using GIT](#method-3-updating-using-git)
+* [Method 4. Manual updating](#method-4-manual-updating)
+
 > **Before apdating make sure to backup application files and database.**
 
 ## Method 1. Update from web interface
+
+This method is supported starting from FreeScout `1.0.3`.
 
 Open FreeScout and go to `System » Status`. In `App Version` click `Check for updates` and follow instructions:
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
