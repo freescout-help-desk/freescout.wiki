@@ -42,7 +42,7 @@ php artisan freescout:after-app-update
 
 Use this method only if you can not use console or GIT.
 
-1. Open https://example.com/update.php
+1. Open https://example.com/tools.php
 
 ![](https://freescout-helpdesk.github.io/img/screenshots/update.png)
 
