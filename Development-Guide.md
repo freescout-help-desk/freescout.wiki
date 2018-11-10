@@ -18,7 +18,7 @@
 ## General Guidelines
 
   * See [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
-  * Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides all the HelpScout features out of the box plus several [most needed extra features](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/#ideas/popular).
+  * Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides most of the HelpScout features out of the box, some functionality is implemented as additional modules.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
   * All strings must be translatable (except system emails/alerts). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
