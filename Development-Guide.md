@@ -39,6 +39,7 @@
   * After changing config files in `/config` don't forget to run `php artisan config:clear`.
   * If using `select('field')` and `orderBy()` in query make sure that all fields from order clause are present in `select()`.
   * Every time you create some route, make sure to add it to the \Helper::$menu to properly highlight menu item.
+  * Keep in mind that user can be deleted. Deleted user still visible in the past threads, notifications, etc, but does not receive notifications, etc.
 
 ## GitHub Workflow
 
