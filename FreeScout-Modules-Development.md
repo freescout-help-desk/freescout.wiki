@@ -17,6 +17,8 @@ Sample FreeScout module is available [here](https://github.com/freescout-helpdes
 
 In `php artisan module:...` commands use `name` (for example, "Sample Module").
 
+To check in the main app if module is active: `\Module::isActive('alias')`
+
 ## Step-by-Step Instruction
 
 1. Generate module files in /Modules folder:
@@ -191,4 +193,4 @@ Now you can access added classes as usually:
 > ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json, which is not allowed.
 
 ## Troubleshooting
-If module's service provider not found module is automatically deactivated and floating flash message is shown to admin. Other exceptions are processed normally.
+If module's service provider not found, module is automatically deactivated and floating flash message is shown to admin. Other exceptions are processed normally.
