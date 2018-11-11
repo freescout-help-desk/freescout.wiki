@@ -18,6 +18,8 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
+Updating process may take several minutes, do not close browser window until it finishes or shows an error. If error occurs, try to restart updating.
+
 ## Method 2. Update using console script
 
 This method requires SSH console and GIT.
