@@ -168,6 +168,7 @@ Module may include composer packages in it's `composer.json`:
 ```
 
 ```
+cd /Modules/SampleModule
 composer update
 ```
 
