@@ -1,13 +1,14 @@
-Modules allow to extend FreeScout functionality according to your needs.
+Modules allow to extend FreeScout functionality according to your needs. Official modules are developed and maintained by FreeScout team. Third party modules can be developed by anyone.
 
-## Available Modules
-* Coming soon
+## Official Modules
+
+[FreeScout Modules](https://freescout.net/modules/)
 
 ## Installing Modules
 
 Go to `Maganage > Modules` and install modules which you need.
 
-If you want to install custom module:
+If you want to install a custom module:
 
 1. Unpack module into `/Modules` folder.
 
