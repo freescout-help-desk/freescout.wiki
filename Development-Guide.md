@@ -19,6 +19,7 @@
 
   * See [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
+  * The idea is to keep FreeScout core app neat, clean and not include any functionality which you will never be need. All additional functionality include as modules.
   * Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides most of the HelpScout features out of the box, some functionality is implemented as additional modules.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
