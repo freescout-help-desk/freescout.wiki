@@ -133,6 +133,12 @@ Actions and filters are hooks which allow to extend application functionality. A
 
 **Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too.
 
+### Folders
+
+There are two types of folders:
+- Common folders (Unassigned, Drafts, Assigned, Closed, Spam, Deleted).
+- Personal folders (Mine, Starred), they are counting conversations on per user basis.
+
 ### Useful links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
