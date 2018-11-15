@@ -14,9 +14,7 @@ _This guide is for developers only. If you just want to install the FreeScout, p
 
 
 ***
-**Please don't expect that every your idea or suggestion will be accepted. No need to begave like a project manager after your first pull request has been accepted. Try to be humble.**
-
-**_Sincerely yours,_**
+**Please don't expect that every your idea or suggestion will be accepted. Also no need to begave like a project manager after your first pull request has been accepted. Try to be humble.**
 
 **_FreeScout Team_**
 ***
