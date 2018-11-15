@@ -23,8 +23,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 
   * See [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
-  * The idea is to keep FreeScout core app neat, clean and not include any functionality which you will never be need. Additional functionality can be implemented as modules.
-  * Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides most of the HelpScout features out of the box, some functionality is implemented as additional modules.
+  * The idea is to keep FreeScout core app neat, clean and not include any functionality which you will never be need. Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides most of the HelpScout features out of the box, some functionality is implemented as additional modules.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
   * All strings must be translatable (except system emails/alerts). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
@@ -47,6 +46,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
   * Every time you create some route, make sure to add it to the \Helper::$menu to properly highlight menu item.
   * Keep in mind that user can be deleted. Deleted user still visible in the past threads, notifications, etc, but does not receive notifications, etc.
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
+  * Keep in mind that application can be installed in subdirectory.
 
 ## GitHub Workflow
 
