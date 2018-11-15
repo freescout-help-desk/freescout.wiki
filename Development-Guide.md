@@ -1,4 +1,4 @@
-This guide is for developers only. If you just want to install the FreeScout, please follow [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide).
+_This guide is for developers only. If you just want to install the FreeScout, please follow [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)._
 
 * [General Guidelines](#general-guidelines)
 * [GitHub Workflow](#github-workflow)
