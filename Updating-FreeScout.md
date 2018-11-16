@@ -21,8 +21,9 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
 
 If error occurs:
-- Try to clear cache in `System » Tools`.
-- Try to restart updating.
+- Click `Clear Cache` in `System » Tools`.
+- Click `Migrate DB` in `System » Tools`.
+- If it does not help, try to restart updating.
 
 ## Method 2. Update using console script
 
