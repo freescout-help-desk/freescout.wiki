@@ -93,6 +93,9 @@ Eventy::addAction('sample.action', function($what) {
     echo 'You are '. $what;
 }, 10, 1);
 ```
+```
+\Eventy::addAction('sample.action', [$this, 'processAction']);
+```
 
 Run filter:
 ```
