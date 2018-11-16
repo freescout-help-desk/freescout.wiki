@@ -18,7 +18,11 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
-Updating process may take several minutes, do not close browser window until it finishes or shows an error. If error occurs, try to restart updating.
+Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
+
+If error occurs:
+- Try to clear cache in `System » Tools`.
+- Try to restart updating.
 
 ## Method 2. Update using console script
 
