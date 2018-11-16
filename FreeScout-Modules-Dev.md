@@ -74,6 +74,8 @@ Default module settings can be set in module's `Config/config.php`:
 
 Modules interact with the application via **actions & filters** ([read more](https://github.com/tormjens/eventy)).
 
+Default priority is 20.
+
 If you need to add some action/filter to the application to use in your module, just create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction).
 
 Fire action:
