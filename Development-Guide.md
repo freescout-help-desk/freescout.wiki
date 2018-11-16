@@ -14,7 +14,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 
 
 ***
-**Please don't expect that every your idea or suggestion will be accepted. Also no need to behave like a project manager after your first pull request has been approved. Try to stay humble.**
+**Please don't expect that every your idea or suggestion will be accepted. Also no need to behave like a project manager after your first pull request has been approved (some contributors tend to do it). Try to stay humble.**
 
 **_FreeScout Team_**
 ***
@@ -24,6 +24,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
   * See [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
   * The idea is to keep FreeScout core app neat, clean and not to stuff it with all kinds of functionality. Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. **FreeScout** provides most of the HelpScout features out of the box. Functionality not included in the core is implemented as additional modules.
+  * FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep dist small, install and update app on shared hostings. FreeScout core is always lightweight, free and open source. Modules can be free or paid.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/help-desk-api/)
   * All strings must be translatable (except system emails/alerts). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
