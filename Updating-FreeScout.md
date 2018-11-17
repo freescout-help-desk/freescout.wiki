@@ -21,9 +21,8 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
 
 If error occurs:
-- Click `Clear Cache` in `System » Tools`.
-- Click `Migrate DB` in `System » Tools`.
-- If it does not help, try to restart updating.
+- Click `Clear Cache` and `Migrate DB` in `System » Tools`.
+- If still does not work, try to restart updating.
 - If still does not work, open `http://example.com/tools.php` and click `Clear Cache` and `Migrate DB`.
 
 ## Method 2. Update using console script
