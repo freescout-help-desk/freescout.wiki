@@ -108,6 +108,10 @@ You may use a service like [Mailtrap](https://mailtrap.io/register/signup) and t
 
 ### Background jobs
 
+Queues:
+- email (sending outgoing emails)
+- default (queue for general tasks)
+
 FreeScout uses `schedule:run` to process queued jobs. `queue:work` command uses cache mutex which uses cache to prevent process overlapping. If you run `schedule:run` in console and terminate it, the cache mutex will not be removed, so you need to clear cache to remove mutex: `cache:clear`
 
 For testing to process queued jobs in foreground you may change queue driver to `sync` in `.env` file:
