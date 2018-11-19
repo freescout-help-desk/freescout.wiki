@@ -246,11 +246,15 @@ php artisan key:generate
 ```
 php artisan freescout:clear-cache
 ```
-4. Create tables:
+4. Create a symbolic link from "public/storage" to "storage/app/public"
+```
+php artisan storage:link
+```
+5. Create tables:
 ```
 php artisan migrate
 ```
-5. Create admin user:
+6. Create admin user:
 ```
 php artisan freescout:create-user
 ```
