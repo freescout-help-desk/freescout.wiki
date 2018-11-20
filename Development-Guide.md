@@ -48,6 +48,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
   * Keep in mind that user can be deleted. Deleted user still visible in the past threads, notifications, etc, but does not receive notifications, etc.
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
   * Keep in mind that application can be installed in subdirectory.
+  * To log exceptions use `\Helper::logException($e);`
 
 ## GitHub Workflow
 
