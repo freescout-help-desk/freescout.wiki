@@ -15,7 +15,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 
 ## Architecture & Philosophy
 
-The idea is to keep FreeScout core app **neat and clean** and not to turn the app into a monster by stuffing with all kinds of functionality (which some users may never need). Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. FreeScout provides most of the HelpScout features out of the box. Functionality not included in the core is implemented as additional modules.
+The idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality (which some users may never need). Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. FreeScout provides most of the HelpScout features out of the box. Functionality not included in the core is implemented as additional modules.
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep dist small and install/update app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
