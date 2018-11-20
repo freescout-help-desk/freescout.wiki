@@ -5,13 +5,6 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 * [GitHub Workflow](#github-workflow)
 * [Step-by-Step Instruction](#step-by-step-instruction)
 * [Additional Information](#additional-information)
-  * [JavaScript localization and PHP variables](#javascript-localization-and-php-variables)
-  * [Routes in JavaScript](#routes-in-javascript)
-  * [Sending test emails](#sending-test-emails)
-  * [Background jobs](#background-jobs)
-  * [Real-time notifications](#real-time-notifications)
-  * [Actions and Filters](#action-and-filters)
-  * [Useful links](#useful-links)
 
 
 ***
