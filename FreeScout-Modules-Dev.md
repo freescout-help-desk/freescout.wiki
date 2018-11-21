@@ -182,6 +182,7 @@ and add to the main service provier:
 require_once __DIR__.'/../vendor/autoload.php';
 ```
 ## Override Packages Configs
+Copy config files into module's `/Config`.
 ```
     public function overrideConfigs()
     {
