@@ -181,6 +181,15 @@ and add to the main service provier:
 // It has to be included here to require vendor service providers in module.json
 require_once __DIR__.'/../vendor/autoload.php';
 ```
+## Override Packages Configs
+```
+    public function overrideConfigs()
+    {
+        config([
+            'package_config.param' => false
+        ]);
+    }
+```
 
 ## Console Commands
 
