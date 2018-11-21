@@ -182,6 +182,19 @@ and add to the main service provier:
 require_once __DIR__.'/../vendor/autoload.php';
 ```
 
+## Console Commands
+
+Add to service provider:
+
+```
+    public function registerCommands()
+    {
+        $this->commands([
+            \Modules\SampleModule\Console\CommandName::class
+        ]);
+    }
+```
+
 ## Module Composer Dependencies
 
 Module may include composer packages in it's `composer.json`:
