@@ -47,6 +47,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
   * Keep in mind that application can be installed in subdirectory.
   * To log exceptions use `\Helper::logException($e);`
+  * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage > Logs` using `\Helper::log()` function.
 
 ## GitHub Workflow
 
