@@ -291,6 +291,11 @@ If you forgot your admin password, just create a new admin user via console:
 php artisan freescout:create-user
 ```
 
+If styles or JavaScripts are working incorrectly, manually create a `/public/storage` symlink:
+```
+ln -s storage/app/public public/storage
+```
+
 Make sure that your system configuration is fine in `Manage » System`
 
 Got to `Settings » Mail Settings` and set `Mail From` for outgoing system emails (alerts to admin and invitation emails to users).
