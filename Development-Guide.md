@@ -55,7 +55,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
 3. Composer lock file is committed, so dependencies can be quickly installed with `composer install`.
 
-> **When creating a pull request to master double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
+> **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
 ## Step-by-Step Instruction
 
