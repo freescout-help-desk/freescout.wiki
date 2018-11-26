@@ -3,4 +3,4 @@
 1. Choose a group in the dropdown to display translations.
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
-1. Click `Send Translations` to send translations to FreeScout team to add them to the next release.
+1. Click `Send Translations` to send translations to FreeScout team to add them to the next release. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
