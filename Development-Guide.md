@@ -25,7 +25,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/mailbox-api/overview/authentication/)
-  * All strings must be translatable (except system emails/alerts). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
+  * All strings must be translatable (except system emails/alerts and `Manage » Translate` page). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
   * Design must be mobile friendly.
   * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
   * Use only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
@@ -47,7 +47,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
   * Keep in mind that application can be installed in subdirectory.
   * To log exceptions use `\Helper::logException($e);`
-  * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage > Logs` using `\Helper::log()` function.
+  * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
 
 ## GitHub Workflow
 
