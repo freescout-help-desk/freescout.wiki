@@ -251,5 +251,15 @@ Now you can access added classes as usually:
 
 > ATTENTION: Do not run Laravel-Modules's `module:update` command, it will add requirements from module's composer to the main FreeScout composer.json, which is not allowed.
 
+To enable package's service provider add it to `module.json`:
+```
+"providers": [
+    "\\Package\\PackageServiceProvider",
+],
+"aliases": {
+    "Package": "\\Package\\Laravel\\Facades\\Package"
+},
+```
+
 ## Troubleshooting
 If module's service provider not found, module is automatically deactivated and floating flash message is shown to admin. Other exceptions are processed normally.
