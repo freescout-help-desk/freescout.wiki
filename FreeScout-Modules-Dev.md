@@ -181,8 +181,14 @@ and add to the main service provier:
 // It has to be included here to require vendor service providers in module.json
 require_once __DIR__.'/../vendor/autoload.php';
 ```
-## Override Packages Configs
-Copy config files into module's `/Config`.
+## Packages Configs
+Copy package config files into module's `/Config`.
+
+Add to `registerConfig()`:
+```
+$this->mergeConfigFrom(__DIR__ . '/../Config/package.php', 'package');
+```
+or
 ```
     public function overrideConfigs()
     {
