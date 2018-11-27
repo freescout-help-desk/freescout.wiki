@@ -52,15 +52,16 @@ php artisan freescout:install-module
 
 ## Module Settings
 
+Options must be prefixed with module alias.
+
 Get module option:
 ```
-\Module::getOption(SAMPLE_MODULE', 'title_max_length')
+\Option::get('samplemodule.title_max_length')
 ```
-where the first argument is the module's alias from `module.json`, the second - option name.
 
-Save module option:
+Set module option:
 ```
-\Module::setOption(SAMPLE_MODULE, 'title_max_length', 255);
+\Option::set('.samplemoduletitle_max_length', 255);
 ```
 
 Default module settings can be set in module's `Config/config.php`:
@@ -69,6 +70,7 @@ Default module settings can be set in module's `Config/config.php`:
     'title_max_length' => ['default' => 90],
 ],
 ```
+Notice, that options names are without prifixes in config.
 
 ## Actions and Filters
 
