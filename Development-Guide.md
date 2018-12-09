@@ -135,6 +135,8 @@ After making changes to the code in order changes to take effect for background 
 php artisan cache:clear
 ```
 
+Failed background jobs are cleaned once a week in scheduler.
+
 ### Real-time notifications
 
 Modified version of https://github.com/leemason/polycast is used to pass notifications to JavaScript in real time:
