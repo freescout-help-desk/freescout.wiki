@@ -78,6 +78,7 @@ APP_DEBUG=true
 
 ### Naming conventions
 Conventions: https://github.com/alexeymezenin/laravel-best-practices#follow-laravel-naming-conventions
+
 Regular variables: snake_case.
 
 ### JavaScript localization and PHP variables
