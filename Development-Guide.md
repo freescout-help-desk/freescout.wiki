@@ -76,6 +76,10 @@ APP_DEBUG=true
 
 ## Additional Information
 
+### Naming conventions
+Conventions: https://github.com/alexeymezenin/laravel-best-practices#follow-laravel-naming-conventions
+Regular variables: snake_case.
+
 ### JavaScript localization and PHP variables
 
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
