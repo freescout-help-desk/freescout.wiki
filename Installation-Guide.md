@@ -12,6 +12,7 @@
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Checking Installation](#10-checking-installation)
+1. [Troubleshooting](#11-troubleshooting)
 
 ## 1. Prerequisites
 
@@ -299,6 +300,8 @@ ln -s storage/app/public public/storage
 Make sure that your system configuration is fine in `Manage » System`
 
 Got to `Settings » Mail Settings` and set `Mail From` for outgoing system emails (alerts to admin and invitation emails to users).
+
+## 11. Troubleshooting
 
 If you get any errors, check app logs in `Manage » Logs`
 
