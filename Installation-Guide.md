@@ -180,8 +180,6 @@ server {
 
 ### 6.2 Apache
 
-Make sure that Apache **mod_rewrite** is enabled.
-
 Apache virtual host configuration:
 
 ```
@@ -195,6 +193,12 @@ Apache virtual host configuration:
     Require all granted
   </Directory>
 </VirtualHost>
+```
+
+Make sure that Apache **mod_rewrite** is enabled, otherwise you will always receive `404 Not Found` error in browser. To enable **mod_rewrite** do the following:
+```
+sudo a2enmod rewrite
+sudo systemctl restart apache2
 ```
 
 ## 7. Restarting Services
