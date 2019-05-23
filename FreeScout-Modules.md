@@ -11,8 +11,8 @@ By default FreeScout has not any preinstalled modules.
 To install a module:
 
 1. Go to `Maganage > Modules`
-2. Choose a module and enter the [Lincense Key](https://freescout.net/modules/).
-3. Click `Install Module` button.
+2. Choose a module and enter [Lincense Key](https://freescout.net/modules/).
+3. Click "Install Module" button.
 
 If you want to install a custom module:
 
