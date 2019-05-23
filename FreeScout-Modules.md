@@ -6,7 +6,7 @@ Modules allow to extend FreeScout functionality according to your needs. Officia
 
 ## Installing Modules
 
-By default FreeScout has not any preinstalled modules. 
+FreeScout has no preinstalled modules. 
 
 To install a module:
 
