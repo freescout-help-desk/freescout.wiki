@@ -6,7 +6,13 @@ Modules allow to extend FreeScout functionality according to your needs. Officia
 
 ## Installing Modules
 
-Go to `Maganage > Modules` and install modules which you need.
+By default FreeScout has not any preinstalled modules. 
+
+To install a module:
+
+1. Go to `Maganage > Modules`
+2. Choose a module and enter lincense key.
+3. Click `Install Module` button.
 
 If you want to install a custom module:
 
