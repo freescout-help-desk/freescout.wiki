@@ -14,7 +14,7 @@
 1. [Checking Installation](#10-checking-installation)
 1. [Troubleshooting](#11-troubleshooting)
 
-_If you need paid **Installation and Maintenance Services** please let us know [here](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/#idea/258759)._
+_If you need paid **Installation and Configuration Services** please read more [here](https://freescout.net/installation-services/)._
 
 ## 1. Prerequisites
 
