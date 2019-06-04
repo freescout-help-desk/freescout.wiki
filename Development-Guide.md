@@ -48,6 +48,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * Keep in mind that application can be installed in subdirectory.
   * To log exceptions use `\Helper::logException($e);`
   * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
+  * By default Storage::put() saves files in `app/storage/public`, to save in `app/storage` use `Storage::disk('private')->put()`.
 
 ## GitHub Workflow
 
