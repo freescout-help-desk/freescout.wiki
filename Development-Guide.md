@@ -49,7 +49,8 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * To log exceptions use `\Helper::logException($e);`
   * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
   * By default Storage::put() saves files in _app/storage/public_, to save in _app/storage_ use `Storage::disk('private')->put()`.
-  * All assets must be included using `assets` function application to be able to work in subdirectory.
+  * Application must be able to work in a subdirectory.
+  * In templates all assets must be included using `assets` function application to be able to work in subdirectory.
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
 
 ## GitHub Workflow
