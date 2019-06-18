@@ -56,7 +56,7 @@ Use this method only if you can not use console or GIT.
 
 1. Open https://example.com/tools.php
 
-![](https://freescout-helpdesk.github.io/img/screenshots/update.png)
+![](https://freescout-helpdesk.github.io/img/screenshots/tools.png)
 
 2. Enter APP_KEY from your `.env` file and click **Update App** button.
 3. Open and check application.
