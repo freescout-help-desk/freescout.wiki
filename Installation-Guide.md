@@ -16,10 +16,10 @@
 
 _If you need paid **Installation and Configuration Services** please read more [here](https://freescout.net/installation-services/)._
 
-Images & one-click installers:
+## Images & One-click Installers
 
-* [Docker](http://freescout.net/docker/)
-* [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view)
+* [Docker Image](http://freescout.net/docker/)
+* [Fantastico (cPanel, DirectAdmin, ISP Manager, ISP Config)](http://ff3.netenberg.com/visitors/scripts/freescout/view)
 
 ## 1. Prerequisites
 
