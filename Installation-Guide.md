@@ -18,7 +18,7 @@ _If you need paid **Installation and Configuration Services** please read more [
 
 ## 1. Prerequisites
 
-Images & one-click installers
+Images & one-click installers:
 
 * [Docker](http://freescout.net/docker/)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view)
