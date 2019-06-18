@@ -16,12 +16,12 @@
 
 _If you need paid **Installation and Configuration Services** please read more [here](https://freescout.net/installation-services/)._
 
-## 1. Prerequisites
-
 Images & one-click installers:
 
 * [Docker](http://freescout.net/docker/)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view)
+
+## 1. Prerequisites
 
 Prerequisites required to run FreeScout are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc).
 
