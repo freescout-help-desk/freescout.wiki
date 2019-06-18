@@ -19,7 +19,7 @@ _If you need paid **Installation and Configuration Services** please read more [
 ## Images & One-click Installers
 
 * [Docker Image](http://freescout.net/docker/)
-* [Fantastico (cPanel, DirectAdmin, ISP Manager, ISP Config)](http://ff3.netenberg.com/visitors/scripts/freescout/view)
+* [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, DirectAdmin, ISP Manager, ISP Config)
 
 ## 1. Prerequisites
 
