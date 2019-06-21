@@ -21,7 +21,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 ## General Guidelines
 
-  * See [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List).
+  * See tasks in [Todo List](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted).
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/mailbox-api/overview/authentication/)
