@@ -150,7 +150,7 @@ Failed background jobs are cleaned once a week in scheduler.
 
 Modified version of https://github.com/leemason/polycast is used to pass notifications to JavaScript in real time:
 
-1. `App\Subscription` creates BroadcastNotification notifications using `notify()`
+1. `App\Subscription` creates BroadcastNotification notifications using `notify()` and sets a delay to allo undoing.
 1. BroadcastNotification via custom channel RealtimeBroadcastChannel fires RealtimeBroadcastNotificationCreated broadcastable event.
 1. RealtimeBroadcastNotificationCreated event is being processed immediately and `PolycastBroadcaster->broadcast()` method is executed.
 1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
