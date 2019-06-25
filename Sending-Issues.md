@@ -34,4 +34,4 @@ Submit the following [form](https://support.microsoft.com/en-us/getsupport?oaspw
 
 > 550 Ip frequency limited [Blocked IP 123.45.67.890]. http://service.mail.qq.com/cgi-bin/help?subtype=1&&id=20022&&no=1000725
 
-Chinese QQ mail usually does not accept emails from servers located far away from China. Submitting this [form](http://mail.qq.com/cgi-bin/help_feedback_rcverr) usually does not help. Possible solution is to get a [server in Singapore](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) or use one of the [email service providers](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods#user-content-email-service-providers) to send outgoing emails.
+Chinese QQ mail usually does not accept emails from servers located far away from China. Submitting this [form](http://mail.qq.com/cgi-bin/help_feedback_rcverr) usually does not help. Possible solution is to get a [server in Singapore](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) or use one of the [email delivery services](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails#email-delivery-services) to send outgoing emails.
