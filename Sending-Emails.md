@@ -18,6 +18,7 @@ You are free to use any of the existing email delivery services to send emails f
 * [Amazon SES](https://aws.amazon.com/ses/pricing/) — If your are using their [EC2 server](https://aws.amazon.com/ec2/) you get free 62,000 emails sent per month, and $0.10 per 1,000 emails sent thereafter.
 * [Mailgun](https://www.mailgun.com) — 10,000 free emails per month.
 * [SendinBlue](https://www.sendinblue.com/?tap_a=30591-fb13f0&tap_s=294678-0b81e5) - 9,000 free emails per month (300 per day).
+* [Mailjet](https://www.mailjet.com) - 6,000 free emails per month (200 per day), confirmed successfull sending to QQ.com emails.
 * [SendGrid](https://sendgrid.com) — 3,000 free emails per month (100 per day).
 * etc.
 
