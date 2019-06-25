@@ -1,4 +1,4 @@
-Each mailbox in **FreeScout** has an email address. This email is set as a sender for all outgoing emails sent to customers and support agents. Popular webmail providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-webmail-providers) on amount of emails sent per day, so keep this in mind.
+Each mailbox in **FreeScout** has an email address. This email is set as a sender for all outgoing emails sent to customers and support agents. Popular email providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-email-providers) on amount of emails sent per day, so keep this in mind.
 
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via `PHP's mail() function` or `sendmail`).
@@ -10,7 +10,7 @@ There are 3 main approaches for sending emails:
 **FreeScout** provides out of the box the following methods of sending emails to customers and support agents:
 * `PHP's mail() function` — emails are sent from your server.
 * `Sendmail` — emails are sent from your server.
-* `SMTP` — emails are sent from your SMTP server, by webmail provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery service (Mailgun, SendGrid, etc).
+* `SMTP` — emails are sent from your SMTP server, by email provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery service (Mailgun, SendGrid, etc).
 
 ## Email Delivery Services
 You are free to use any of the existing email delivery services to send emails from FreeScout:
@@ -23,12 +23,12 @@ You are free to use any of the existing email delivery services to send emails f
 
 Just sign up with any email delivery service and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
 
-## Send Email Rate Limits for Webmail Providers
+## Send Email Rate Limits for Email Providers
 * **Gmail**: 100-150 emails per day
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
 
-## Popular Webmail Providers SMTP Configuration
+## Popular Email Providers SMTP Configuration
 
 ### Gmail
 * SMTP Server: smtp.gmail.com
