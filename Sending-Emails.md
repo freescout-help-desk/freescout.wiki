@@ -17,8 +17,8 @@ You are free to use any of the existing email delivery services to send emails f
 * [Elastic Email](https://elasticemail.com/account#/create-account?r=bc0975e9-3d6b-462f-be7c-629e7672a4a8) — 150,000 free emails per month (5,000 per day), requires to specify your company address in each outgoing email.
 * [Amazon SES](https://aws.amazon.com/ses/pricing/) — If your are using their [EC2 server](https://aws.amazon.com/ec2/) you get free 62,000 emails sent per month, and $0.10 per 1,000 emails sent thereafter.
 * [Mailgun](https://www.mailgun.com) — 10,000 free emails per month.
-* [SendinBlue](https://www.sendinblue.com/?tap_a=30591-fb13f0&tap_s=294678-0b81e5) - 9,000 free emails per month (300 per day).
-* [Mailjet](https://www.mailjet.com) - 6,000 free emails per month (200 per day). We can confirm successfull sending to QQ.com emails.
+* [SendinBlue](https://www.sendinblue.com/?tap_a=30591-fb13f0&tap_s=294678-0b81e5) - 9,000 free emails per month (300 per day). _We can confirm successfull sending to QQ.com emails._
+* [Mailjet](https://www.mailjet.com) - 6,000 free emails per month (200 per day). _We can confirm successfull sending to QQ.com emails._
 * [SendGrid](https://sendgrid.com) — 3,000 free emails per month (100 per day).
 * etc.
 
