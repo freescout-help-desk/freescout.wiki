@@ -3,7 +3,7 @@ Each mailbox in **FreeScout** has an email address. This email is set as a sende
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via `PHP's mail() function` or `sendmail`).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
-* Use one of the email delivery service to send emails ([see below](#email-delivery-services)).
+* Use one of the [email delivery services](#email-delivery-services) or [email service providers (ESP)](#send-rate-limits-for-email-service-providers-esp) to send emails.
 
 ## FreeScout Email Sending Methods 
 
