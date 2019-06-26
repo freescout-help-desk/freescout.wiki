@@ -10,7 +10,7 @@ There are 3 main approaches for sending emails:
 **FreeScout** provides out of the box the following methods of sending emails to customers and support agents:
 * `PHP's mail() function` — emails are sent from your server.
 * `Sendmail` — emails are sent from your server.
-* `SMTP` — emails are sent from your SMTP server, by email provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery service (Mailgun, SendGrid, etc).
+* `SMTP` — emails are sent from your SMTP server, by email service provider (Gmail, Yahoo, Hotmail, etc.) or by email delivery service (Mailgun, SendGrid, etc).
 
 ## Email Delivery Services
 You are free to use any of the existing email delivery services to send emails from FreeScout:
