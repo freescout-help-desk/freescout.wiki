@@ -24,12 +24,12 @@ You are free to use any of the existing email delivery services to send emails f
 
 Just sign up with any email delivery service and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
 
-## Send Email Rate Limits for Email Providers
+## Send Rate Limits for Email Service Providers (ESP)
 * **Gmail**: 100-150 emails per day
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
 
-## Popular Email Providers SMTP Configuration
+## Popular Email Service Providers SMTP Configuration
 
 ### Gmail
 * SMTP Server: smtp.gmail.com
