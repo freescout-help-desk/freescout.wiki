@@ -19,7 +19,7 @@ You are free to use any of the existing email delivery services to send emails f
 * [Mailgun](https://www.mailgun.com) — 10,000 free emails per month.
 * [SendinBlue](https://www.sendinblue.com/?tap_a=30591-fb13f0&tap_s=294678-0b81e5) - 9,000 free emails per month (300 per day).
 * [Mailjet](https://www.mailjet.com/?tap_a=25852-4bddf6&tap_s=545617-55177a&aff=545617-55177a) - 6,000 free emails per month (200 per day).
-* [SendGrid](https://sendgrid.com) — 3,000 free emails per month (100 per day).
+* [SendGrid](https://sendgrid.com) — 6,000 free emails per month (100 per day).
 * etc.
 
 Just sign up with any email delivery service and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
