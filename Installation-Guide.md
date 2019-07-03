@@ -308,7 +308,7 @@ ln -s storage/app/public public/storage
 
 Make sure that your system configuration is fine in `Manage » System`
 
-Got to `Settings » Mail Settings` and set `Mail From` for outgoing system emails (alerts to admin and invitation emails to users).
+Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
 
 ## 11. Troubleshooting
 
