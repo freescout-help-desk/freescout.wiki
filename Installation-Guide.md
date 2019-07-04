@@ -21,7 +21,7 @@ _If you need paid **Installation and Configuration Services** please read more [
 * [Docker Image](http://freescout.net/docker/)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, DirectAdmin, ISP Manager, ISP Config)
 
-### Tutorials for specific systems
+### Tutorials for Specific Systems
 
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 
