@@ -16,7 +16,7 @@ If there are more than 2 processes running, clear application cache (see #3)
 
 3) Clear application cache to kill all `queue:work` daemons and to remove all jobs mutexes:
 ```
-php artisan cache:clear
+php artisan freescout clear-cache
 ```
 
 4) Check daemon log: `/storage/logs/queue-jobs.log`
