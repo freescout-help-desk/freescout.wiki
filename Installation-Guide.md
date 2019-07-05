@@ -307,7 +307,11 @@ php artisan freescout:create-user
 
 If styles or JavaScripts are working incorrectly, manually create a `/public/storage` symlink:
 ```
-ln -s storage/app/public public/storage
+php artisan storage:link
+```
+or if this console command does not work:
+```
+ln -s /var/www/html/storage/app/public public/storage
 ```
 
 Make sure that your system configuration is fine in `Manage » System`
