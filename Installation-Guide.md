@@ -320,6 +320,8 @@ Make sure that your system configuration is fine in `Manage » System`
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
 
+In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
+
 ## 11. Troubleshooting
 
 If you get any errors, check app logs in `Manage » Logs`
