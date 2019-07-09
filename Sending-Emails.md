@@ -1,9 +1,13 @@
+1. [FreeScout Email Sending Methods](#freescout-email-sending-methods)
+1. [Email Delivery Services](#email-delivery-services)
+1. [Email Service Providers (ESP)](#email-service-providers-esp)
+
 Each mailbox in **FreeScout** has an email address. This email is set as a sender for all outgoing emails sent to customers and support agents. Popular email providers (Gmail, Yahoo, Hotmail, etc.) do have some [limitations](#send-email-rate-limits-for-email-providers) on amount of emails sent per day, so keep this in mind.
 
 There are 3 main approaches for sending emails:
 * Send emails from the server where FreeScout is installed (via `PHP's mail() function` or `sendmail`).
 * Set up your own SMTP server and use it to send emails (for example [Postal](https://github.com/atech/postal)).
-* Use one of the [email delivery services](#email-delivery-services) or [email service providers (ESP)](#email-service-providers-esp) to send emails.
+* Use one of the [email delivery services](#email-delivery-services) (SendGrid, SendinBlue, Mailgun, etc) or [email service providers](#email-service-providers-esp) (Gmail, Office 365, Yahoo, Hotmail, etc.) to send emails.
 
 ## FreeScout Email Sending Methods 
 
