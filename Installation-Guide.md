@@ -16,7 +16,7 @@
 
 ## Introduction
 
-_If you need a paid **Installation and Configuration Services** please read more [here](https://freescout.net/installation-services/).
+_If you need a paid **Installation and Configuration Services** please refer to [this page](https://freescout.net/installation-services/)._
 
 **Images & one-click installers:**
 
