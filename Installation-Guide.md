@@ -295,8 +295,12 @@ If you are receiving the following error message upon logging in:
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
+or 
+> ```
+> file_put_contents(/var/www/html/storage/framework/cache/data/5e/3c/5e3cbbed47195384f39edf30b47d8cd8245cdff8): failed to open stream: Permission denied
+> ```
 
-just run again the following commands:
+it means web server user does not have permissions to write in some folder in `storage`, just run again the following commands:
 > ```
 > sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
 > sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
