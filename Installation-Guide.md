@@ -240,7 +240,7 @@ There are two ways to install the app:
 
 ### 8.1 Using web installer
 
-> If you want to use web installer **DO NOT** create `.env` file manually. If `.env` file exists in the root of your app, web installer won't run.
+> If you want to use web installer **DO NOT** create `.env` file manually. If `.env` file exists in the root of your app, web installer won't run. To run web installer remove `.env` file and `/storage/.installed` file (if exists).
 
 Open web installer https://example.com/install and follow instructions:
 
