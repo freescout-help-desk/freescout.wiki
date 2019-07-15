@@ -212,6 +212,11 @@ sudo a2enmod rewrite
 sudo systemctl restart apache2
 ```
 
+If you receive error 500, try to add the following to the Apache virtual host configuration:
+```
+RewriteBase /
+```
+
 ## 7. Restarting Services
 
 Nginx:
