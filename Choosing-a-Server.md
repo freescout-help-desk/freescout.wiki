@@ -1,6 +1,6 @@
 **FreeScout** can be ran on any hosting which allows to use PHP7 and MySQL/MariaDB 5, even on a shared hosting (for example [DreamHost](https://mbsy.co/mVSLc)). Just keep in mind that shared hostings may have an outgoing mail quota limits (for example [DreamHost](https://mbsy.co/mVSLc) allows 200 recipients per hour). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run **FreeScout**.
 
-If you are planning to send emails via SMTP, keep in mind that some shared hostings may restrict outgoing connection to SMTP ports (25, 587, etc) - so check this with your hosting before your start.
+If you are planning to send emails via SMTP, keep in mind that some shared hostings may restrict outgoing connection to SMTP ports (25, 587, etc) - so check this with your hosting before your start. If ports are closed check with the hosting if one of them can be opened.
 
 If you are planning to send outgoing emails from [your own SMTP server](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods), before starting **FreeScout** installation you need to make sure that SMTP server's IP is not [blacklisted](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check).
 
