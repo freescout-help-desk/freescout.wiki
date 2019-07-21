@@ -335,7 +335,7 @@ In `Settings » Alerts` you can configure receiving alerts by email when some er
 
 If you get any errors, check app logs in `Manage » Logs`
 
-You can also enable debugging to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_):
+You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_):
 ```
 APP_DEBUG=true
 ```
