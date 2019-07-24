@@ -30,9 +30,9 @@ If error occurs:
 This method requires SSH console and GIT.
 
 1. Go to the root of your FreeScout application.
-2. Run upgrade script:
+2. Run update script:
 ```
-tools/upgrade.sh
+tools/update.sh
 ```
 3. Follow instructions.
 
