@@ -18,7 +18,7 @@
 
 _If you need a paid **Installation and Configuration Services** please refer to [this page](https://freescout.net/installation-services/)._
 
-**Images & one-click installers:**
+**Images & one-click installs:**
 
 * [Docker Image](http://freescout.net/docker/)
 * [Softaculous](http://www.softaculous.com/apps/customersupport/FreeScout) (cPanel, Plesk, ISPmanager, H-Sphere, DirectAdmin, InterWorx)
