@@ -22,7 +22,7 @@ _If you need a paid **Installation and Configuration Services** please refer to 
 
 * [Docker Image](http://freescout.net/docker/)
 * [Softaculous](http://www.softaculous.com/apps/customersupport/FreeScout) (cPanel, Plesk, ISPmanager, H-Sphere, DirectAdmin, InterWorx)
-* [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, DirectAdmin, ISP Manager, ISP Config)
+* [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
 
 **Systems-specific tutorials:**
 
