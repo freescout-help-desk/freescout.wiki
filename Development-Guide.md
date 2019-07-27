@@ -52,6 +52,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * Application must be able to work in a subdirectory.
   * In templates all assets must be included using `assets` function application to be able to work in subdirectory.
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
+  * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
 
 ## GitHub Workflow
 
