@@ -12,7 +12,6 @@
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Checking Installation](#10-checking-installation)
-1. [Troubleshooting](#11-troubleshooting)
 
 ## Introduction
 
@@ -297,6 +296,8 @@ Make sure to replace `/var/www/html/` with the path your installation. On some s
 
 Open and check your FreeScout installation at https://example.com
 
+If you get any errors, check app logs in `Manage » Logs`. You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
+
 If you are receiving the following error message upon logging in:
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
@@ -304,6 +305,10 @@ If you are receiving the following error message upon logging in:
 or 
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/5e/3c/5e3cbbed47195384f39edf30b47d8cd8245cdff8): failed to open stream: Permission denied
+> ```
+or
+> ```
+> Error: File '/www/html/public/storage/js/vars.js' does not exist
 > ```
 
 it means web server user does not have permissions to write in some folder in `storage`, just run again the following commands:
@@ -331,12 +336,3 @@ Make sure that your system configuration is fine in `Manage » System`
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
-
-## 11. Troubleshooting
-
-If you get any errors, check app logs in `Manage » Logs`
-
-You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_):
-```
-APP_DEBUG=true
-```
