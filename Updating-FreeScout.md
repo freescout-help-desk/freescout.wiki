@@ -20,10 +20,12 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
 
+Self-updater will throw an error if script hits your `PHP memory size` limit or `PHP max execution time`.
+
 If error occurs:
-- Click `Clear Cache` and `Migrate DB` in `System » Tools`.
-- If still does not work, try to restart updating.
-- If still does not work, open `http://example.com/tools.php` and click `Clear Cache` and `Migrate DB`.
+- Try to update again.
+- If still does not work, open `http://example.com/tools.php` and click `Update Now`.
+- If still does not work, switch to another update method.
 
 ## Method 2. Update using console script
 
