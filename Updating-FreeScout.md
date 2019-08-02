@@ -6,7 +6,7 @@
 
 ***
 
-**Before apdating make sure to backup application files and database.**
+**Before apdating the app make sure to backup application files and database.**
 
 ***
 
