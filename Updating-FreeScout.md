@@ -20,7 +20,7 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
 
-If self-updater script hits your hosting's `PHP memory size` limit or `PHP max execution time` you will see something like `Error occured. Please check your internet connection and try again.`
+If self-updater script hits your hosting's `PHP memory size` limit or `PHP max execution time` you will see something like _"Error occured. Please check your internet connection and try again."_
 
 If error occurs:
 - Try to update again.
