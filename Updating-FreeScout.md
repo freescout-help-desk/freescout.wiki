@@ -22,8 +22,7 @@ If self-updater script hits your hosting's `PHP memory size` limit or `PHP max e
 
 If error occurs:
 - Try to update again.
-- If still does not work, open `http://example.com/tools.php` and click `Update Now`.
-- If still does not work, switch to another update method.
+- If still does not work, switch to another update methods.
 
 ## Method 2. Update using console script
 
