@@ -12,8 +12,6 @@
 
 ## Method 1. Update from web interface
 
-This method is supported starting from version `1.0.3`.
-
 Open FreeScout and go to `Manage » System » Status`. In App Version section click `Check for updates` and follow instructions:
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
