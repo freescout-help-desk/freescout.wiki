@@ -14,6 +14,7 @@
 
 ***
 ### Support Project
-You can support the project by voting for the app at:
+You can support the project by voting for the app:
 * [AlternativeTo](https://alternativeto.net/software/freescout/)
 * [Product Hunt](https://www.producthunt.com/posts/freescout)
+* [AlternativeMe](https://alternative.me/help-scout)
