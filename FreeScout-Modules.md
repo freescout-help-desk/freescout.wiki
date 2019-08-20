@@ -2,7 +2,7 @@ Modules allow to extend FreeScout functionality according to your needs. Officia
 
 ## Official Modules
 
-[FreeScout Modules](https://freescout.net/modules/)
+[FreeScout Modules Directory](https://freescout.net/modules/)
 
 ## Installing Modules
 
@@ -11,8 +11,19 @@ FreeScout has no preinstalled modules.
 To install a module:
 
 1. Go to `Maganage > Modules`
+
 2. Choose a module and enter [Lincense Key](https://freescout.net/modules/).
+![2019-08-20_08-42-15](https://user-images.githubusercontent.com/40499291/63321267-df103400-c328-11e9-80b1-03d70c631d5f.png)
+
 3. Click "Install Module" button.
+
+![2019-08-20_09-00-45](https://user-images.githubusercontent.com/40499291/63321324-0d8e0f00-c329-11e9-8ef7-386706ed0591.png)
+
+4. Click "Activate" button.
+
+![2019-08-20_09-03-02](https://user-images.githubusercontent.com/40499291/63321447-6f4e7900-c329-11e9-95b4-644d2a375c8d.png)
+
+## Custom Modules
 
 If you want to install a custom module:
 
