@@ -11,6 +11,7 @@ To install a module:
 1. Go to `Maganage > Modules`
 
 2. Choose a module and enter [Lincense Key](https://freescout.net/modules/).
+
 ![2019-08-20_08-42-15](https://user-images.githubusercontent.com/40499291/63321267-df103400-c328-11e9-80b1-03d70c631d5f.png)
 
 3. Click "Install Module" button.
