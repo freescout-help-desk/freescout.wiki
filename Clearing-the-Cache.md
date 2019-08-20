@@ -1,4 +1,4 @@
-There are two ways to clear application cache:
+There are three ways to clear application cache:
 
 1) Go to `Manage » System » Tools` and click **Clear Cache**.
 
