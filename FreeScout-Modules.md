@@ -8,7 +8,7 @@ Modules allow to extend FreeScout functionality according to your needs. Officia
 
 To install a module:
 
-1. Go to `Maganage > Modules`
+1. Open your FreeScout and go to `Maganage > Modules`
 
 2. Choose a module and enter [Lincense Key](https://freescout.net/modules/).
 
