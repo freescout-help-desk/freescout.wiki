@@ -24,11 +24,5 @@ If you want to install a custom module:
 If application is not working after installing some module:
 
 1. Check application logs in `System » Logs`
-2. Run the following console command:
-```
-php artisan freescout:clear-cache
-```
-3. If application still not working, remove module from `/Modules` folder and run console command:
-```
-php artisan freescout:clear-cache
-```
+2. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+3. If application still not working, remove module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
