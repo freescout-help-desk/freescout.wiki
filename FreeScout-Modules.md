@@ -22,6 +22,13 @@ To install a module:
 
 ![2019-08-20_09-03-02](https://user-images.githubusercontent.com/40499291/63321447-6f4e7900-c329-11e9-95b4-644d2a375c8d.png)
 
+## Supported Payment Methods for Official Modules
+
+Bank Cards, PayPal, Amazon Pay, Wire Transfer.
+
+![2019-08-21_09-59-08](https://user-images.githubusercontent.com/40499291/63409907-bd7f7d00-c3fa-11e9-9bd1-c60913179e69.png)
+
+
 ## Custom Modules
 
 If you want to install a custom module:
