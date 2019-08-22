@@ -296,7 +296,9 @@ Make sure to replace `/var/www/html/` with the path your installation. On some s
 
 Open and check your FreeScout installation at https://example.com
 
-If you get any errors, check app logs in `Manage » Logs`. You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
+If you get any errors, check app logs in `Manage » Logs`. If you have problems with loading JavaScript, you menu will not work, so you need to check logs on the server in `storage/logs` folder.
+
+You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
 If you are receiving the following error message upon logging in:
 > ```
