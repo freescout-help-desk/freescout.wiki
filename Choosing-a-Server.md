@@ -1,6 +1,16 @@
-**FreeScout** can be ran on any hosting which allows to use PHP7 and MySQL/MariaDB 5, even on a shared hosting (for example [DreamHost](https://mbsy.co/mVSLc)). Just keep in mind that shared hostings may have an outgoing mail quota limits (for example [DreamHost](https://mbsy.co/mVSLc) allows 200 recipients per hour). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run **FreeScout**.
+**FreeScout** can be ran on any hosting which allows to use PHP7 and MySQL/MariaDB 5, even on a shared hosting (for example [DreamHost](https://mbsy.co/mVSLc)). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run **FreeScout**.
 
-If you are planning to send emails via SMTP, keep in mind that some shared hostings may restrict outgoing connection to SMTP ports (25, 587, 2525, etc) - so check this with your hosting before your start. If ports are closed check with the hosting if one of them can be opened. But usually hostings keep open at elast 2525 port, so you should be able to connect to some Email Delivery Services.
+### Cron Jobs
+
+Your server must allow to configure a [cron job](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) to run a command every minute.
+
+### Ports
+
+If you are planning to send emails via SMTP, keep in mind that some shared hostings may restrict outgoing connection to SMTP ports (25, 587, 2525, etc) - so check this with your hosting before your start. If ports are closed check with the hosting if one of them can be opened. But usually hostings keep open at elast 2525 port, so you should be able to connect to some [Email Delivery Services](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#email-delivery-services).
+
+### Sending Emails
+
+If you want to send emails using PHP's mail() function, keep in mind that shared hostings may have an outgoing mail quota limits (for example [DreamHost](https://mbsy.co/mVSLc) allows 200 recipients per hour). 
 
 If you are planning to send outgoing emails from [your own SMTP server](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Methods), before starting **FreeScout** installation you need to make sure that SMTP server's IP is not [blacklisted](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check).
 
