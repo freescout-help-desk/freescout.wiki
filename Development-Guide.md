@@ -1,8 +1,8 @@
 _This guide is for developers only. If you just want to install FreeScout, please follow [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)._
 
 * [Architecture & Philosophy](#architecture--philosophy)
-* [General Guidelines](#general-guidelines)
 * [GitHub Workflow](#github-workflow)
+* [General Guidelines](#general-guidelines)
 * [Step-by-Step Instruction](#step-by-step-instruction)
 * [Additional Information](#additional-information)
 
@@ -18,6 +18,14 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 The idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. FreeScout provides most of the HelpScout features out of the box. Functionality not included in the core is implemented as additional modules.
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep dist small and install/update app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
+
+## GitHub Workflow
+
+1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
+2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
+3. Composer lock file is committed, so dependencies can be quickly installed with `composer install`.
+
+> **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
 ## General Guidelines
 
@@ -53,14 +61,6 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * In templates all assets must be included using `assets` function application to be able to work in subdirectory.
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
-
-## GitHub Workflow
-
-1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
-2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
-3. Composer lock file is committed, so dependencies can be quickly installed with `composer install`.
-
-> **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
 ## Step-by-Step Instruction
 
