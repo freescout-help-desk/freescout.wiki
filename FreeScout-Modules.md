@@ -38,8 +38,8 @@ If you want to install a custom module:
 2. Go to `Maganage > Modules` and activate module.
 
 ## Troubleshooting
-If application is not working after installing some module:
+If application or module is not working after installing some module:
 
-1. Check application logs in `System » Logs`
+1. Check application logs in `System » Logs`.
 2. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
-3. If application still not working, remove module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+3. If application is not functioning at all, remove module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
