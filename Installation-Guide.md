@@ -134,6 +134,10 @@ Web server runs as `www-data` user. The application directory is owned by our sy
 sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
 sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 ```
+Now add your system user **freescout** to `www-data` group to allow edit files and folders created by web server:
+```
+sudo usermod -a -G www-data freescout
+```
 Web installer will need to create `.env` file for you in the root `/var/www/html/` of your application:
 ```
 sudo chgrp www-data /var/www/html
