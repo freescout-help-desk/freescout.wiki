@@ -1,12 +1,16 @@
-**1. Are there any limitations on the number of agents or tickets?**
-
+### Q. Are there any limitations on the number of agents or tickets?
 No. There are no any limitations.
 
-**2. I've fetched emails from my mailbox, but older emails were not fetched. How can I fetch the entire inbox messages?**
+### Q. When I assign a task to someone do they get an email notifying them that they have a task assigned to them?
+Yes, you need to configure Notifications for the user:
+
+<img src="https://user-images.githubusercontent.com/40499291/64145699-7f368480-ce22-11e9-9ead-1ac3ef29ba9b.png" width="300" />
+
+### Q. I've fetched emails from my mailbox, but older emails were not fetched. How can I fetch the entire inbox messages?
 
 Go to `Manage --> System --> Tools` and fetch all undread emails.
 
-**3. Is it possible to forward customer's email to FreeScout and make it look like it came from the customer?**
+### Q. Is it possible to forward customer's email to FreeScout and make it look like it came from the customer?
 
 You can forward email to FreeScout and use "New Conversation" button in the message's dropdown menu:
 
