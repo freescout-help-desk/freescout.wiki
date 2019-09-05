@@ -100,6 +100,11 @@ EXIT;
 
 ## 5. Downloading the Application
 
+Create new SSH user:
+```
+adduser freescout
+```
+
 Create the new directory, set permissions. Make sure to specify your system user instead of **freescout** and replace `/var/www/html` with the path on your server (this is just an example):
 ```
 mkdir -p /var/www/html
