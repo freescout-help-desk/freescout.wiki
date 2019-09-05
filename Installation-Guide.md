@@ -363,7 +363,7 @@ If you forgot your admin password, just create a new admin user via console:
 php artisan freescout:create-user
 ```
 
-If styles or JavaScripts are working incorrectly, manually create a `/public/storage` symlink:
+If styles or JavaScripts are working incorrectly (top menu is not working), manually create a `/public/storage` symlink:
 ```
 php artisan storage:link
 ```
