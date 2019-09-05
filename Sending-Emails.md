@@ -36,6 +36,8 @@ Obtaining Amazon SES SMTP Credentials: https://docs.aws.amazon.com/ses/latest/De
 
 SMTP server address: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
 
+See [this](https://serverfault.com/questions/377093/ec2-instance-is-blocking-all-outbound-connections-how-to-diagnose-fix) if your instance can not connect to Amazon SES or any other external hosts via SMTP or IMAP.
+
 ## Email Service Providers (ESP)
 
 ### Send Rate Limits for Email Service Providers
