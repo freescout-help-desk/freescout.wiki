@@ -28,6 +28,12 @@ You are free to use any of the existing email delivery services to send emails f
 
 Just sign up with any email delivery service and fill out SMTP connection settings in your FreeScout installation under `Manage » Mailboxes » Connection Settings`
 
+### Amazon SES
+
+Regions and Amazon SES: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/regions.html
+
+SMTP server address: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
+
 ## Email Service Providers (ESP)
 
 ### Send Rate Limits for Email Service Providers
