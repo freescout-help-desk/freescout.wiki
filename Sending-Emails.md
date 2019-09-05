@@ -36,7 +36,7 @@ Just sign up with any email delivery service and fill out SMTP connection settin
 
 SMTP server: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
 
-SMTP Port: 465 ([how to open access to external hosts on Amazon](https://serverfault.com/questions/377093/ec2-instance-is-blocking-all-outbound-connections-how-to-diagnose-fix))
+SMTP Port: 465 ([How to open access to external hosts on Amazon instance](https://serverfault.com/questions/377093/ec2-instance-is-blocking-all-outbound-connections-how-to-diagnose-fix))
 
 Encryption: SSL
 
