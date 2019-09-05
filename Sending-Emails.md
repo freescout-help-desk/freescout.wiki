@@ -32,6 +32,8 @@ Just sign up with any email delivery service and fill out SMTP connection settin
 
 Regions and Amazon SES: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/regions.html
 
+Obtaining Amazon SES SMTP Credentials: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-credentials.html
+
 SMTP server address: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
 
 ## Email Service Providers (ESP)
