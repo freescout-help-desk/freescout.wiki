@@ -31,7 +31,7 @@ _If you need a paid **Installation and Configuration Services** please refer to 
 
 Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
 
-You will also need a **mailbox email address** which will be used to fetch incoming emails (and optionally to send outgoing emails). This email can be set up anywhere (Gmail, Yahoo, Office365, Zoho Mail, etc). This email is supposed to be accessed via FreeScout only (all incoming emails will be automatically marked as READ). If in your company you already have a mail server allowing SMTP and IMAP connection, just create a new email address (for example, support@company.com) and use it as a support mailbox email.
+You will also need a **mailbox email address** which will be used to fetch incoming emails (and optionally to send outgoing emails). This email can be set up anywhere (Gmail, Yahoo, Office365, Zoho Mail, etc). This email is supposed to be accessed via FreeScout only, as all incoming emails will be automatically marked as READ. If in your company you already have a mail server allowing SMTP and IMAP connection, just create a new email address (for example, support@company.com) and use it as a support mailbox email.
 
 Make sure to learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails). 
 
