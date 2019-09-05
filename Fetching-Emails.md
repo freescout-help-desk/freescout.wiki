@@ -13,7 +13,7 @@
 * Password: your-password
 * Encryption: SSL
 
-**Error 1 and solution**
+**Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
 
 Allow **Unknown device** at https://myaccount.google.com/u/1/device-activity
@@ -24,6 +24,6 @@ When setting up FreeScout to fetch from a **G Suite** account (as opposed to a f
 2. Toggle **Allow less secure apps** to turn it on. If this setting is not available, the G Suite administrator may have disabled it. See [this support topic for more information](https://support.google.com/accounts/answer/6010255).
 3. In FreeScout, confirm that the "Encryption" dropdown at Mailbox Settings --> Connection Settings --> Fetching Emails is set to "SSL" as opposed to "TLS"
 
-**Error 2 and solution**
+**Possible Error #2**
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
