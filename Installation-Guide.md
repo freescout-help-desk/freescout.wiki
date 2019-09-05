@@ -100,15 +100,10 @@ EXIT;
 
 ## 5. Downloading the Application
 
-Create a new SSH user (if you don't have one):
-```
-adduser freescout
-```
-
-Create the new directory, set permissions. Make sure to specify your system user instead of **freescout** and replace `/var/www/html` with the path on your server (this is just an example):
+Create the new directory, set permissions. Make sure to replace `/var/www/html` with the path on your server (this is just an example):
 ```
 mkdir -p /var/www/html
-sudo chown freescout:freescout /var/www/html
+sudo chown www-data:www-data /var/www/html
 cd /var/www/html
 ```
 
@@ -133,25 +128,19 @@ git checkout master
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
 
-Run the following command to make sure that **freescout** user is the owner of all the files in the application directory:
+Web server runs as **www-data** user. All application files must be owned by **www-data**, so that application can self-update itself. 
+
+Run the following command to make sure that **www-data** user is the owner of all the files in the application directory:
 ```
-chown -R freescout:freescout /var/www/html
+chown -R www-data:www-data /var/www/html
 ```
 
-Web server runs as `www-data` user. The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server (**www-data**).  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
-
-```
-sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
-sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
-```
-Now add your system user **freescout** to `www-data` group to allow edit files and folders created by web server:
+Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by web server. If you are not going to work with files via SSH/FTP just skip this step.
 ```
 sudo usermod -a -G www-data freescout
-```
-Web installer will need to create `.env` file for you in the root `/var/www/html/` of your application:
-```
-sudo chgrp www-data /var/www/html
-sudo chmod ug+rwx /var/www/html
+
+find /var/www/html -type f -exec chmod 664 {} \;    
+find /var/www/html -type d -exec chmod 775 {} \;
 ```
 
 ### 6.1 Nginx
@@ -321,10 +310,10 @@ php artisan freescout:create-user
 
 ## 9. Configuring Cron Jobs
 
-Set up a cron task for **freescout** SSH user (if you don't know how to do it, contact your hosting provider).
+Set up a cron task for **www-data** SSH user (if you don't know how to do it, contact your hosting provider).
 
 ```
-crontab -e
+crontab -u www-data -e
 
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
