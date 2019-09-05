@@ -221,7 +221,7 @@ apt-get update
 apt-get install certbot python-certbot-nginx
 ```
 
-Enable HTTPS on nginx (choose `2: Redirect - Make all requests redirect to secure HTTPS access`):
+Enable HTTPS on nginx (When asked choose option `2: Redirect - Make all requests redirect to secure HTTPS access`):
 ```
 certbot --nginx --register-unsafely-without-email
 certbot renew --dry-run
