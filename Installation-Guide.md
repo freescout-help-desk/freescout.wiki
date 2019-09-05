@@ -12,6 +12,7 @@
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Checking Installation](#10-checking-installation)
+1. [Final Configuration](#11-final-configuration)
 
 ## Introduction
 
