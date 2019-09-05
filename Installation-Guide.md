@@ -156,9 +156,11 @@ sudo chmod ug+rwx /var/www/html
 
 ### 6.1 Nginx
 
-Create a new server config file by copying over the default file:
+Create a new server config:
 ```
 sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/example.com
+rm /etc/nginx/sites-enabled/default
+ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/example.com
 sudo nano /etc/nginx/sites-enabled/example.com
 ```
 
