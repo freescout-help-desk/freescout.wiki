@@ -34,9 +34,11 @@ Just sign up with any email delivery service and fill out SMTP connection settin
 
 * Obtaining Amazon SES SMTP Credentials: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-credentials.html
 
-* SMTP server address: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
+SMTP server: https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-connect.html
 
-See [this](https://serverfault.com/questions/377093/ec2-instance-is-blocking-all-outbound-connections-how-to-diagnose-fix) if your instance can not connect to Amazon SES or any other external hosts via SMTP or IMAP.
+SMTP Port: 465 ([how to open access to external hosts on Amazon](https://serverfault.com/questions/377093/ec2-instance-is-blocking-all-outbound-connections-how-to-diagnose-fix)
+
+Encryption: SSL
 
 ## Email Service Providers (ESP)
 
