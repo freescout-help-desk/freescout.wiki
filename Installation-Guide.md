@@ -133,7 +133,7 @@ git checkout master
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
 
-Run the following to make sure that **freescout** user is the owner of all the files in the project directory:
+Run the following command to make sure that **freescout** user is the owner of all the files in the application directory:
 ```
 chown -R freescout:freescout /var/www/html
 ```
