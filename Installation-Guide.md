@@ -205,7 +205,27 @@ server {
 }
 ```
 
-You can read [here](https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/) about HTTPS for nginx.
+Apply nginx config:
+```
+nginx -t
+service nginx reload
+```
+
+Install Certbot:
+```
+apt-get update
+apt-get install software-properties-common
+add-apt-repository universe
+add-apt-repository ppa:certbot/certbot
+apt-get update
+apt-get install certbot python-certbot-nginx
+```
+
+Enable HTTPS on nginx (choose `2: Redirect - Make all requests redirect to secure HTTPS access`):
+```
+certbot --nginx --register-unsafely-without-email
+certbot renew --dry-run
+```
 
 ### 6.2 Apache
 
