@@ -100,7 +100,7 @@ EXIT;
 
 ## 5. Downloading the Application
 
-Create new SSH user:
+Create a new SSH user (if you don't have one):
 ```
 adduser freescout
 ```
@@ -122,7 +122,7 @@ git clone https://github.com/freescout-helpdesk/freescout .
 ```
 This will install the app from `dist` branch with all the composer dependencies included.
 
-If you are planning to use composer and **contribute to the project**, run also the following commands:
+If you are planning to **contribute to the project**, run also the following commands:
 
 ```
 git pull origin master
@@ -132,6 +132,11 @@ git checkout master
 ## 6. Configuring Web Server
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
+
+Run the following to make sure that **freescout** user is the owner of all the files in the project directory:
+```
+chown -R freescout:freescout /var/www/html
+```
 
 Web server runs as `www-data` user. The application directory is owned by our system user, **freescout**, and is readable but not writable by the web server (**www-data**).  But there are few directories where the web server must be able to write files. So we are changing the group ownership of the `storage` and `bootstrap/cache` directories to **www-data** (or **apache** for CentOS/RedHat):
 
