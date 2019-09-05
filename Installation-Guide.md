@@ -205,7 +205,7 @@ server {
 }
 ```
 
-Apply nginx config:
+Apply Nginx config:
 ```
 nginx -t
 service nginx reload
@@ -221,11 +221,12 @@ apt-get update
 apt-get install certbot python-certbot-nginx
 ```
 
-Enable HTTPS on nginx. When asked choose option `2: Redirect - Make all requests redirect to secure HTTPS access`:
+Enable HTTPS on Nginx and test automatic certificate renewal:
 ```
 certbot --nginx --register-unsafely-without-email
 certbot renew --dry-run
 ```
+When asked choose option `2: Redirect - Make all requests redirect to secure HTTPS access`.
 
 ### 6.2 Apache
 
