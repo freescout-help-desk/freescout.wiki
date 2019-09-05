@@ -321,7 +321,7 @@ php artisan freescout:create-user
 
 ## 9. Configuring Cron Jobs
 
-Set up a cron task for your SSH user (if you don't know how to do it, contact your hosting provider).
+Set up a cron task for **freescout** SSH user (if you don't know how to do it, contact your hosting provider).
 
 ```
 crontab -e
