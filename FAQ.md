@@ -19,3 +19,7 @@ You can forward email to FreeScout and use "New Conversation" button in the mess
 ### What do we need to make a complete backup?
 
 You need to backup Database and `/storage/app/public` folder.
+
+### Does FreeScout make any external or third party API calls?
+
+When you activate some official module (https://freescout.net/modules/), application domain name is sent to https://freescout.net API.
