@@ -53,7 +53,6 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * Every time you create some route, make sure to add it to the \Helper::$menu to properly highlight menu item.
   * Keep in mind that user can be deleted. Deleted user still visible in the past threads, notifications, etc, but does not receive notifications, etc.
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
-  * Keep in mind that application can be installed in subdirectory.
   * To log exceptions use `\Helper::logException($e);`
   * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
   * By default Storage::put() saves files in _app/storage/public_, to save in _app/storage_ use `Storage::disk('private')->put()`.
