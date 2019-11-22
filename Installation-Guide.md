@@ -16,8 +16,6 @@
 
 ## Introduction
 
-_If you need a paid **Installation and Configuration Services** please refer to [this page](https://freescout.net/installation-services/)._
-
 **Images & one-click installs:**
 
 * [Docker Image](http://freescout.net/docker/)
