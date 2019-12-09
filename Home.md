@@ -16,6 +16,7 @@
 ### Support Project
 You can support the project by voting for the app:
 * [AlternativeTo](https://alternativeto.net/software/freescout/)
+* [Software Suggest](https://www.softwaresuggest.com/freescout#user-reviews)
 * [Product Hunt](https://www.producthunt.com/posts/freescout)
 * [Alternative to Zendesk](https://alternative.me/zendesk) (scroll down to FreeScout)
 * [Alternative to Help Scout](https://alternative.me/help-scout) (scroll down to FreeScout)
