@@ -331,7 +331,7 @@ If you get any errors, check app logs in `Manage » Logs`. If you have problems 
 
 You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
-If you are receiving the following error message upon logging in:
+**If you are receiving `failed to open stream` error message upon logging in:**
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
@@ -350,19 +350,21 @@ it means web server user does not have permissions to write in some folder in `s
 > sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 > ```
 
-If you forgot your admin password, just create a new admin user via console:
+**If you forgot your admin password**, just create a new admin user via console:
 ```
 php artisan freescout:create-user
 ```
 
-If styles or JavaScripts are working incorrectly (top menu is not working), manually create a `/public/storage` symlink:
+**If styles or JavaScripts are working incorrectly** (top menu is not working), manually create a `/public/storage` symlink:
 ```
 php artisan storage:link
 ```
-or if this console command does not work:
+or create symlink manually:
 ```
 ln -s /var/www/html/storage/app/public public/storage
 ```
+
+Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see )
 
 ## 11. Final Configuration
 
