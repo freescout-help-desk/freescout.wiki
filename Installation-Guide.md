@@ -364,7 +364,7 @@ or create symlink manually:
 ln -s /var/www/html/storage/app/public public/storage
 ```
 
-Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see )
+Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
 ## 11. Final Configuration
 
