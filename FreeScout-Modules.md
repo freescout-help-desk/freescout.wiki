@@ -1,4 +1,4 @@
-Modules allow to extend FreeScout functionality according to your needs. Official modules are developed and maintained by FreeScout team. Third party modules can be developed by anyone. FreeScout has no preinstalled modules. 
+Modules allow to extend FreeScout functionality according to your needs. All modules are open source (AGPL-3.0 license). Official modules are developed and maintained by FreeScout team. Third party modules can be developed by anyone. FreeScout has no preinstalled modules. 
 
 ## Modules Directory
 
