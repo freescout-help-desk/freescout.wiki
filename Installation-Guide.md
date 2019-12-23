@@ -173,7 +173,6 @@ server {
         try_files $uri $uri/ /index.php?$query_string;
     }
     location ~ \.php$ {
-	try_files $uri =404;
 	fastcgi_split_path_info ^(.+\.php)(/.+)$;
 	fastcgi_pass unix:/run/php/php7.0-fpm.sock;
 	fastcgi_index index.php;
