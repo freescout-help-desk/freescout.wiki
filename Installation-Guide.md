@@ -161,10 +161,11 @@ server {
     listen 80;
     listen [::]:80;
 
-    root /var/www/html/public;
-    index index.php index.html index.htm;
-
     server_name example.com www.example.com;
+
+    root /var/www/html/public;
+
+    index index.php index.html index.htm;
 
     error_log /var/www/html/storage/logs/web-server.log;
 
