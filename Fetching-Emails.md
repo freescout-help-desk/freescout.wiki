@@ -26,4 +26,5 @@ When setting up FreeScout to fetch from a **G Suite** account (as opposed to a f
 
 **Possible Error #2**
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
+
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
