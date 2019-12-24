@@ -3,7 +3,7 @@
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
 1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`
 
-## Popular Email Service Providers IMAP Configurations
+## Popular Email Service Providers IMAP
 
 ### Gmail
 * Protocol: IMAP
@@ -12,6 +12,8 @@
 * Username: your-email@gmail.com
 * Password: your-password
 * Encryption: SSL
+
+On https://myaccount.google.com/lesssecureapps enable "Allow less secure apps"
 
 **Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
