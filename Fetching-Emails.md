@@ -13,7 +13,7 @@
 * Password: your-password
 * Encryption: SSL
 
-On https://myaccount.google.com/lesssecureapps enable "Allow less secure apps"
+On https://myaccount.google.com/lesssecureapps enable "Allow less secure apps".
 
 **Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
