@@ -364,6 +364,11 @@ or create symlink manually:
 ln -s /var/www/html/storage/app/public public/storage
 ```
 
+** If browser push notifications are not working **
+- Make sure that HTTPS is configured.
+- Make sure user has properly configured notification settings.
+- Check app logs in Manage » Logs.
+
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
 ## 11. Final Configuration
