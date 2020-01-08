@@ -24,7 +24,7 @@ To install a module:
 
 ![2019-08-20_09-03-02](https://user-images.githubusercontent.com/40499291/63321447-6f4e7900-c329-11e9-95b4-644d2a375c8d.png)
 
-## Custom Modules
+## Installing Custom Modules
 
 If you want to install a custom module:
 
@@ -54,5 +54,3 @@ No, as modules are already super cheap.
 ### 3. Can you send me a tax invoice?
 
 You receive an invoice to the email address you provide during the payment.
-
-### 4. 
