@@ -24,13 +24,6 @@ To install a module:
 
 ![2019-08-20_09-03-02](https://user-images.githubusercontent.com/40499291/63321447-6f4e7900-c329-11e9-95b4-644d2a375c8d.png)
 
-## Supported Payment Methods for Official Modules
-
-Bank Cards, PayPal, Amazon Pay, Wire Transfer.
-
-![2019-08-21_09-59-08](https://user-images.githubusercontent.com/40499291/63409907-bd7f7d00-c3fa-11e9-9bd1-c60913179e69.png)
-
-
 ## Custom Modules
 
 If you want to install a custom module:
@@ -45,3 +38,21 @@ If application or module is not working after installing some module:
 1. Check application logs in `System » Logs`.
 2. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 3. If application is not functioning at all, remove module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+
+## FAQ
+
+### 1. What payment methods are supported for official modules?
+
+Bank Cards, PayPal, Amazon Pay, Wire Transfer.
+
+![2019-08-21_09-59-08](https://user-images.githubusercontent.com/40499291/63409907-bd7f7d00-c3fa-11e9-9bd1-c60913179e69.png)
+
+### 2. Do you offer bulk discounts?
+
+No, as modules are already super cheap.
+
+### 3. Can you send me a tax invoice?
+
+You receive an invoice to the email address you provide during the payment.
+
+### 4. 
