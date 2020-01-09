@@ -29,3 +29,7 @@ When you activate some [official module](https://freescout.net/modules/), applic
 Todo-list:[ https://freescout.net/request-feature/]( https://freescout.net/request-feature/)
 
 Wish-list: [https://freescout.net/request-feature/](https://freescout.net/request-feature/)
+
+#### Who is begind the project? Is there a list of developers working on the FreeScout?
+
+Some developers are contributing openly, some do not want to be disclosed.
