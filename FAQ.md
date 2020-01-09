@@ -24,12 +24,11 @@ You need to backup Database and `/storage/app/public` folder.
 
 When you activate some [official module](https://freescout.net/modules/), application domain name is sent to https://freescout.net API to register module license.
 
-#### What the roadmap is?
+#### Where can we see FreeScout's roadmap?
 
-Todo-list:[ https://freescout.net/request-feature/]( https://freescout.net/request-feature/)
+* [Todo-list](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted)
+* [Wish-list](https://freescout.net/request-feature/)
 
-Wish-list: [https://freescout.net/request-feature/](https://freescout.net/request-feature/)
-
-#### Who is begind the project? Is there a list of developers working on the FreeScout?
+#### Who is behind the project? Is there a list of developers working on the FreeScout?
 
 Some developers are contributing openly, some do not want to be disclosed.
