@@ -33,6 +33,6 @@ When you activate some [official module](https://freescout.net/modules/), applic
 
 Some developers are contributing openly, some do not want to be disclosed.
 
-### Is there any way to put a contact us form on the website which would create tickets in FreeScout?
+### Is there any way to put on my website a contact us submitting tickets to the FreeScout?
 
 You can use any contact us form available for your CMS. All the form need to to is to send email to your FreeScout mailbox.
