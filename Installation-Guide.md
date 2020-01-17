@@ -22,6 +22,11 @@
 * [Softaculous](http://www.softaculous.com/apps/customersupport/FreeScout) (cPanel, Plesk, ISPmanager, H-Sphere, DirectAdmin, InterWorx)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
 
+**Interactive installation bash-script:**
+```
+curl https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu1804.sh | sh
+```
+
 **Systems-specific tutorials:**
 
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
