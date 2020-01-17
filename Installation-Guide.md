@@ -218,6 +218,11 @@ certbot renew --dry-run
 ```
 When asked choose option `2: Redirect - Make all requests redirect to secure HTTPS access`.
 
+Add to root crontab:
+```
+0 12 * * * /usr/bin/certbot renew --quiet
+```
+
 ### 6.2 Apache
 
 Apache virtual host configuration:
