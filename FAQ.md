@@ -43,3 +43,7 @@ No.
 ### Is there any way to put on my website a contact form submitting tickets to the FreeScout?
 
 You can use any contact form available for your CMS. All the form need to to is to send email to your FreeScout mailbox.
+
+### How can I merge customers?
+
+Open a customer profile, add edditional email addresses and customers will be merged automatically.
