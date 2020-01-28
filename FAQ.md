@@ -36,7 +36,7 @@ When you activate some [official module](https://freescout.net/modules/), applic
 
 Some developers are contributing openly, some do not want to be disclosed.
 
-### Do you also have developers for custom development, managing and helping out?
+### Do you have developers for custom development, managing and helping out?
 
 No.
 
