@@ -61,7 +61,13 @@ No, as modules are already super cheap.
 
 You receive an invoice to the email address you provide during the payment.
 
-### 4. How can I translate modules?
+### 4. Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
+
+Yes. Use `Deactivate the license` button.
+
+![2020-02-06_09-38-06](https://user-images.githubusercontent.com/40499291/73904566-8a577a00-48c4-11ea-81ac-bd896df9ca58.png)
+
+### 5. How can I translate modules?
 
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
