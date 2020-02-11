@@ -387,6 +387,10 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 - Make sure user has properly configured notification settings.
 - Check app logs in Manage » Logs.
 
+**If HTTPS is configured but the app is loading via HTTP instead of HTTPS**
+
+Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
+
 ## 11. Final Configuration
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
