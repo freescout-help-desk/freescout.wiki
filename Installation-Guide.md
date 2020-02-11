@@ -6,6 +6,7 @@
 1. [Configuring Web Server](#6-configuring-web-server)
     1. [Nginx](#61-nginx) 
     1. [Apache](#62-apache) 
+    1. [IIS](#63-iis) 
 1. [Restarting Services](#7-restarting-services)
 1. [Installing the Application](#8-installing-the-application)
     1. [Using web installer](#81-using-web-installer) 
@@ -255,6 +256,12 @@ If you receive error 500, try to add the following to the Apache virtual host co
 ```
 RewriteBase /
 ```
+
+### 6.3 IIS
+
+Import the .htaccess file using URL Rewrite.
+
+Select URL Rewrite > Import Rules > ... > select .htaccess from the public directory > Delete the line highlighted in red.
 
 ## 7. Restarting Services
 
