@@ -263,6 +263,8 @@ Import the .htaccess file using URL Rewrite.
 
 Select URL Rewrite > Import Rules > ... > select .htaccess from the public directory > Delete the line highlighted in red.
 
+Install cygwin.
+
 ## 7. Restarting Services
 
 Nginx:
