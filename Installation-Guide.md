@@ -17,18 +17,18 @@
 
 ## Introduction
 
-**Images & one-click installs:**
+#### Images & one-click installs:
 
 * [Docker Image](http://freescout.net/docker/)
 * [Softaculous](http://www.softaculous.com/apps/customersupport/FreeScout) (cPanel, Plesk, ISPmanager, H-Sphere, DirectAdmin, InterWorx)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
 
-**Interactive installation bash-script (Ubuntu 18.04):**
+#### Interactive installation bash-script (Ubuntu 18.04):
 ```
 curl https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu1804.sh | sh
 ```
 
-**Systems-specific tutorials:**
+#### Systems-specific tutorials:
 
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 
