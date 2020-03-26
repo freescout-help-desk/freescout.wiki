@@ -13,7 +13,10 @@
 
 
 ***
-### Support Project
+### Wish-list
+Missing some features? Suggest features [here](https://freescout.net/request-feature/]).
+
+### Support the Project
 You can support the project by voting for the app:
 * [AlternativeTo](https://alternativeto.net/software/freescout/) (just click on a blue like button)
 * [Product Hunt](https://www.producthunt.com/posts/freescout)
