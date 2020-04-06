@@ -32,6 +32,8 @@ To install a module:
 
 ## 3. Installing Custom Modules
 
+Instruction on developing custom modules can be found [here](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
+
 If you want to install a custom module:
 
 1. Unpack module into `/Modules` folder.
