@@ -3,9 +3,7 @@
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
 1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`
 
-## Popular Email Service Providers IMAP
-
-### Gmail
+## Fetching from Gmail (G Suite)
 * Protocol: IMAP
 * Server: imap.gmail.com
 * Port: 993
