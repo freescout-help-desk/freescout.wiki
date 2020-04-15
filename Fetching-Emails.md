@@ -19,7 +19,7 @@ On https://myaccount.google.com/lesssecureapps enable "Allow less secure apps".
 
 When setting up FreeScout to fetch from a **G Suite** account (as opposed to a free Gmail account), do the following to resolve the above error:
 
-1. As G Suite admin in `Securityand --> Less secure apps` enable **Allow users to manage their access to less secure apps**.
+1. As G Suite admin in `Security --> Less secure apps` enable **Allow users to manage their access to less secure apps**.
 2. While signed in to the G Suite account from which you plan to fetch messages, go to the [less secure apps](https://myaccount.google.com/lesssecureapps) section of the account.
 3. Toggle **Allow less secure apps** to turn it on. If this setting is not available, the G Suite admin may have not enabled it. See [this support topic for more information](https://support.google.com/accounts/answer/6010255).
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
