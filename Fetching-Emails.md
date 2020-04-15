@@ -22,7 +22,7 @@ When setting up FreeScout to fetch from a **G Suite** account (as opposed to a f
 1. As G Suite admin in `Securityand --> Less secure apps` enable **Allow users to manage their access to less secure apps**.
 2. While signed in to the G Suite account from which you plan to fetch messages, go to the [less secure apps](https://myaccount.google.com/lesssecureapps) section of the account.
 3. Toggle **Allow less secure apps** to turn it on. If this setting is not available, the G Suite admin may have not enabled it. See [this support topic for more information](https://support.google.com/accounts/answer/6010255).
-4. In FreeScout, confirm that the "Encryption" dropdown at Mailbox Settings --> Connection Settings --> Fetching Emails is set to "SSL" as opposed to "TLS"
+4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
 ### Possible Error #1
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
