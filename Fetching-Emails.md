@@ -31,7 +31,7 @@ Allow **Unknown device** at https://myaccount.google.com/u/1/device-activity
 
 You may also need to do Google's "Captcha Unlock" (https://accounts.google.com/DisplayUnlockCaptcha) to unblock FreeScout from Gmail if you are getting this error.
 
-If you keep getting this error over and over, make sure you turn on 2FA in your Google account and set up an "App Specific Password" for FreeScout. Google seems less likely to block FreeScout using this method.
+If you keep getting this error over and over, make sure you turn on 2FA in your Google account and set up an ["App Specific Password"](https://www.lifewire.com/get-a-password-to-access-gmail-by-pop-imap-2-1171882) for FreeScout. Google seems less likely to block FreeScout using this method.
 
 ### Possible Error #2
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
