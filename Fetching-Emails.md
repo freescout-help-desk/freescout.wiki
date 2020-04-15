@@ -24,9 +24,10 @@ If you keep getting this error over and over, make sure you turn on 2FA in your 
 
 When setting up FreeScout to fetch from a **G Suite** account (as opposed to a free Gmail account), do the following to resolve the above error:
 
-1. While signed in to the G Suite account from which you plan to fetch messages, go to the [less secure apps](https://myaccount.google.com/lesssecureapps) section of the account.
-2. Toggle **Allow less secure apps** to turn it on. If this setting is not available, the G Suite administrator may have disabled it. See [this support topic for more information](https://support.google.com/accounts/answer/6010255).
-3. In FreeScout, confirm that the "Encryption" dropdown at Mailbox Settings --> Connection Settings --> Fetching Emails is set to "SSL" as opposed to "TLS"
+1. In `Securityand --> Less secure apps` enable `Allow users to manage their access to less secure apps`.
+2. While signed in to the G Suite account from which you plan to fetch messages, go to the [less secure apps](https://myaccount.google.com/lesssecureapps) section of the account.
+3. Toggle **Allow less secure apps** to turn it on. If this setting is not available, the G Suite administrator may have disabled it. See [this support topic for more information](https://support.google.com/accounts/answer/6010255).
+4. In FreeScout, confirm that the "Encryption" dropdown at Mailbox Settings --> Connection Settings --> Fetching Emails is set to "SSL" as opposed to "TLS"
 
 ### Possible Error #2
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
