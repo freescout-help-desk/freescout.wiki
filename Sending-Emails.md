@@ -51,9 +51,7 @@ Encryption: SSL
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
 
-### Popular Email Service Providers SMTP Configuration
-
-#### Gmail (or G Suite)
+### Gmail (or G Suite) SMTP Configuration
 * SMTP Server: smtp.gmail.com
 * Port: 465
 * Username: example@gmail.com
