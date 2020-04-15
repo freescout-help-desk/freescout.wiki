@@ -46,12 +46,12 @@ Encryption: SSL
 
 ## Email Service Providers (ESP)
 
-### Send Rate Limits for Email Service Providers
+#### Send Rate Limits for Email Service Providers
 * **Gmail**: 100-150 emails per day
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
 
-### Gmail (or G Suite) SMTP Configuration
+#### Gmail (or G Suite) SMTP Configuration
 * SMTP Server: smtp.gmail.com
 * Port: 465
 * Username: example@gmail.com
