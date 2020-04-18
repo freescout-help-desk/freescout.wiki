@@ -48,7 +48,7 @@ If you want to install a custom module:
 2. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 3. If application is not functioning at all, remove module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
-#### License for the module has been activated but module has not been downloaded into /www/html/Modules/
+#### License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
 
