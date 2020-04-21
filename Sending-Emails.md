@@ -61,4 +61,12 @@ Encryption: SSL
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable less secure apps [here](https://myaccount.google.com/lesssecureapps?pli=1).
+Enable less secure apps [here](https://myaccount.google.com/lesssecureapps?pli=1). More info [here](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#fetching-from-gmail-g-suite)
+
+#### Yandex.Connect Mail
+* SMTP Server: smtp.yandex.com
+* Port: 465
+* Username: example@domain.com
+* Encryption: SSL
+
+More info [here](https://yandex.com/support/mail/mail-clients.html)
