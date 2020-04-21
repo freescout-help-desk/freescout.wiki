@@ -359,7 +359,7 @@ If you get any errors, check app logs in `Manage » Logs » App Logs`. If you ha
 
 You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
-**If you are receiving `failed to open stream` error message upon logging in:**
+### If you are receiving `failed to open stream` error message upon logging in
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
@@ -378,12 +378,14 @@ it means web server user does not have permissions to write in some folder in `s
 > sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 > ```
 
-**If you forgot your admin password**, just create a new admin user via console:
+### If you forgot your admin password
+Just create a new admin user via console:
 ```
 php artisan freescout:create-user
 ```
 
-**If styles or JavaScripts are working incorrectly** (top menu is not working), manually create a `/public/storage` symlink:
+### If styles or JavaScripts are working incorrectly (top menu is not working)
+Manually create a `/public/storage` symlink:
 ```
 php artisan storage:link
 ```
@@ -393,12 +395,16 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
-**If browser push notifications are not working:**
+### Inline images do not display and attachments lead to 404 errors
+
+See [this issue](https://github.com/freescout-helpdesk/freescout/issues/522) for more details.
+
+### If browser push notifications are not working
 - Make sure that HTTPS is configured.
 - Make sure user has properly configured notification settings.
 - Check app logs in Manage » Logs.
 
-**If HTTPS is configured but the app is loading via HTTP instead of HTTPS**
+### If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
 Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
 
