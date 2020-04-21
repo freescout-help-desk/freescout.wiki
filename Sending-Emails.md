@@ -47,8 +47,8 @@ Encryption: SSL
 ## Email Service Providers (ESP)
 
 #### Send Rate Limits for Email Service Providers
-* **G Suite**: 3000 unique recipients per day
-* **Gmail**: 100-150 emails per day
+* **[G Suite](https://gsuite.google.com/intl/en_sg/pricing.html)** (paid, free for nonprofits): 3000 unique recipients per day
+* **[Yandex.Connect](https://connect.yandex.com/pricing/connect)** (free, unlimited inbox space): 3000 emails per day
 * **Gmail**: 100-150 emails per day
 * **Yahoo**: 500 recipients per day
 * **Hotmail / Live / Outlook**: 100 emails per day
