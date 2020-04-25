@@ -22,6 +22,7 @@
 * [Docker Image](http://freescout.net/docker/)
 * [Softaculous](http://www.softaculous.com/apps/customersupport/FreeScout) (cPanel, Plesk, ISPmanager, H-Sphere, DirectAdmin, InterWorx)
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
+* [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 
 #### Interactive installation bash-script (Ubuntu 18.04):
 ```
