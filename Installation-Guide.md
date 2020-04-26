@@ -12,8 +12,8 @@
     1. [Using web installer](#81-using-web-installer) 
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
-1. [Checking Installation](#10-checking-installation)
-1. [Final Configuration](#11-final-configuration)
+1. [Final Configuration](#10-final-configuration)
+1. [Troubleshooting](#11-troubleshooting)
 
 ## Introduction
 
@@ -352,7 +352,13 @@ crontab -u www-data -e
 
 Make sure to replace `/var/www/html/` with the path your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`)
 
-## 10. Checking Installation
+## 10. Final Configuration
+
+Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
+
+In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
+
+## 11. Troubleshooting
 
 Make sure that your system configuration is fine in `Manage » System`
 
@@ -396,6 +402,10 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
+### FreeScout is crashing as cache files are being created as root
+
+Make sure you don't run any cron jobs under root user.
+
 ### Inline images do not display and attachments lead to 404 errors
 
 See [this issue](https://github.com/freescout-helpdesk/freescout/issues/522) for more details.
@@ -408,9 +418,3 @@ See [this issue](https://github.com/freescout-helpdesk/freescout/issues/522) for
 ### If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
 Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
-
-## 11. Final Configuration
-
-Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
-
-In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
