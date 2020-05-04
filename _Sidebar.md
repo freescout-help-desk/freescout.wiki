@@ -16,7 +16,7 @@
 * [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
 
 **Troubleshooting**
-* [Troubleshooing](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-checking-installation)
+* [Troubleshooing](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting)
 * [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
