@@ -408,7 +408,7 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 
 Make sure you don't run any cron jobs under root user.
 
-### 'Trying to access array offset on value of type null' Erorr
+### `Trying to access array offset on value of type null` Error
 
 Make sure that your console PHP version is < PHP 7.4:
 ```
