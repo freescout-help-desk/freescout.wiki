@@ -6,7 +6,10 @@ To enable multi-factor authentication on a per-user basis, as admin go to [multi
 
 ## 2. Connect phone number to user's account
 
-Log in as the Microsoft Office 365 user at [https://outlook.office365.com/mail/](https://outlook.office365.com/mail/). You will be asked to provide a phone number to which SMS with the code will be sent. If go to [http://myapps.microsoft.com/](http://myapps.microsoft.com/) and 
+Log in as the Microsoft Office 365 user at [https://outlook.office365.com/mail/](https://outlook.office365.com/mail/). You will be asked to provide a phone number to which SMS with the code will be sent.
 
 ## 3. Create App Password in Microsoft Office 365
 
+As an Exchange user go to [https://aka.ms/CreateAppPassword](https://account.activedirectory.windowsazure.com/AppPasswords.aspx) and add an App Password. You can enter any name for the password.
+
+Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings. It may take about 20-30 minutes for the App Password to start working.
