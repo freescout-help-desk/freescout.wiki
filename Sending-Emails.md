@@ -2,6 +2,8 @@
 1. [Email Delivery Services](#2-email-delivery-services-overview)
 1. [Email Service Providers (ESP)](#3-email-service-providers-esp-overview)
 
+## Introduction 
+
 Each mailbox in FreeScout has an **email address**. This email is set as a sender for all outgoing emails sent to customers and support agents.
 
 There are 3 main approaches for sending emails:
