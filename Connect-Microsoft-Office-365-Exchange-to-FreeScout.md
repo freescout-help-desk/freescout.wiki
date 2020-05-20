@@ -6,7 +6,7 @@ To enable multi-factor authentication on a per-user basis, as admin go to [multi
 
 ## 2. Connect phone number to user's account
 
-Log in as the Microsoft Office 365 user at [https://outlook.office365.com/mail/](https://outlook.office365.com/mail/). You will be asked to provide a phone number to which SMS with the code will be sent.
+Log in as the Microsoft Office 365 user at [https://outlook.office365.com/mail/](https://outlook.office365.com/mail/). You will be asked to provide a phone number to which SMS with the code will be sent. Same phone number can be used for different Microsoft Office 365 users.
 
 ## 3. Create App Password in Microsoft Office 365
 
