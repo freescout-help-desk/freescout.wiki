@@ -16,5 +16,7 @@ Follow [this instruction](https://support.google.com/accounts/answer/185839).
 
 Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=en).
 
+![2020-05-21_10-20-45](https://user-images.githubusercontent.com/40499291/82523736-c9949880-9b4c-11ea-9def-0aa7a9fe240f.png)
+
 
 Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings.
