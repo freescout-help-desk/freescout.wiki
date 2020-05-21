@@ -70,7 +70,7 @@ Enable less secure apps [here](https://myaccount.google.com/lesssecureapps?pli=1
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
+Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)). After G Suite enforces [oAuth 2.0 authentication](https://github.com/freescout-helpdesk/freescout/issues/390), App Passwords will continue to work.
 
 #### Microsoft Office 365 Exchange
 * SMTP Server: smtp.office365.com
