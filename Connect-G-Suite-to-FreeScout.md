@@ -10,8 +10,9 @@ As admin go to G Suite [Security --> Basic Settings](https://admin.google.com/bs
 
 Follow [this instruction](https://support.google.com/accounts/answer/185839).
 
-## 3. Create App Password in Microsoft Office 365
+## 3. Create App Password for a G Suite user
 
-As an Exchange user go to [https://aka.ms/CreateAppPassword](https://account.activedirectory.windowsazure.com/AppPasswords.aspx) and add an App Password. You can enter any name for the password.
+Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=en).
 
-Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings. It may take about 20-30 minutes for the App Password to start working.
+
+Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings.
