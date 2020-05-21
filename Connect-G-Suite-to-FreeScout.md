@@ -6,9 +6,9 @@ As admin go to G Suite [Security --> Basic Settings](https://admin.google.com/bs
 
 ![2020-05-21_10-01-33](https://user-images.githubusercontent.com/40499291/82522810-3f4b3500-9b4a-11ea-9a91-5c499402ada2.png)
 
-## 2. Connect phone number to user's account
+## 2. Turn on 2-Step verification for a G Suite user
 
-Log in as the Microsoft Office 365 user at [https://outlook.office365.com/mail/](https://outlook.office365.com/mail/). You will be asked to provide a phone number to which SMS with the code will be sent. Same phone number can be used for different Microsoft Office 365 users.
+Follow [this instruction](https://support.google.com/accounts/answer/185839).
 
 ## 3. Create App Password in Microsoft Office 365
 
