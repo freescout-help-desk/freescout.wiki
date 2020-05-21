@@ -70,7 +70,7 @@ Enable less secure apps [here](https://myaccount.google.com/lesssecureapps?pli=1
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable 2-Step Verification, create an application specific password and use it in FreeScout.
+Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
 
 #### Microsoft Office 365 Exchange
 * SMTP Server: smtp.office365.com
