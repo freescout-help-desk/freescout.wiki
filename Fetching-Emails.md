@@ -8,7 +8,7 @@
 * Server: imap.gmail.com
 * Port: 993
 * Username: your-email@gmail.com
-* Password: [App Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
+* Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 * Encryption: SSL
 
 1. As G Suite admin in `Apps --> G Suite --> Settings for Gmail --> End User Access` make sure that **POP and IMAP access** is enabled.
