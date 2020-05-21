@@ -8,11 +8,11 @@ As admin go to G Suite [Security --> Basic Settings](https://admin.google.com/bs
 
 ## 2. Turn on 2-Step verification for a G Suite user
 
-Follow [this instruction](https://support.google.com/accounts/answer/185839).
+Follow [this instruction](https://support.google.com/accounts/answer/185839). You can use same phone number for different G Suite users.
 
 ![2020-05-21_10-12-58](https://user-images.githubusercontent.com/40499291/82523366-c1882900-9b4b-11ea-8b92-1862405286de.png)
 
-## 3. Create App Password for a G Suite user
+## 3. Create an App Password for a G Suite user
 
 Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=en).
 
