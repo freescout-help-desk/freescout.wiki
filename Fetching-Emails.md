@@ -11,7 +11,7 @@
 * Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 * Encryption: SSL
 
-1. As G Suite admin in `Apps --> G Suite --> Settings for Gmail --> End User Access` make sure that **POP and IMAP access** is enabled.
+1. As G Suite admin in [Apps --> G Suite --> Settings for Gmail --> End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en) make sure that **POP and IMAP access** is enabled.
 2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)). After G Suite enforces [oAuth 2.0 authentication](https://github.com/freescout-helpdesk/freescout/issues/390), App Passwords will continue to work.
 5. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
