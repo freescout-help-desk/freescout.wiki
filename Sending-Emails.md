@@ -78,6 +78,8 @@ Enable 2-Step Verification, create an App Password and use it in FreeScout ([rea
 * Username: example@gmail.com
 * Encryption: TLS
 
+See [this](https://github.com/freescout-helpdesk/freescout/issues/619) issue.
+
 #### Yandex.Connect Mail
 * SMTP Server: smtp.yandex.com
 * Port: 465
