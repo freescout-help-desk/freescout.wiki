@@ -26,7 +26,7 @@
 
 #### Interactive installation bash-script (Ubuntu 18.04):
 ```
-curl https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu1804.sh | sh
+source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu1804.sh)
 ```
 
 #### Systems-specific tutorials:
