@@ -17,3 +17,9 @@ In Microsoft 365 go to `Users --> Active Users --> Select a user --> Mail --> Ma
 ![2020-05-26_14-56-52](https://user-images.githubusercontent.com/40499291/82883072-ad846300-9f61-11ea-8062-029db8e4303a.png)
 
 ![2020-05-26_15-01-26](https://user-images.githubusercontent.com/40499291/82883155-cab93180-9f61-11ea-8de3-8622b682db7e.png)
+
+## 3. Configure fetching from Yandex mail in FreeScout
+
+Set up fetching from Yandex mail into FreeScout:
+
+![2020-05-26_15-10-12](https://user-images.githubusercontent.com/40499291/82884114-04d70300-9f63-11ea-8a9b-adbece820888.png)
