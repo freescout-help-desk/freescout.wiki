@@ -2,6 +2,6 @@ This is a temporary solution for Microsoft Office 365 Exchange until PHP develop
 
 In order to use Microsoft Office 365 Exchange email with FreeScout you need to create an additional mailbox in any Email Service Provider (Yahoo, Yandex, etc) and forward email from Microsoft 365 to this email address.
 
-## 1. Create an additional email (Yandex)
+## 1. Create an additional email (Yandex.com)
 
 Register [here](https://passport.yandex.com/registration) a new email address. For example **test@yandex.com**
