@@ -15,3 +15,5 @@ Register [here](https://passport.yandex.com/registration) a new email address. F
 In Microsoft 365 go to `Users --> Active Users --> Select a user --> Mail --> Manage email forwarding`:
 
 ![2020-05-26_14-56-52](https://user-images.githubusercontent.com/40499291/82883072-ad846300-9f61-11ea-8062-029db8e4303a.png)
+
+![2020-05-26_15-01-26](https://user-images.githubusercontent.com/40499291/82883155-cab93180-9f61-11ea-8de3-8622b682db7e.png)
