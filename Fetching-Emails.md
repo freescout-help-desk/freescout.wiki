@@ -3,7 +3,7 @@
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
 1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`
 
-## Fetching from G Suite
+## G Suite
 * Protocol: IMAP
 * Server: imap.gmail.com
 * Port: 993
@@ -16,7 +16,7 @@
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
-## Fetching from Gmail
+## Gmail
 * Protocol: IMAP
 * Server: imap.gmail.com
 * Port: 993
@@ -39,3 +39,11 @@ If you keep getting this error over and over, make sure you turn on 2FA in your 
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
 
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
+
+## Microsoft 365 Office Exchange
+* Protocol: IMAP
+* Server: outlook.office365.com
+* Port: 993
+* Username: your-email@example.com
+* Password: your-password
+* Encryption: SSL
