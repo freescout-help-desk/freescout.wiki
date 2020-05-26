@@ -44,6 +44,10 @@ This happens due to some issues on your hosting provider, just disable `Validate
 * Protocol: IMAP
 * Server: outlook.office365.com
 * Port: 993
-* Username: your-email@example.com
-* Password: your-password
+* Encryption: SSL
+
+## Yandex.com
+* Protocol: IMAP
+* Server: imap.yandex.com
+* Port: 993
 * Encryption: SSL
