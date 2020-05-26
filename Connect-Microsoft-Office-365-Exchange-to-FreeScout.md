@@ -1,6 +1,6 @@
-You can send emails from FreeScout on behalf of your Microsoft Office 365 Exchange email without any problems (see instruction [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)).
+You can **send** emails from FreeScout on behalf of your Microsoft Office 365 Exchange email without any problems (see instruction [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)).
 
-In order to fetch emails from Microsoft 365 mailbox we are proposing a temporary solution until PHP developers add an oAuth support to PHP IMAP extension (read more [here](https://github.com/freescout-helpdesk/freescout/issues/619)).
+In order to **fetch** emails from Microsoft 365 mailbox we are proposing a temporary solution until PHP developers add an oAuth support to PHP IMAP extension (read more [here](https://github.com/freescout-helpdesk/freescout/issues/619)).
 
 In order to use Microsoft Office 365 Exchange email with FreeScout you need to create an additional mailbox in any Email Service Provider (Yahoo, Yandex, etc), forward emails from Microsoft 365 to this email address and fetch them in FreeScout.
 
