@@ -9,3 +9,9 @@ In order to use Microsoft Office 365 Exchange email with FreeScout you need to c
 Register [here](https://passport.yandex.com/registration) a new email address. For example **test@yandex.com**
 
 ![2020-05-26_14-48-01](https://user-images.githubusercontent.com/40499291/82881826-ee7b7800-9f5f-11ea-9854-8e8c6243e981.png)
+
+## 2. Configure forwarding emails from Microsoft 365
+
+In Microsoft 365 go to `Users --> Active Users --> Select a user --> Mail --> Manage email forwarding`:
+
+![2020-05-26_14-56-52](https://user-images.githubusercontent.com/40499291/82883072-ad846300-9f61-11ea-8062-029db8e4303a.png)
