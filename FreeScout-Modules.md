@@ -76,7 +76,7 @@ Yes. Use `Deactivate the license` button.
 
 ### 5. Can I change module's code according to my needs?
 
-Sure. If you add some awesome features to modules or fix some bugs feel free to send us module, so that we add your updates to Modules Directory.
+Sure. If you add some awesome features to modules or fix some bugs feel free to send us the module, so that we add your updates to Modules Directory.
 
 ### 6. How can I translate modules?
 
