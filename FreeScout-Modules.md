@@ -74,7 +74,11 @@ Yes. Use `Deactivate the license` button.
 
 ![2020-02-06_09-38-06](https://user-images.githubusercontent.com/40499291/73904566-8a577a00-48c4-11ea-81ac-bd896df9ca58.png)
 
-### 5. How can I translate modules?
+### 5. Can I change module's code according to my needs?
+
+Sure. If you add some awesome features to modules or fix some bugs feel free to send us module, so that we add your updates to Modules Directory.
+
+### 6. How can I translate modules?
 
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
