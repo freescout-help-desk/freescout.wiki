@@ -78,7 +78,11 @@ Yes. Use `Deactivate the license` button.
 
 Sure. If you add some awesome features to modules or fix some bugs feel free to send us the module, so that we add your updates to Modules Directory.
 
-### 6. How can I translate modules?
+### 6. Will I receive a support after purchasing a module?
+
+Technical support is limited by fixing bugs.
+
+### 7. How can I translate modules?
 
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
