@@ -70,9 +70,9 @@ You receive an invoice to the email address you provide during the payment.
 
 ### 4. Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
 
-Yes. Use `Deactivate the license` button.
+Yes. Use `Deactivate License` button.
 
-![2020-02-06_09-38-06](https://user-images.githubusercontent.com/40499291/73904566-8a577a00-48c4-11ea-81ac-bd896df9ca58.png)
+![2020-06-14_10-30-42](https://user-images.githubusercontent.com/40499291/84584981-36d4da00-ae2a-11ea-8b0a-a96412c652d7.png)
 
 ### 5. Can I change module's code according to my needs?
 
