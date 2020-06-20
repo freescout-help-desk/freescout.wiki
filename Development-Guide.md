@@ -29,6 +29,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 ## General Guidelines
 
+  * Node.js, VueJS are not used at all.
   * See tasks in [Todo List](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted).
   * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
@@ -38,7 +39,6 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
   * Use only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
   * Always specify length for strings in migrations.
-  * Node.js is not used at all.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
   * Scripts and styles must be included using `Minify::stylesheet` or `Minify::javascript`, as in .htaccess browser caching is enabled in `css` and `js` folders.
   * Class for miscellaneous functions - `App\Misc\Helper`, available via `\Helper` alias.
