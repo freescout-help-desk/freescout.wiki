@@ -60,7 +60,7 @@ Bank Cards, PayPal, Amazon Pay, Wire Transfer.
 
 ![2019-08-21_09-59-08](https://user-images.githubusercontent.com/40499291/63409907-bd7f7d00-c3fa-11e9-9bd1-c60913179e69.png)
 
-### 2. Do you offer bulk discounts?
+### 2. Do you offer bulk discounts? Do you offer discount for nonprofits?
 
 No, as modules are already super cheap.
 
@@ -78,11 +78,15 @@ Yes. Use `Deactivate License` button.
 
 Sure. If you add some awesome features to modules or fix some bugs feel free to send us the module, so that we add your updates to Modules Directory.
 
-### 6. Will I receive a support after purchasing a module?
+### 6. If a module does not work on my FreeScout installation will you help me?
+
+No. FreeScout Team only fixes confirmed bugs in modules, but does not provide a personal assistance. You may need to find a developer who can take a look into your issue.
+
+### 7. Will I receive a support after purchasing a module?
 
 Technical support is limited by fixing bugs.
 
-### 7. How can I translate modules?
+### 8. How can I translate modules?
 
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
