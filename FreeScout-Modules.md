@@ -102,3 +102,7 @@ Module source code will be downloaded into /Modules/ in your FreeScout.
 ### 10. Will it be possible to use module on subdomains?
 
 No. Use `Deactivate License` button to transfer module between domains/subdomains.
+
+### 11. Will all the modules be backward compatible with new FreeScout releases.
+
+Yes.
