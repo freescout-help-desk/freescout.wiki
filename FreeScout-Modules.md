@@ -97,7 +97,7 @@ Technical support is limited to fixing bugs.
 
 ### 9. How will I get the code of the module?
 
-Module source code will be downloaded into /Modules/ in your FreeScout.
+Module source code will be downloaded into /Modules/ folder in your FreeScout.
 
 ### 10. Will it be possible to use module on subdomains?
 
