@@ -84,7 +84,7 @@ No. FreeScout Team only fixes confirmed bugs in modules, but does not provide a 
 
 ### 7. Will I receive a support after purchasing a module?
 
-Technical support is limited by fixing bugs.
+Technical support is limited to fixing bugs.
 
 ### 8. How can I translate modules?
 
@@ -94,3 +94,11 @@ Technical support is limited by fixing bugs.
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
 1. Click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
+
+### 9. How will I get the code of the module?
+
+Module source code will be downloaded into /Modules/ in your FreeScout.
+
+### 10. Will it be possible to use module on subdomains?
+
+No. Use `Deactivate License` button to transfer module between domains/subdomains.
