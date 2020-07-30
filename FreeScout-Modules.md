@@ -72,6 +72,18 @@ You receive an invoice to the email address you provide during the payment.
 
 You can read about taxes [here](https://fastspring.com/docs/about-vat-and-sales-tax/).
 
+### How will I get the code of the module?
+
+Module source code will be downloaded into /Modules/ folder in your FreeScout.
+
+### Will it be possible to use module on subdomains?
+
+No. Use `Deactivate License` button to transfer module between domains/subdomains.
+
+### Will all the modules be backward compatible with new FreeScout releases.
+
+Yes.
+
 ### Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
 
 Yes. Use `Deactivate License` button.
@@ -98,15 +110,3 @@ Technical support is limited to fixing bugs.
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
 1. Click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
-
-### How will I get the code of the module?
-
-Module source code will be downloaded into /Modules/ folder in your FreeScout.
-
-### Will it be possible to use module on subdomains?
-
-No. Use `Deactivate License` button to transfer module between domains/subdomains.
-
-### Will all the modules be backward compatible with new FreeScout releases.
-
-Yes.
