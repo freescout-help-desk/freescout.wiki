@@ -54,39 +54,43 @@ Try to deactivate the license for the module and activate again, it will start d
 
 ## 5. FAQ
 
-### 1. What payment methods are supported for official modules?
+### What payment methods are supported for official modules?
 
 Bank Cards, PayPal, Amazon Pay, Wire Transfer.
 
 ![2019-08-21_09-59-08](https://user-images.githubusercontent.com/40499291/63409907-bd7f7d00-c3fa-11e9-9bd1-c60913179e69.png)
 
-### 2. Do you offer bulk discounts? Do you offer discount for nonprofits?
+### Do you offer bulk discounts? Do you offer discount for nonprofits?
 
 No, as modules are already super cheap.
 
-### 3. Can you send me a tax invoice?
+### Can you send me a tax invoice?
 
 You receive an invoice to the email address you provide during the payment.
 
-### 4. Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
+### Are the pricing inclusive of tax?
+
+You can read about taxes [here](https://fastspring.com/docs/about-vat-and-sales-tax/).
+
+### Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
 
 Yes. Use `Deactivate License` button.
 
 ![2020-06-14_10-30-42](https://user-images.githubusercontent.com/40499291/84584981-36d4da00-ae2a-11ea-8b0a-a96412c652d7.png)
 
-### 5. Can I change module's code according to my needs?
+### Can I change module's code according to my needs?
 
 Sure. If you add some awesome features to modules or fix some bugs feel free to send us the module, so that we add your updates to Modules Directory.
 
-### 6. If a module does not work on my FreeScout installation will you help me?
+### If a module does not work on my FreeScout installation will you help me?
 
 No. FreeScout Team only fixes confirmed bugs in modules, but does not provide a personal assistance. You may need to find a developer who can take a look into your issue.
 
-### 7. Will I receive a support after purchasing a module?
+### Will I receive a support after purchasing a module?
 
 Technical support is limited to fixing bugs.
 
-### 8. How can I translate modules?
+### How can I translate modules?
 
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
@@ -95,14 +99,14 @@ Technical support is limited to fixing bugs.
 1. Click `Publish translations` to apply translations in your app.
 1. Click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
 
-### 9. How will I get the code of the module?
+### How will I get the code of the module?
 
 Module source code will be downloaded into /Modules/ folder in your FreeScout.
 
-### 10. Will it be possible to use module on subdomains?
+### Will it be possible to use module on subdomains?
 
 No. Use `Deactivate License` button to transfer module between domains/subdomains.
 
-### 11. Will all the modules be backward compatible with new FreeScout releases.
+### Will all the modules be backward compatible with new FreeScout releases.
 
 Yes.
