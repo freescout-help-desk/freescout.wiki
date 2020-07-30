@@ -90,6 +90,10 @@ Yes. Use `Deactivate License` button.
 
 ![2020-06-14_10-30-42](https://user-images.githubusercontent.com/40499291/84584981-36d4da00-ae2a-11ea-8b0a-a96412c652d7.png)
 
+### Can I use same license for test and production domain?
+
+No. You need a separate license for each domain.
+
 ### Can I change module's code according to my needs?
 
 Sure. If you add some awesome features to modules or fix some bugs feel free to send us the module, so that we add your updates to Modules Directory.
