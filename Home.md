@@ -17,9 +17,4 @@
 Missing some features? Suggest features [here](https://freescout.net/request-feature/]).
 
 ### Support the Project
-You can support the project by voting for the app:
-* [AlternativeTo](https://alternativeto.net/software/freescout/) (just click on a blue like button)
-* [Product Hunt](https://www.producthunt.com/posts/freescout)
-* [Alternative to Zendesk](https://alternative.me/zendesk) (scroll down to FreeScout)
-* [Alternative to Help Scout](https://alternative.me/help-scout) (scroll down to FreeScout)
-* [Software Suggest](https://www.softwaresuggest.com/freescout)
+You can support the project by [voting for the app](https://github.com/freescout-helpdesk/freescout/issues/288).
