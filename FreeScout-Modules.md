@@ -72,6 +72,10 @@ You receive an invoice to the email address you provide during the payment.
 
 You can read about taxes [here](https://fastspring.com/docs/about-vat-and-sales-tax/).
 
+### Where can I find license codes after purchasing?
+
+Find an email with "[FreeScout] Purchase Receipt" subject in your mailbox (make sure to check a spam folder).
+
 ### How will I get the code of the module?
 
 Module source code will be downloaded into /Modules/ folder in your FreeScout.
