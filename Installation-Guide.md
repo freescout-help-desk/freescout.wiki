@@ -408,16 +408,11 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 
 Make sure you don't run any cron jobs under root user.
 
-### `Trying to access array offset on value of type null` Error
-
-Make sure that your console PHP version is < PHP 7.4:
-```
-php -v
-```
-
 ### Inline images do not display and attachments lead to 404 errors
 
-See [this issue](https://github.com/freescout-helpdesk/freescout/issues/522) for more details.
+In Manage » System make sure that directories are writable.
+
+If you are using Nginx, make sure it has correct [config](#61-nginx).
 
 ### If browser push notifications are not working
 - Make sure that HTTPS is configured.
