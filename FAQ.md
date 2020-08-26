@@ -4,6 +4,10 @@ No. There are no any limitations.
 ### Is there any migration tool which can be used to migrate to FreeScout from another help desk?
 No for now. Migration will be possible after FreeScout API will be implemented ([#148](https://github.com/freescout-helpdesk/freescout/issues/148)).
 
+### How do customers create their own conversations?
+
+Customers create conversations by sending emails to the mailbox's email address.
+
 ### When I assign a task to someone do they get an email notifying them that they have a task assigned to them?
 Yes, you need to configure Notifications for the user:
 
