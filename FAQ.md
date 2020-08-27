@@ -6,7 +6,7 @@ No for now. Migration will be possible after FreeScout API will be implemented (
 
 ### How do customers create their own conversations?
 
-Customers create conversations by sending emails to the mailbox's email address.
+Customers create conversations by sending emails to the mailbox's email address. If you have a website you can add some contact form to your website and make it send an email to the mailbox's email address.
 
 ### When I assign a task to someone do they get an email notifying them that they have a task assigned to them?
 Yes, you need to configure Notifications for the user:
