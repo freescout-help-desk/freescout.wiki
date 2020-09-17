@@ -422,3 +422,7 @@ If you are using Nginx, make sure it has correct [config](#61-nginx).
 ### If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
 Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
+
+### Emails are not delivered
+
+See [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
