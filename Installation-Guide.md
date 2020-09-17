@@ -425,4 +425,4 @@ Set correct APP_URL in .env file and clear the cache in Manage » System » Tool
 
 ### Emails are not delivered
 
-See [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
