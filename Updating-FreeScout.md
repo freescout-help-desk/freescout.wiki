@@ -2,7 +2,7 @@
 * [Method 2. Update using console script](#method-2-update-using-console-script)
 * [Method 3. Update using GIT](#method-3-update-using-git)
 * [Method 4. Manual updating](#method-4-manual-updating)
-
+* [Troubleshooting](#troubleshooting)
 
 ***
 
