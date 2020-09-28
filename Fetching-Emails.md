@@ -26,7 +26,7 @@
 
 On https://myaccount.google.com/lesssecureapps enable "Allow less secure apps".
 
-### Possible Error #1
+**Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
 
 Allow **Unknown device** at https://myaccount.google.com/u/1/device-activity
@@ -35,7 +35,7 @@ You may also need to do Google's "Captcha Unlock" (https://accounts.google.com/D
 
 If you keep getting this error over and over, make sure you turn on 2FA in your Google account and set up an ["App Specific Password"](https://www.lifewire.com/get-a-password-to-access-gmail-by-pop-imap-2-1171882) for FreeScout. Google seems less likely to block FreeScout using this method.
 
-### Possible Error #2
+**Possible Error #2**
 > imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
 
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
@@ -45,6 +45,8 @@ This happens due to some issues on your hosting provider, just disable `Validate
 * Server: outlook.office365.com
 * Port: 993
 * Encryption: SSL
+
+Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Microsoft-Office-365-Exchange-to-FreeScout) instruction.
 
 ## Yandex.com
 * Protocol: IMAP
