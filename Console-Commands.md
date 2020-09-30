@@ -13,8 +13,11 @@ php artisan freescout:clear-cache
 Clear application cache and cache the config.
 
 ### Fetch emails
+
+Fetch all emails for the last 3 days:
+
 ```
-php artisan freescout:fetch-emails --days=3
+php artisan freescout:fetch-emails --days=3 --unseen=0
 ```
 
 Fetch emails from mailboxes.
