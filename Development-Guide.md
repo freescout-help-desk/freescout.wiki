@@ -60,6 +60,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * In templates and PHP all assets must be included using `assets` function application to be able to work in subdirectory.
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
+  * Instead of `json_decode()` use `\Helper::jsonDecode()`.
 
 ## Step-by-Step Instruction
 
