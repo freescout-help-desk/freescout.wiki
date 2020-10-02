@@ -47,11 +47,11 @@ If you want to install a custom module:
 
 2) Make sure you have PHP `curl` extension enabled.
 
-3) Make sure that /Modules folder is writable by web server user.
+3) Make sure that /Modules folder is writable by the web server user.
 
 Try to install the module again.
 
-#### Application or module is not working after installing some module
+#### Application or module is not working after installing a module
 
 1. Check application logs in "Manage » System » Logs".
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
