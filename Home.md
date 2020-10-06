@@ -15,7 +15,7 @@
 
 ***
 ### Feature Requests
-Missing some features? Suggest features [here](https://freescout.net/request-feature/]).
+Missing some features? Suggest features [here](https://freescout.net/request-feature/).
 
 ### Support the Project
 You can support the project by [voting for the app](https://github.com/freescout-helpdesk/freescout/issues/288).
