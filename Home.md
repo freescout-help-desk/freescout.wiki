@@ -10,11 +10,12 @@
 * [Installation](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
-* [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate)
+* [Feature Requests](#feature-requests)
+* [Support the Project](#support-the-project)
 
 
 ***
-### Wish-list
+### Feature Requests
 Missing some features? Suggest features [here](https://freescout.net/request-feature/]).
 
 ### Support the Project
