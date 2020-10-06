@@ -10,8 +10,6 @@
 * [Installation](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
-* [Feature Requests](#feature-requests)
-* [Support the Project](#support-the-project)
 
 
 ***
