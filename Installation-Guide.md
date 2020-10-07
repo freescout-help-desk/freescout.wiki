@@ -416,8 +416,9 @@ If you are using Nginx, make sure it has correct [config](#61-nginx).
 
 ### If browser push notifications are not working
 - Make sure that HTTPS is configured.
-- Make sure user has properly configured notification settings.
+- Make sure user has properly configured Notification Settings.
 - Check app logs in Manage » Logs.
+- Make sure that "Mute Notifications" option is disabled for the user.
 
 ### If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
