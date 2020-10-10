@@ -62,6 +62,10 @@ Try to install the module again.
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
 
+#### I'm activating the module but it stays inactive
+
+Try to clear the cache in "Manage » System » Tools".
+
 ## 5. FAQ
 
 ### What payment methods are supported for official modules?
