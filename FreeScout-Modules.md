@@ -42,12 +42,15 @@ If you want to install a custom module:
 
 ### 4. Troubleshooting
 
-#### "Error occured downloading the module".
-1) Check errors in Manage >> Logs >> App Logs.
+#### "Error occurred downloading the module".
 
-2) Make sure you have PHP `curl` extension enabled.
+1) Make sure that everything is ok in "Manage » System » Status", especially file permissions.
 
-3) Make sure that /Modules folder is writable by the web server user.
+2) Check errors in Manage >> Logs >> App Logs.
+
+3) Make sure you have PHP `curl` extension enabled.
+
+4) Make sure that /Modules folder is writable by the web server user.
 
 Try to install the module again.
 
