@@ -427,3 +427,7 @@ Set correct APP_URL in .env file and clear the cache in Manage » System » Tool
 ### Emails are not delivered
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
+
+### Emails are not fetched
+
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
