@@ -387,6 +387,8 @@ it means web server user does not have permissions to write in some folder in `s
 > sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
 > ```
 
+Also make sure that cron version of the PHP is not messing up file permissions.
+
 ### If you forgot your admin password
 Just create a new admin user via console:
 ```
