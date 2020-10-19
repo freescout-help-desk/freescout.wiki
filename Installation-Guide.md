@@ -368,7 +368,7 @@ If you get any errors, check app logs in `Manage » Logs » App Logs`. If you ha
 
 You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
-### If you are receiving `failed to open stream` error message upon logging in
+### If you are receiving `failed to open stream` error message
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
