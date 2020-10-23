@@ -61,6 +61,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
   * Instead of `json_decode()` use `\Helper::jsonDecode()`.
+  * DB tables should always have `id` field to avoid [this](https://github.com/laravel/framework/issues/33238).
 
 ## Step-by-Step Instruction
 
