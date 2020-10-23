@@ -389,6 +389,15 @@ it means web server user does not have permissions to write in some folder in `s
 
 Also make sure that cron version of the PHP is not messing up file permissions.
 
+### queue:work is not running
+
+Try to add to add the following cron task:
+```
+crontab -u www-data -e
+
+* * * * * php /var/www/html/artisan queue:work --queue='emails,default' --sleep=5 --tries=1 >> /dev/null 2>&1
+```
+
 ### If you forgot your admin password
 Just create a new admin user via console:
 ```
