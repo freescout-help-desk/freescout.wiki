@@ -391,7 +391,7 @@ Also make sure that cron version of the PHP is not messing up file permissions.
 
 ### queue:work is not running
 
-Try to add to add the following cron task:
+Try to add to add the following cron job:
 ```
 crontab -u www-data -e
 
