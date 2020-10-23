@@ -398,6 +398,8 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan queue:work --queue='emails,default' --sleep=5 --tries=1 >> /dev/null 2>&1
 ```
 
+On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.0).
+
 ### If you forgot your admin password
 Just create a new admin user via console:
 ```
