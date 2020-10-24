@@ -27,6 +27,10 @@ Yes, you need to configure Notifications for the user:
 
 4. Make sure that emails successfully sent in "Manage » Logs » Outgoing Emails".
 
+### Is it possible to configure SLA rules?
+
+Use [Workflows](https://freescout.net/module/workflows/) module.
+
 ### I've fetched emails from my mailbox, but older emails were not fetched. How can I fetch the entire inbox messages?
 
 Go to `Manage » System » Tools` and fetch all undread emails.
