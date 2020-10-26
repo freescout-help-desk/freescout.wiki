@@ -6,13 +6,6 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 * [Step-by-Step Instruction](#step-by-step-instruction)
 * [Additional Information](#additional-information)
 
-
-***
-**Please don't expect that every your idea or suggestion will be accepted. Also no need to behave like a project manager after your first pull request has been approved (sometimes it happens to contributors). Try to stay humble.**
-
-**_FreeScout Team_**
-***
-
 ## Architecture & Philosophy
 
 The idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Let's keep it simple and stick to the HelpScout design and functionality, no need to reinvent the wheel. FreeScout provides most of the HelpScout features out of the box. Functionality not included in the core is implemented as additional modules.
@@ -24,6 +17,8 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
 2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
 3. Composer lock file is committed, so dependencies can be quickly installed with `composer install`.
+
+Use Composer 1.x.
 
 > **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
