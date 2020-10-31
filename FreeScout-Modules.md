@@ -65,9 +65,12 @@ Try to install the module again.
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
 
-#### I'm activating the module but it stays inactive
+#### I'm activating/deactivating a module but it stays inactive/active.
 
-Try to clear the cache in "Manage » System » Tools".
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command under root to make www-data user an owner of all the FreeScout files.
+```
+chown -R www-data:www-data /var/www/html
+```
 
 ## 5. FAQ
 
