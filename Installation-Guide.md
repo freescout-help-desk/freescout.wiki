@@ -140,7 +140,7 @@ Web server runs as **www-data** user. All application files must be owned by **w
 
 Run the following command to make sure that **www-data** user is the owner of all the files in the application directory:
 ```
-chown -R www-data:www-data /var/www/html
+sudo chown -R www-data:www-data /var/www/html
 ```
 
 Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by web server. If you are not going to work with files via SSH/FTP just skip this step.
@@ -383,8 +383,7 @@ or
 
 it means web server user does not have permissions to write in some folder in `storage`, just run again the following commands:
 > ```
-> sudo chgrp -R www-data storage bootstrap/cache public/css/builds public/js/builds
-> sudo chmod -R ug+rwx storage bootstrap/cache public/css/builds public/js/builds
+> sudo chown -R www-data:www-data /var/www/html
 > ```
 
 Also make sure that cron version of the PHP is not messing up file permissions.
@@ -402,9 +401,9 @@ On some shared hostings you may need to specify the full path to the PHP executa
 
 ### I'm activating (deactivating) a module but it stays inactive (active)
 
-It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command under the root user to make www-data user an owner of all the FreeScout files:
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command to make www-data user an owner of all the FreeScout files:
 ```
-chown -R www-data:www-data /var/www/html
+sudo chown -R www-data:www-data /var/www/html
 ```
 
 ### If you forgot your admin password
