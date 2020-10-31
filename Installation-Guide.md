@@ -145,7 +145,7 @@ chown -R www-data:www-data /var/www/html
 
 Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by web server. If you are not going to work with files via SSH/FTP just skip this step.
 ```
-sudo usermod -a -G www-data freescout
+sudo  usermod -g www-data freescout
 
 find /var/www/html -type f -exec chmod 664 {} \;    
 find /var/www/html -type d -exec chmod 775 {} \;
