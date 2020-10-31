@@ -400,7 +400,7 @@ crontab -u www-data -e
 
 On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.0).
 
-### I'm activating/deactivating a module but it stays inactive/active.
+### I'm activating/deactivating a module but it stays inactive/active
 
 It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command under the root user to make www-data user an owner of all the FreeScout files:
 ```
