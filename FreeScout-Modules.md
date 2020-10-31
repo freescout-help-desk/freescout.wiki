@@ -67,7 +67,7 @@ Try to deactivate the license for the module and activate again, it will start d
 
 #### I'm activating (deactivating) a module but it stays inactive (active).
 
-It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache ([Read more](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server)). Run the following command to make www-data user an owner of all the FreeScout files:
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server)). Run the following command to make www-data user an owner of all the FreeScout files:
 ```
 sudo chown -R www-data:www-data /var/www/html
 ```
