@@ -35,6 +35,10 @@ Use [Workflows](https://freescout.net/module/workflows/) module.
 
 Go to `Manage » System » Tools` and fetch all undread emails.
 
+### Is it possible to set priorities for tickets?
+
+Use [Custom Fields](https://freescout.net/module/custom-fields/) module.
+
 ### When viewing a ticket in FreeScout, the original formatting and styles are removed
 
 Some styles are removed not to break FreeScout layout. You can view original email like this:
