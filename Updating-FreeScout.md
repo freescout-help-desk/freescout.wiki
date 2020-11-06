@@ -24,7 +24,7 @@ If self-updater script fails:
 
 ## Method 2. Update using console script
 
-This method requires SSH console and GIT.
+This method requires SSH console and GIT. Make sure to use Composer 1.x.
 
 1. Go to the root of your FreeScout application.
 2. Run update script:
