@@ -67,7 +67,7 @@ First thing you need to do is to check logs in `/storage/logs`.
 - Try to update again.
 - If still does not work, switch to another update methods.
 
-**If you are facing database error**
+**If you are facing a database error**
 
 Try to run Migration via https://example.com/tools.php or by executing console command:
 ```
