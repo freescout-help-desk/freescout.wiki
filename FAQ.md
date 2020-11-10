@@ -39,6 +39,10 @@ Go to `Manage » System » Tools` and fetch all undread emails.
 
 Use [Custom Fields](https://freescout.net/module/custom-fields/) module.
 
+### How to send an email to a customer on closing a support ticket?
+
+Use [Workflows](https://freescout.net/module/workflows/) module.
+
 ### When viewing a ticket in FreeScout, the original formatting and styles are removed
 
 Some styles are removed not to break FreeScout layout. You can view original email like this:
