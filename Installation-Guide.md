@@ -241,7 +241,7 @@ Add to root crontab:
 0 12 * * * /usr/bin/certbot renew --quiet
 ```
 
-If you want to set up the FreeScout behind Nginx proxy see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/887).
+If you want to set up the FreeScout behind **Nginx proxy** see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/887).
 
 ### 6.2 Apache
 
