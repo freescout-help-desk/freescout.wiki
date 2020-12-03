@@ -132,6 +132,8 @@ Technical support is limited to fixing bugs.
 
 ### How can I translate modules?
 
+Before translating make sure that you have the latest version of the FreeScout installed.
+
 1. Log in as admin and go to `Manage » Translate`.
 1. Click `Import translations`.
 1. Choose a group in the dropdown to display translations.
