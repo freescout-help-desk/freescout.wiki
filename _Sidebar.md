@@ -13,6 +13,7 @@
 
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
+* [OAuth for Google & Office 365](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365)
 * [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
 
 **Troubleshooting**
