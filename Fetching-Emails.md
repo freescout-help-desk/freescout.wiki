@@ -52,7 +52,7 @@ This happens due to some issues on your hosting provider, just disable `Validate
 * Port: 993
 * Encryption: SSL
 
-Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Microsoft-Office-365-Exchange-to-FreeScout) instruction.
+Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Microsoft-Office-365-Exchange-to-FreeScout) instruction for OAuth.
 
 ## Yandex.com
 * Protocol: IMAP
