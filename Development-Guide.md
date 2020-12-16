@@ -8,7 +8,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 
 ## Architecture & Philosophy
 
-The main idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Before adding features to the core we are making sure that they are really needed by analysing [GitHub Forum](https://github.com/freescout-helpdesk/freescout/issues), [feature requests](https://freescout.net/request-feature/) and emails to the support. Functionality not included in the core is implemented as additional modules.
+The main idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Before adding features to the core we are making sure that they are really needed by analysing [GitHub Forum](https://github.com/freescout-helpdesk/freescout/issues), [feature requests](https://freescout.net/request-feature/) and emails to the support. We don't include in the core features required for example by 1% of users, such functionality can be implemented as custom modules.
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep dist small and install/update app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
