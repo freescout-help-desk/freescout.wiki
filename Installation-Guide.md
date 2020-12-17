@@ -358,6 +358,8 @@ Make sure to replace `/var/www/html/` with the path to your installation. On som
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
 
+In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
+
 ## 10. Final Configuration
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
