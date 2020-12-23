@@ -159,9 +159,9 @@ Modified version of https://github.com/leemason/polycast is used to pass notific
 
 Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)). See how to use actions & filters in the [Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
 
-**Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Aaction%22)).
+**Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Aaction%22))
 
-**Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Afilter%22)).
+**Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Afilter%22))
 
 ### Folders
 
