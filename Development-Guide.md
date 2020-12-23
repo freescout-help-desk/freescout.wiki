@@ -157,7 +157,7 @@ Modified version of https://github.com/leemason/polycast is used to pass notific
 
 ### Actions and Filters
 
-Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)).
+Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)). See how to use actions & filters in the [Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
 
 **Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up.
 
