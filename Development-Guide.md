@@ -12,6 +12,8 @@ The main idea is to keep FreeScout core **neat and clean** and not to turn appli
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep the dist as small as possible and install & update the app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
+Also keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Any askpect of the application can be adjusted using custom modules and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters).
+
 ## GitHub Workflow
 
 1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
