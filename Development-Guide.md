@@ -3,8 +3,8 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 * [Architecture & Philosophy](#architecture--philosophy)
 * [Contributing Policy](#contributing-policy)
 * [GitHub Workflow](#github-workflow)
-* [General Guidelines](#general-guidelines)
 * [Step-by-Step Instruction](#step-by-step-instruction)
+* [Development Guidelines](#development-guidelines)
 * [Additional Information](#additional-information)
 
 ## Architecture & Philosophy
@@ -29,7 +29,24 @@ Use Composer 1.x.
 
 > **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
-## General Guidelines
+## Step-by-Step Instruction
+
+1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
+1. Run `composer install`
+1. Run the following command to populate test data into your database: `php artisan db:seed`
+1. Enable debugging via `.env` file:
+```
+APP_ENV=local
+APP_DEBUG=true
+```
+4. Make sure that the feature you are going to develop is not being currently developed by someone else by checking [Tasks](https://github.com/freescout-helpdesk/freescout/projects/1).
+1. **Comment on the current task or create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature.**
+1. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
+1. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
+1. Write or adapt tests as needed.
+1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
+
+## Development Guidelines
 
   * Node.js, VueJS are not used at all.
   * See tasks in [Todo List](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted).
@@ -64,23 +81,6 @@ Use Composer 1.x.
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
   * Instead of `json_decode()` use `\Helper::jsonDecode()`.
   * DB tables should always have `id` field to avoid [this](https://github.com/laravel/framework/issues/33238).
-
-## Step-by-Step Instruction
-
-1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
-1. Run `composer install`
-1. Run the following command to populate test data into your database: `php artisan db:seed`
-1. Enable debugging via `.env` file:
-```
-APP_ENV=local
-APP_DEBUG=true
-```
-4. Make sure that the feature you are going to develop is not being currently developed by someone else by checking [Tasks](https://github.com/freescout-helpdesk/freescout/projects/1).
-1. **Comment on the current task or create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to let others know that you are developing this or that feature.**
-1. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
-1. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
-1. Write or adapt tests as needed.
-1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
 
 ## Additional Information
 
