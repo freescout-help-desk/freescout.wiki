@@ -17,6 +17,8 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters). Inability to understand this may lead to the ban of your account.
 
+See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of how contribution should not be done.
+
 ## GitHub Workflow
 
 1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
