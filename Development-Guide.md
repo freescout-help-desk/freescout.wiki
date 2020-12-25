@@ -31,8 +31,7 @@ Use Composer 1.x.
 
 ## Step-by-Step Instruction
 
-1. **Create an issue to get an approval on implementing this or that feature or comment on the current issue to let others know that you are developing this or that feature.**
-1. Make sure that the feature you are going to develop is not being currently developed by someone else by checking [Tasks](https://github.com/freescout-helpdesk/freescout/projects/1).
+1. **Create an issue to get an approval on implementing this or that feature or comment on the current issue to let others know that you are working on it.**
 1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
 1. Run `composer install`
 1. Run the following command to populate test data into your database: `php artisan db:seed`
