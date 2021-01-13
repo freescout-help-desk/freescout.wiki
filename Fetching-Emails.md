@@ -1,3 +1,6 @@
+## IMAP Folders
+Make sure NOT to fetch emails from `INBOX.Sent` kind of folders, as it will lead to [unexpected issues](https://github.com/freescout-helpdesk/freescout/issues/984).
+
 ## Troubleshooting Fetching Issues
 1. Check **Fetching Emails** errors in `Manage » Logs`.
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
