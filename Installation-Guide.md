@@ -363,8 +363,7 @@ This command runs every minute and also makes sure one instance of it runs as a 
 
 In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
 
-Make sure that the cron task user is not messing up file permissions. Other
-
+**Make sure that the cron task user is not messing up file permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
 
 ## 10. Final Configuration
 
@@ -409,7 +408,7 @@ This issue means that the web server user does (www-data) not have permissions t
 > sudo chown -R www-data:www-data /var/www/html
 > ```
 
-Also make sure that cron version of the PHP is not messing up file permissions.
+Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) is not messing up file permissions.
 
 ### queue:work is not running
 
