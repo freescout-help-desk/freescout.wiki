@@ -6,7 +6,8 @@ Official modules are developed and maintained by FreeScout team. Third party mod
 1. [Installing Official Modules](#2-installing-official-modules)
 1. [Installing Custom Modules](#3-installing-custom-modules)
 1. [Troubleshooting](#4-troubleshooting)
-1. [FAQ](#5-faq)
+1. [Modifying Modules](#5-modifying-modules)
+1. [FAQ](#6-faq)
 
 ## 1. Modules Directory
 
@@ -72,7 +73,11 @@ It means that in `/storage/framework/cache/data/` there are files created by a u
 sudo chown -R www-data:www-data /var/www/html
 ```
 
-## 5. FAQ
+## 5. Modifying Modules
+
+You can change modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
+
+## 6. FAQ
 
 ### What payment methods are supported for official modules?
 
