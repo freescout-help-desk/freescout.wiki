@@ -387,7 +387,7 @@ or
 > Error: File '/www/html/public/storage/js/vars.js' does not exist
 > ```
 
-it means web server user does not have permissions to write in some folder in `storage`, just run again the following commands:
+it means the web server user does not have permissions to write in some folder in `storage`. Make sure that web server user (www-data) is have write permissions in `storage` folder and run again the following commands:
 > ```
 > sudo chown -R www-data:www-data /var/www/html
 > ```
