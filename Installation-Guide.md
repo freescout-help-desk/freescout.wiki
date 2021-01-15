@@ -145,13 +145,16 @@ Run the following command to make sure that **www-data** user is the owner of al
 sudo chown -R www-data:www-data /var/www/html
 ```
 
-Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by web server. If you are not going to work with files via SSH/FTP just skip this step.
+Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by the web server. If you are not going to work with files via SSH/FTP just skip this step.
+
 ```
 sudo  usermod -g www-data freescout
 
 find /var/www/html -type f -exec chmod 664 {} \;    
 find /var/www/html -type d -exec chmod 775 {} \;
 ```
+
+**`www-data` must be the primary group of the `freescout` user. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
 
 ### 6.1 Nginx
 
