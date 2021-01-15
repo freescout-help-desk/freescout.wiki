@@ -383,22 +383,18 @@ Symptoms:
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
-or 
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/5e/3c/5e3cbbed47195384f39edf30b47d8cd8245cdff8): failed to open stream: Permission denied
 > ```
-or
 > ```
 > Error: File '/www/html/public/storage/js/vars.js' does not exist
 > ```
-or
-```
-File /modules/modulename/js/laroute.js does not exist
-```
-or
-```
-File /modules/modulename/css/module.css does not exist
-```
+> ```
+> File /modules/modulename/js/laroute.js does not exist
+> ```
+> ```
+> File /modules/modulename/css/module.css does not exist
+> ```
 
 Solution:
 
