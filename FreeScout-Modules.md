@@ -43,9 +43,9 @@ If you want to install a custom module:
 
 ### 4. Troubleshooting
 
-### "File /modules/modulename/js/laroute.js does not exist" or "File /modules/modulename/css/module.css does not exist"
+### `File /modules/modulename/js/laroute.js does not exist` or `File /modules/modulename/css/module.css does not exist`
 
-This error means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)
+This error means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
 
 #### "Error occurred downloading the module".
 
