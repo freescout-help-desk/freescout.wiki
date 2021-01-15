@@ -381,7 +381,7 @@ You can also enable debugging (only if installed manually from `master`) to see 
 
 ### Permissions issue
 
-This is the most common issue. Usually `failed to open stream` or `File /modules/modulename/js/laroute.js does not exist` errors mean that you have permissions issue.
+This is the most common issue. Usually **`failed to open stream`** or **`File /modules/modulename/js/laroute.js does not exist`** errors mean that you have permissions issue.
 
 Symptoms:
 
