@@ -374,7 +374,12 @@ If you get any errors, check app logs in `Manage » Logs » App Logs`. If you ha
 
 You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
-### If you are receiving `failed to open stream` error message
+### Permissions issue
+
+This is the most common issue. Usually `failed to open stream` or `File /modules/modulename/js/laroute.js does not exist` errors mean that you have permissions issue.
+
+Symptoms:
+
 > ```
 > file_put_contents(/var/www/html/storage/framework/cache/data/): failed to open stream: no such file or directory
 > ```
@@ -386,8 +391,18 @@ or
 > ```
 > Error: File '/www/html/public/storage/js/vars.js' does not exist
 > ```
+or
+```
+File /modules/modulename/js/laroute.js does not exist
+```
+or
+```
+File /modules/modulename/css/module.css does not exist
+```
 
-it means the web server user does (www-data) not have permissions to write in some folder in `storage`. Make sure that web server user (www-data) is has write permissions in `storage` folder and run again the following commands:
+Solution:
+
+This issue means that the web server user does (www-data) not have permissions to write in some folder in `storage`. Make sure that web server user (www-data) [has write permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server) in `storage` folder and run again the following commands:
 > ```
 > sudo chown -R www-data:www-data /var/www/html
 > ```
