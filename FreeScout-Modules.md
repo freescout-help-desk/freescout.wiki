@@ -61,6 +61,7 @@ Try to install the module again.
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
 3. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 4. If application is not functioning at all, remove the module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+5. Reinstall the module.
 
 #### License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
