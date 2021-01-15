@@ -363,6 +363,9 @@ This command runs every minute and also makes sure one instance of it runs as a 
 
 In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
 
+Make sure that the cron task user is not messing up file permissions. Other
+
+
 ## 10. Final Configuration
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
