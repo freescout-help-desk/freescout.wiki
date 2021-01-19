@@ -156,7 +156,7 @@ find /var/www/html -type f -exec chmod 664 {} \;
 find /var/www/html -type d -exec chmod 775 {} \;
 ```
 
-If you are installing FreeScout in a subdirectory, just make corresponding changes in the web server configuration files and specify proper App URL when installing the box.
+If you are installing FreeScout in a subdirectory, just make corresponding changes in the web server configuration files and specify proper App URL when installing the app.
 
 ### 6.1 Nginx
 
