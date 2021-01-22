@@ -94,6 +94,10 @@ Bank Cards, PayPal, Amazon Pay, Wire Transfer.
 
 No, as modules are already super cheap.
 
+### Do modules work if FreeScout is installed on a subdomain or subdirectory?
+
+Yes.
+
 ### Can you send me a tax invoice?
 
 You receive an invoice to the email address you provide during the payment.
