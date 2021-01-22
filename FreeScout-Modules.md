@@ -114,7 +114,7 @@ Find an email with "[FreeScout] Purchase Receipt" subject in your mailbox (make 
 
 Module source code will be downloaded into /Modules/ folder in your FreeScout.
 
-### Will it be possible to use module on subdomains?
+### Will it be possible to use one license on different subdomains?
 
 No. Use `Deactivate License` button to transfer module between domains/subdomains.
 
