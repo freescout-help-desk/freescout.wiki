@@ -14,6 +14,7 @@
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
 * [OAuth for Google & Office 365](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365)
+* [Zapier](https://github.com/freescout-helpdesk/freescout/wiki/FreeScount-and-Zapier)
 * [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
 
 **Troubleshooting**
