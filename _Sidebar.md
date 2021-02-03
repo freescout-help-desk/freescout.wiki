@@ -2,7 +2,6 @@
 * [Home](https://github.com/freescout-helpdesk/freescout/wiki)
 * [Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules)
 * [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ)
-* [API](https://api-docs.freescout.net/)
 
 **Installation**
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
@@ -24,6 +23,7 @@
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
 **Tools & Integrations**
+* [API](https://api-docs.freescout.net/)
 * [Zapier Integration](https://freescout.net/zapier/)
 
 **Development**
