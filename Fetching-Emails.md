@@ -31,7 +31,7 @@ crontab -u www-data -e
 * Encryption: SSL
 
 1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)).
-2. In Gmail and enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
+2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
 **Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
