@@ -1,8 +1,8 @@
 1. [FreeScout Email Sending Methods](#1-freescout-email-sending-methods)
 1. [Email Delivery Services](#2-email-delivery-services)
 1. [Email Service Providers (ESP)](#3-email-service-providers-esp)
-    1. [Send Rate Limits](#send-rate-limits)
-    1. [SMTP Configuration](#smtp-configuration)
+    1. [Send Rate Limits](#31-send-rate-limits)
+    1. [SMTP Configuration](#32-smtp-configuration)
 
 ## Introduction 
 
