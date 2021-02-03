@@ -1,6 +1,6 @@
 In order to use Gmail email with FreeScout you need to create an App Password.
 
-## 1. Turn on 2-Step verification for a G Suite user
+## 1. Turn on 2-Step verification for your Gmail account
 
 Enable 2-Step Verification in "Manage Your Google Account -> Security"
 
