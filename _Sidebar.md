@@ -23,6 +23,9 @@
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
+**Tools**
+* [Zapier Integration](https://freescout.net/zapier/)
+
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [Modules Development](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development)
