@@ -17,7 +17,7 @@ crontab -u www-data -e
 * Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 * Encryption: SSL
 
-1. As G Suite admin in [Apps --> G Suite --> Settings for Gmail --> End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en) make sure that **POP and IMAP access** is enabled.
+1. As G Suite admin in "Apps -> G Suite -> Settings for Gmail -> [End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en)" make sure that **POP and IMAP access** is enabled.
 2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
@@ -27,13 +27,11 @@ crontab -u www-data -e
 * Server: imap.gmail.com
 * Port: 993
 * Username: your-email@gmail.com
-* Password: [App-Specific Password]
+* Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)
 * Encryption: SSL
 
-1. Enable 2-Step Verification in "Manage Your Google Account -> Security".
-2. Create an App Password in "Manage Your Google Account -> Security" and use it in FreeScout.
-3. In Gmail and enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
-4. In FreeScout, confirm that the "Encryption" dropdown at "Mailbox Settings -> Connection Settings -> Fetching Emails" is set to "SSL".
+1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)).
+2. In Gmail and enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
 **Possible Error #1**
 > Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
