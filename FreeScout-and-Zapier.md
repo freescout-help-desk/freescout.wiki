@@ -1,0 +1,1 @@
+Page moved here: https://github.com/freescout-helpdesk/freescout/wiki/Zapier-Integration
