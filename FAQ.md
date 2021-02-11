@@ -8,9 +8,9 @@ No for now. Migration will be possible after FreeScout API will be implemented (
 
 Customers create conversations by sending emails to the mailbox's email address or they can submit tickets from [End-User Portal](https://freescout.net/module/end-user-portal/).
 
-### Is it possible to have separate contacts/customers per mailbox
+### Is it possible to have separate contacts/customers per mailbox?
 
-Unfortunately not. And will not be implemented due to various reasons.
+Unfortunately not and will not be implemented due to various reasons.
 
 ### How to remove branding from emails to customers
 
