@@ -8,9 +8,13 @@ No for now. Migration will be possible after FreeScout API will be implemented (
 
 Customers create conversations by sending emails to the mailbox's email address.
 
+### How to remove branding from emails to customers
+
+Uncheck "Spread the Word" in "Manage » Settings".
+
 ### Is there any way to put on my website a contact form submitting tickets to the FreeScout?
 
-You can use any contact form available for your CMS. All the form need to to is to send email to your FreeScout mailbox.
+Yes. See [End-User Portal Module](https://freescout.net/module/end-user-portal/).
 
 ### When I assign a task to someone do they get an email notifying them that they have a task assigned to them?
 Yes, you need to configure Notifications for the user:
@@ -33,7 +37,7 @@ Use [Workflows](https://freescout.net/module/workflows/) module.
 
 ### I've fetched emails from my mailbox, but older emails were not fetched. How can I fetch the entire inbox messages?
 
-Go to `Manage » System » Tools` and fetch all undread emails.
+Go to "Manage » System » Tools" and fetch all undread emails.
 
 ### Is it possible to set priorities for tickets?
 
@@ -78,4 +82,4 @@ No.
 
 ### How can I merge customers?
 
-Open a customer profile, add edditional email addresses and customers will be merged automatically.
+Open a customer profile, add additional email addresses and customers will be merged automatically.
