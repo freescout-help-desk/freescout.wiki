@@ -24,6 +24,7 @@
 
 **Tools & Integrations**
 * [API](https://api-docs.freescout.net/)
+* [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Zapier Integration](https://freescout.net/zapier/)
 
 **Development**
