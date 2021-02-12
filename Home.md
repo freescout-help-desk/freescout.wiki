@@ -9,6 +9,7 @@
 * [Screenshots](https://github.com/freescout-helpdesk/freescout#screenshots)
 * [Installation](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
+* [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [API](https://api-docs.freescout.net/)
 
