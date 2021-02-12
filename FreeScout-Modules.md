@@ -124,7 +124,7 @@ Yes.
 
 ### Is it possible to transfer/disable the module licenses from the old domain and reactivate them on the new domain?
 
-Yes. Use `Deactivate License` button. You don't need to know your previous domain, only license key.
+Yes. First install the **LATEST VERSION** of the FreeScout (otherwise this method will not work). Use `Deactivate License` button. You don't need to know your previous domain, only license key.
 
 ![2020-06-14_10-30-42](https://user-images.githubusercontent.com/40499291/84584981-36d4da00-ae2a-11ea-8b0a-a96412c652d7.png)
 
