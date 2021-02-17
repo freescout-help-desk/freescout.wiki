@@ -47,7 +47,7 @@ If you want to install a custom module:
 
 This error means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
 
-#### "Error occurred downloading the module".
+#### "Error occurred downloading/activating the module".
 
 1) Make sure that everything is ok in "Manage » System » Status", especially file permissions.
 
@@ -57,7 +57,9 @@ This error means that you have a [Permissions issue](https://github.com/freescou
 
 4) Make sure that /Modules folder is writable by the web server user.
 
-Try to install the module again.
+5) Make sure file [permissions are correct](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)
+
+Try to install/activate the module again.
 
 #### Application or module is not working after installing a module
 
