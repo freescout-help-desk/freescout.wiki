@@ -69,6 +69,13 @@ Try to install/activate the module again.
 4. If application is not functioning at all, remove the module from `/Modules` folder and [clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 5. Reinstall the module.
 
+#### Base table or view not found
+
+By some reason DB table migration did not work during module activation on your FreeScout installation:
+1) Try to reactivate the module.
+2) Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
+3) If still no luck, find a developer who can find out why migration does not work on your FreeScout installation.
+
 #### License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
