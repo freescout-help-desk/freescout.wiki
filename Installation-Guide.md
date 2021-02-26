@@ -474,3 +474,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
 ### Emails are not fetched
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
+
+### FreeScout sends multiple duplicate emails to customers
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
