@@ -7,7 +7,8 @@ Official modules are developed and maintained by FreeScout team. Third party mod
 1. [Installing Custom Modules](#3-installing-custom-modules)
 1. [Troubleshooting](#4-troubleshooting)
 1. [Modifying Modules](#5-modifying-modules)
-1. [FAQ](#6-faq)
+1. [Modules Development](#6-modules-development)
+1. [FAQ](#7-faq)
 
 ## 1. Modules Directory
 
@@ -91,7 +92,11 @@ sudo chown -R www-data:www-data /var/www/html
 
 You can change modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
 
-## 6. FAQ
+## 6. Modules Development
+
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
+
+## 7. FAQ
 
 ### What payment methods are supported for official modules?
 
