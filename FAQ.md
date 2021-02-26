@@ -35,6 +35,10 @@ Yes, you need to configure Notifications for the user:
 
 4. Make sure that emails successfully sent in "Manage » Logs » Outgoing Emails".
 
+### FreeScout sends multiple duplicate emails to customers
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
+
 ### Is it possible to configure SLA rules?
 
 Use [Workflows](https://freescout.net/module/workflows/) module.
