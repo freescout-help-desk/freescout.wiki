@@ -14,6 +14,8 @@ Official modules are developed and maintained by FreeScout team. Third party mod
 
 [Official FreeScout Modules](https://freescout.net/modules/)
 
+[Community Modules](https://github.com/freescout-helpdesk/freescout/wiki/Community-Modules)
+
 ## 2. Installing Official Modules
 
 To install a module:
