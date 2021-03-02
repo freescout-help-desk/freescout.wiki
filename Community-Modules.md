@@ -1,0 +1,1 @@
+[Darkmode Module](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146)
