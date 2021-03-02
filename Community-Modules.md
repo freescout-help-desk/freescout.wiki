@@ -1,6 +1,6 @@
 > Keep in mind that FreeScout Team can not guarantee that community modules are 100% safe and reliable. Please use them at your own risk.
 >
-> If you want to share with others your module(s), please create a Git Repository for it and send us a link by email (support@freescout.net).
+> If you want to share with others your module(s), please create a Git Repository for it and send us a link at support@freescout.net.
 
 ## Community Modules
 
