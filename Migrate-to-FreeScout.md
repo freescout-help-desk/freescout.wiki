@@ -1,4 +1,4 @@
-You can migrate to FreeScout basically from any helpdesk using [Help Desk Migration Service](https://app.help-desk-migration.com).
+You can migrate to FreeScout basically from any helpdesk using [Help Desk Migration Service](https://help-desk-migration.com/freescout/).
 
 To migrate you will need to install the **latest version** of the [API & Webhooks Module](https://freescout.net/module/api-webhooks) (make sure to install the latest version, otherwise migration may not work properly).
 &nbsp;
