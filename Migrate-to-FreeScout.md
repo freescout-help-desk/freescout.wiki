@@ -1,11 +1,16 @@
 You can migrate to FreeScout basically from any helpdesk using [Help Desk Migration Service](https://help-desk-migration.com/freescout/).
 
-To migrate you will need to install the **latest version** of the [API & Webhooks Module](https://freescout.net/module/api-webhooks) (make sure to install the latest version, otherwise migration may not work properly).
+To migrate you will need to install the **latest version** of the [API & Webhooks Module](https://freescout.net/module/api-webhooks) (**make sure to install the latest version, otherwise migration may not work properly**).
+
+Before migrating you don't have to remove existing tickets from FreeScout.
+
+If during migration Help Desk Migration Service will ask you to map conversation fields, map them this way:
+* Type: Chat » Email
+* Status: Open » Active
 
 Also keep in mind that in case of `chat` conversations, after importing, support agents' replies will not reach customers, as connection to customer's messenger can't be imported.
 &nbsp;
 &nbsp;
 &nbsp;
-&nbsp;
 
-![migration](https://user-images.githubusercontent.com/40499291/107778840-9d155200-6d55-11eb-871e-a11c34992a1f.png)
+![2021-03-04_10-17-40](https://user-images.githubusercontent.com/40499291/109925491-e44a8f00-7cd2-11eb-8d2b-43af2a0c5725.png)
