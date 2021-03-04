@@ -4,6 +4,8 @@ To migrate you will need to install the **latest version** of the [API & Webhook
 
 Before migrating you don't have to remove existing tickets from FreeScout.
 
+During migration it's impossible to preserve other system's ticket numbers.
+
 If during migration Help Desk Migration Service will ask you to map conversation fields, map them this way:
 * **Type**: Chat » Email
 * **Status**: Open » Active
