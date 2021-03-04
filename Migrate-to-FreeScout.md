@@ -10,7 +10,7 @@ If during migration Help Desk Migration Service will ask you to map conversation
 * **Type**: Chat » Email
 * **Status**: Open » Active
 
-Also keep in mind that in case of `chat` conversations, after importing, support agent replies will not reach the customer linked to the conversation, as connection to customer's messenger can't be imported.
+Also keep in mind that in case of `chat` conversations, after importing, support agent replies will not reach the customer linked to the `chat` conversation, as connection to customer's messenger can't be imported.
 &nbsp;
 &nbsp;
 &nbsp;
