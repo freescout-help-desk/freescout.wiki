@@ -46,13 +46,13 @@ If you want to install a custom module:
 
 ### 4. Troubleshooting
 
-#### 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
+#### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
-#### Error occurred creating [...] symlink: symlink(): No such file or directory
+#### — Error occurred creating [...] symlink: symlink(): No such file or directory
 
 These errors means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
 
-#### "Error occurred downloading/activating the module".
+#### — "Error occurred downloading/activating the module".
 
 1) Make sure that everything is ok in "Manage » System » Status", especially file permissions.
 
@@ -66,7 +66,7 @@ These errors means that you have a [Permissions issue](https://github.com/freesc
 
 Try to install/activate the module again.
 
-#### Application or module is not working after installing a module
+#### — Application or module is not working after installing a module
 
 1. Check application logs in "Manage » System » Logs".
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
@@ -74,7 +74,7 @@ Try to install/activate the module again.
 4. If application is not functioning at all, rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 5. Try to reinstall the module.
 
-#### Base table or view not found
+#### — Base table or view not found
 
 By some reason DB table migration did not work during module activation on your FreeScout installation:
 1) Try to reactivate the module.
@@ -85,7 +85,7 @@ By some reason DB table migration did not work during module activation on your 
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
 
-#### I'm activating (deactivating) a module but it stays inactive (active).
+#### — I'm activating (deactivating) a module but it stays inactive (active).
 
 It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server)). Run the following command to make www-data user an owner of all the FreeScout files:
 ```
