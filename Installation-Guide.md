@@ -381,7 +381,7 @@ If you get any errors, check app logs in `Manage » Logs » App Logs`. If you ha
 
 You can also enable debugging (only if installed manually from `master`) to see error messages in your browser by uncommenting the following in `.env` file (_don't forget to remove it when you finish debugging_): `APP_DEBUG=true`
 
-### Permissions issue
+### — Permissions issue
 
 This is the most common issue. Usually **`failed to open stream`** or **`File /modules/modulename/js/laroute.js does not exist`** errors mean that you have permissions issue.
 
@@ -412,7 +412,7 @@ This issue means that the web server user does (www-data) not have permissions t
 
 Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) is not messing up file permissions.
 
-### queue:work is not running
+### — queue:work is not running
 
 Try to add to add the following cron job:
 ```
@@ -423,20 +423,20 @@ crontab -u www-data -e
 
 On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.0).
 
-### I'm activating (deactivating) a module but it stays inactive (active)
+### — I'm activating (deactivating) a module but it stays inactive (active)
 
 It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command to make www-data user an owner of all the FreeScout files:
 ```
 sudo chown -R www-data:www-data /var/www/html
 ```
 
-### If you forgot your admin password
+### — If you forgot your admin password
 Just create a new admin user via console:
 ```
 php artisan freescout:create-user
 ```
 
-### If styles or JavaScripts are working incorrectly (top menu is not working)
+### — If styles or JavaScripts are working incorrectly (top menu is not working)
 Manually create a `/public/storage` symlink:
 ```
 php artisan storage:link
@@ -447,34 +447,34 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
-### FreeScout is crashing as cache files are being created as root
+### — FreeScout is crashing as cache files are being created as root
 
 Make sure you don't run any cron jobs under root user.
 
-### Inline images do not display and attachments lead to 404 errors
+### — Inline images do not display and attachments lead to 404 errors
 
 In Manage » System make sure that directories are writable.
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
-### If browser push notifications are not working
+### — If browser push notifications are not working
 - Make sure that HTTPS is configured.
 - Make sure user has properly configured Notification Settings.
 - Check app logs in Manage » Logs.
 - Make sure that "Mute Notifications" option is disabled for the user.
 
-### If HTTPS is configured but the app is loading via HTTP instead of HTTPS
+### — If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
 Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
 
-### Emails are not delivered
+### — Emails are not delivered
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
 
-### Emails are not fetched
+### — Emails are not fetched
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
 
-### FreeScout sends multiple duplicate emails to customers
+### — FreeScout sends multiple duplicate emails to customers
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
