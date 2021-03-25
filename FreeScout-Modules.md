@@ -48,7 +48,9 @@ If you want to install a custom module:
 
 #### 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
-This error means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
+#### Error occurred creating [...] symlink: symlink(): No such file or directory
+
+These errors means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
 
 #### "Error occurred downloading/activating the module".
 
