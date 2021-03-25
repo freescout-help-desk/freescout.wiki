@@ -402,6 +402,9 @@ Symptoms:
 > ```
 > File /modules/modulename/css/module.css does not exist
 > ```
+> ```
+> Error occurred creating [...] symlink: symlink(): No such file or directory
+> ```
 
 Solution:
 
