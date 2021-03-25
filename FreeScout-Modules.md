@@ -81,7 +81,7 @@ By some reason DB table migration did not work during module activation on your 
 2) Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
 3) If still no luck, find a developer who can find out why migration does not work on your FreeScout installation.
 
-#### License for the module has been activated but the module has not been downloaded into /www/html/Modules/
+#### — License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
 Try to deactivate the license for the module and activate again, it will start downloading process again.
 
