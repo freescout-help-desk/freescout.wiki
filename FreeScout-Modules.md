@@ -50,7 +50,7 @@ If you want to install a custom module:
 
 #### — Error occurred creating [...] symlink: symlink(): No such file or directory
 
-These errors means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue).
+These errors means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue).
 
 #### — "Error occurred downloading/activating the module".
 
@@ -62,7 +62,7 @@ These errors means that you have a [Permissions issue](https://github.com/freesc
 
 4) Make sure that /Modules folder is writable by the web server user.
 
-5) Make sure file [permissions are correct](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)
+5) Make sure file [permissions are correct](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue)
 
 Try to install/activate the module again.
 
