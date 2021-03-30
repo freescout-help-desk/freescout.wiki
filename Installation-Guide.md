@@ -105,7 +105,12 @@ Create FreeScout database and user:
 ```sql
 CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
 GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhost` IDENTIFIED BY "XXX";
-EXIT;
+```
+
+If above code does not work try:
+```sql
+CREATE USER 'freescout'@'localhost' IDENTIFIED BY 'XXX';
+GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhost`;
 ```
 
 ## 5. Downloading the Application
