@@ -59,10 +59,10 @@ sudo apt install nginx
 
 #### PHP7
 
-Install PHP 7.0 - 7.4 in FPM mode and all required extensions.
+Install PHP 7.1 - 7.4 in FPM mode and all required extensions.
 
 ```
-sudo apt install php7.0 php7.0-mysqli php7.0-fpm php7.0-mbstring php7.0-xml php7.0-imap php7.0-json php7.0-zip php7.0-gd php7.0-curl
+sudo apt install php7.4 php7.4-mysqli php7.4-fpm php7.4-mbstring php7.4-xml php7.4-imap php7.4-json php7.4-zip php7.4-gd php7.4-curl
 ```
 Make sure that extensions are also enabled in console version by running: `php -m`
 
@@ -89,7 +89,7 @@ sudo apt install git
 For FPM we need to fix_pathinfo:
 
 ```
-echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.0/fpm/php.ini
+echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.4/fpm/php.ini
 ```
 
 ## 4. Configuring MySQL
@@ -188,7 +188,7 @@ server {
     }
     location ~ \.php$ {
 	fastcgi_split_path_info ^(.+\.php)(/.+)$;
-	fastcgi_pass unix:/run/php/php7.0-fpm.sock;
+	fastcgi_pass unix:/run/php/php7.4-fpm.sock;
 	fastcgi_index index.php;
 	fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 	include fastcgi_params;
@@ -292,13 +292,13 @@ Nginx:
 ```
 nginx -t
 service nginx restart
-service php7.0-fpm restart
+service php7.4-fpm restart
 ```
 
 Apache:
 ```
 service apache2 restart
-service php7.0-fpm restart
+service php7.4-fpm restart
 ```
 
 ## 8. Installing the Application
@@ -359,7 +359,7 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
-Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.0`).
+Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.4`).
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
 
@@ -424,7 +424,7 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan queue:work --queue='emails,default' --sleep=5 --tries=1 >> /dev/null 2>&1
 ```
 
-On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.0).
+On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.4).
 
 ### — I'm activating (deactivating) a module but it stays inactive (active)
 
