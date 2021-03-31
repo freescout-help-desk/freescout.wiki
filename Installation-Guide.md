@@ -1,6 +1,6 @@
 1. [Prerequisites](#1-prerequisites)
 1. [Installing Package Dependencies](#2-installing-package-dependencies)
-1. [Configuring PHP7](#3-configuring-php7)
+1. [Configuring PHP](#3-configuring-php)
 1. [Configuring MySQL](#4-configuring-mysql)
 1. [Downloading the Application](#5-downloading-the-application)
 1. [Configuring Web Server](#6-configuring-web-server)
