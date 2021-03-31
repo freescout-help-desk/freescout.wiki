@@ -132,12 +132,16 @@ git clone https://github.com/freescout-helpdesk/freescout .
 ```
 This will install the app from `dist` branch with all the composer dependencies included.
 
-If you are planning to **contribute to the project**, run also the following commands:
+**If you are planning to contribute to the project**
+
+Run also the following commands:
 
 ```
 git pull origin master
 git checkout master
 ```
+
+When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
 
 ## 6. Configuring Web Server
 
