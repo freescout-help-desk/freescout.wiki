@@ -141,7 +141,7 @@ git pull origin master
 git checkout master
 ```
 
-When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
+When running composer commands always add --ignore-platform-reqs flag: `composer install --ignore-platform-reqs`
 
 ## 6. Configuring Web Server
 
