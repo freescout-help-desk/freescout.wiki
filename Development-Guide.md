@@ -27,9 +27,9 @@ See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of ho
 
 1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
 2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
-3. Composer lock file is committed, so dependencies can be quickly installed with `composer install`.
+3. Composer lock file is committed, so dependencies can be quickly installed with `composer install --ignore-platform-reqs`.
 
-Use Composer 1.x.
+When running composer commmands always add `--ignore-platform-reqs` flag.
 
 > **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
@@ -37,7 +37,7 @@ Use Composer 1.x.
 
 1. **Create an issue to get an approval on implementing this or that feature or comment on the existing issue to let others know that you are working on it.**
 1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
-1. Run `composer install`
+1. Run `composer install --ignore-platform-reqs`
 1. Run the following command to populate test data into your database: `php artisan db:seed`
 1. Enable debugging via `.env` file:
 ```
