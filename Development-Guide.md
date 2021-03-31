@@ -29,7 +29,7 @@ See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of ho
 2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
 3. Composer lock file is committed, so dependencies can be quickly installed with `composer install --ignore-platform-reqs`.
 
-When running composer commmands always add `--ignore-platform-reqs` flag.
+When running composer commands always add `--ignore-platform-reqs` flag.
 
 > **When creating a pull request to master, double check the branch name, as GitHub may automatically pre-select a default branch (dist).**
 
