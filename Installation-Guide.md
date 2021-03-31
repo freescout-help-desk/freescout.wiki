@@ -132,7 +132,7 @@ git clone https://github.com/freescout-helpdesk/freescout .
 ```
 This will install the app from `dist` branch with all the composer dependencies included.
 
-**If you are planning to contribute to the project**
+###If you are planning to contribute to the project
 
 Run also the following commands:
 
