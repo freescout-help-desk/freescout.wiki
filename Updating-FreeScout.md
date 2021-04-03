@@ -6,7 +6,7 @@
 
 ***
 
-**Before apdating the app make sure to backup application files and database.**
+**Before updating the app make sure to backup application files and database.**
 
 ***
 
@@ -16,7 +16,7 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
-Updating process may take several minutes, do not close browser window until it finishes or shows an error. 
+Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message, but FreeScout shows a new version and functions normally.
 
 If self-updater script fails:
 - Try to update again.
