@@ -52,6 +52,8 @@ If you want to install a custom module:
 
 These errors means that you have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue).
 
+In `/public/modules` folder during installation each module creates a symlink. DO NOT create manually folders instead of symlinks in this directory - it will lead to unexpected problems (like [this one](https://github.com/freescout-helpdesk/freescout/issues/1134)).
+
 #### — "Error occurred downloading/activating the module".
 
 1) Make sure that everything is ok in "Manage » System » Status", especially file permissions.
