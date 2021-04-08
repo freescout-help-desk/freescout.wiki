@@ -96,7 +96,7 @@ sudo chown -R www-data:www-data /var/www/html
 
 #### — After updating to the new version the module does not work properly
 
-Modules require a symlink in `/public/modules/`. If somehow the folder instead of symlink has been manually created there, this will cause problems.
+Modules require a symlink in `/public/modules/`. If somehow instead of a symlink the folder has been manually created there, this will cause problems.
 
 To fix this do the following (during this process no data is lost):
 
