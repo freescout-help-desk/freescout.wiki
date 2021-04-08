@@ -100,11 +100,11 @@ Modules require a symlink in `/public/modules/`. If somehow instead of a symlink
 
 To fix this do the following (during this process no data is lost):
 
-1. * Deactivate all modules
-1. * Delete all modules
-1. * Install and activate modules one by one
-1. * Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
-1. * Check if modules are working properly
+1. Deactivate all modules
+1. Delete all modules
+1. Install and activate modules one by one
+1. Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
+1. Check if modules are working properly
 
 ## 5. Modifying Modules
 
