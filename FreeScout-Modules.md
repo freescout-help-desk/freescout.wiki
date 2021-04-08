@@ -94,6 +94,18 @@ It means that in `/storage/framework/cache/data/` there are files created by a u
 sudo chown -R www-data:www-data /var/www/html
 ```
 
+#### — After updating to the new version the module does not work properly
+
+Modules require a symlink in `/public/modules/`. If somehow the folder instead of symlink has been manually created there, this will cause problems.
+
+To fix this do the following (during this process no data is lost):
+
+1. * Deactivate all modules
+1. * Delete all modules
+1. * Install and activate modules one by one
+1. * Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
+1. * Check if modules are working properly
+
 ## 5. Modifying Modules
 
 You can change modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
