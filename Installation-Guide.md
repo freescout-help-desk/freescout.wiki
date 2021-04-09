@@ -469,6 +469,13 @@ In Manage » System make sure that directories are writable.
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
+### — FreeScout displays incorrect time
+
+* Keep in mind that each user has also Timezone settings in the profile.
+* Make sure that server time is correct
+* Check Timezone in "Manage » Settings"
+
+
 ### — If browser push notifications are not working
 - Make sure that HTTPS is configured.
 - Make sure user has properly configured Notification Settings.
