@@ -382,6 +382,8 @@ Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admi
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
 
+If you want to store attachments using something like S3 - see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
+
 ## 11. Troubleshooting
 
 Make sure that your system configuration is fine in `Manage » System`
