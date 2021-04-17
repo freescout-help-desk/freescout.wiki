@@ -15,7 +15,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 ### Laravel No-Upgrade Policy
 
-Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding vendor files.
+To think that updating Laravel to the latest version makes your application much better and secure is a big illusion - it brings new bugs, new security issues and new tons of useless work. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding vendor files.
 
 ## Contributing
 
