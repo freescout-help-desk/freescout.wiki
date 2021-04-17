@@ -88,6 +88,10 @@ Some developers are contributing openly, some do not want to be disclosed.
 
 No.
 
+### Why FreeScout is still using Laravel 5?
+
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#laravel-no-upgrade-policy)
+
 ### How can I merge customers?
 
 Open a customer profile, add additional email addresses and customers will be merged automatically.
