@@ -140,7 +140,7 @@ You can read about taxes [here](https://fastspring.com/docs/about-vat-and-sales-
 
 ### Where can I find license codes after purchasing?
 
-Find an email with "[FreeScout] Purchase Receipt" subject in your mailbox (make sure to check a spam folder).
+Find an email with "[FreeScout] Purchase Receipt" subject in your mailbox (make sure to check a spam folder) or request your license keys using [this form](https://freescout.net/remind-license-keys/).
 
 ### How will I get the code of the module?
 
