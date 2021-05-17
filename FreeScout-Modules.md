@@ -142,9 +142,9 @@ You can read about taxes [here](https://fastspring.com/docs/about-vat-and-sales-
 
 Find an email with "[FreeScout] Purchase Receipt" subject in your mailbox (make sure to check a spam folder) or request your license keys using [this form](https://freescout.net/remind-license-keys/).
 
-### How will I get the code of the module?
+### How will I get the code of the module? How can I download the files locally as a backup?
 
-Module source code will be downloaded into /Modules/ folder in your FreeScout.
+Module source code will be downloaded into /Modules/ folder in your FreeScout. You can download modules from there.
 
 ### Will it be possible to use one license on different subdomains?
 
