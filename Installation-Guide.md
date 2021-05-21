@@ -328,6 +328,7 @@ Installation wizard will guide you through the steps of installation process:
 
 1. Check PHP extensions
 1. Check folders permissions
+1. Choose database type: MySQL or PostrgeSQL
 1. Enter database details
 1. Choose application timezone
 1. Create admin user
