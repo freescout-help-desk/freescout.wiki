@@ -2,7 +2,7 @@ Modules allow to extend FreeScout functionality. All modules are open source (AG
 
 Official modules are developed and maintained by FreeScout team. Third party modules can be developed by anyone.
 
-1. [Modules Directory](#modules-directory)
+1. [Modules](#modules)
 1. [Installing Official Modules](#2-installing-official-modules)
 1. [Installing Custom Modules](#3-installing-custom-modules)
 1. [Troubleshooting](#4-troubleshooting)
@@ -10,11 +10,10 @@ Official modules are developed and maintained by FreeScout team. Third party mod
 1. [Modules Development](#6-modules-development)
 1. [FAQ](#7-faq)
 
-## 1. Modules Directory
+## 1. Modules
 
-[Official FreeScout Modules](https://freescout.net/modules/)
-
-[Community Modules](https://github.com/freescout-helpdesk/freescout/wiki/Community-Modules)
+* [Official Modules](https://freescout.net/modules/)
+* [Community Modules](https://github.com/freescout-helpdesk/freescout/wiki/Community-Modules)
 
 ## 2. Installing Official Modules
 
