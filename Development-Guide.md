@@ -84,6 +84,7 @@ APP_DEBUG=true
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
   * Instead of `json_decode()` use `\Helper::jsonDecode()`.
   * DB tables should always have `id` field to avoid [this](https://github.com/laravel/framework/issues/33238).
+  * Custom data for Mailboxes, Customers and Threads can be stored in meta fields: `$mailbox->setMetaParam('eup', $meta_settings )` and `$meta_settings = $mailbox->meta['eup'] ?? []`
 
 ## Additional Information
 
