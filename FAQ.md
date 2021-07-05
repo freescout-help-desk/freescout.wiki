@@ -102,4 +102,4 @@ The original email is being fetched from the mail server. So performance of the 
 
 ### How can I check source code of FreeScout mobile apps
 
-Source code of any Android app can be downloaded like this: https://apkcombo.com/freescout/net.freescout.app/ (download APK and unzip it). iOS app is the same app compiled for iOS. Mobile apps are developed using Cordova which is licensed under Apache License 2.0
+Source code of any Android app can be downloaded like this: https://apkcombo.com/freescout/net.freescout.app/ (download APK and unzip it). iOS app is the same app compiled for iOS.
