@@ -105,6 +105,10 @@ To fix this do the following (during this process no data is lost):
 1. Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
 1. Check if modules are working properly
 
+#### — One of official modules just stopped working
+
+Try to deactivate all your custom modules.
+
 ## 5. Modifying Modules
 
 You can change modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
