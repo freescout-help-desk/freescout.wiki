@@ -440,7 +440,7 @@ On some shared hostings you may need to specify the full path to the PHP executa
 
 ### — I'm activating (deactivating) a module but it stays inactive (active)
 
-It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache. Run the following command to make www-data user an owner of all the FreeScout files:
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear cache. Run the following command to make www-data user an owner of all the FreeScout files:
 ```
 sudo chown -R www-data:www-data /var/www/html
 ```
@@ -487,7 +487,7 @@ If you are using Nginx, make sure it has correct [config](#61-nginx).
 
 ### — If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
-Set correct APP_URL in .env file and clear the cache in Manage » System » Tools.
+Set correct APP_URL in .env file and clear cache in Manage » System » Tools.
 
 ### — Emails are not delivered
 
