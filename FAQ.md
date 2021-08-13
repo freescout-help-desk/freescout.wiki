@@ -100,6 +100,7 @@ Open a customer profile, add additional email addresses and customers will be me
 
 The original email is being fetched from the mail server. So performance of the "Original Message" window depends only on the speed of your mail server's IMAP.
 
-### How can I check source code of FreeScout mobile apps
+### How can I change FreeScout domain?
 
-Source code of any Android app can be downloaded like this: https://apkcombo.com/freescout/net.freescout.app/ (download APK and unzip it). iOS app is the same app compiled for iOS.
+Change APP_URL in `/.env` file and clear cache.
+
