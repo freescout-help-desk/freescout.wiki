@@ -102,5 +102,6 @@ The original email is being fetched from the mail server. So performance of the 
 
 ### How can I change FreeScout domain?
 
-Change APP_URL in `/.env` file and clear cache.
+1) Change APP_URL in `/.env` file and clear cache.
 
+2) [Reactivate](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses no a new domain.
