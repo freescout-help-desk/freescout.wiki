@@ -45,6 +45,12 @@ If you want to install a custom module:
 
 ### 4. Troubleshooting
 
+#### — One of official modules does not work properly or just stopped working
+
+1) Try to deactivate all your custom modules.
+
+2) Check errors in "Manage » System » Logs".
+
 #### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
 #### — Error occurred creating [...] symlink: symlink(): No such file or directory
@@ -104,10 +110,6 @@ To fix this do the following (during this process no data is lost):
 1. Install and activate modules one by one
 1. Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
 1. Check if modules are working properly
-
-#### — One of official modules just stopped working
-
-Try to deactivate all your custom modules.
 
 ## 5. Modifying Modules
 
