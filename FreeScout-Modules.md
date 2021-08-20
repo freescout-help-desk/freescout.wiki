@@ -47,7 +47,7 @@ If you want to install a custom module:
 
 #### — One of official modules does not work properly or just stopped working
 
-1) Try to deactivate all your custom modules.
+1) Try to deactivate all non-official modules.
 
 2) Check errors in "Manage » System » Logs".
 
