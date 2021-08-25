@@ -15,7 +15,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 ### New Features
 
-New features are not added to the core just in case or when just someone wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
+New features are not added to the core just in case or when just someone just wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
 
 ### Laravel No-Upgrade Policy
 
