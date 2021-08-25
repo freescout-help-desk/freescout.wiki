@@ -276,6 +276,8 @@ Apache virtual host configuration:
 </VirtualHost>
 ```
 
+To install FreeScout into a subdirectory no need to create extra .htaccess files, just make sure to set proper path in `Directory` parameter.
+
 Make sure that Apache **mod_rewrite** is enabled, otherwise you will always receive `404 Not Found` error in browser. To enable **mod_rewrite** do the following:
 ```
 sudo a2enmod rewrite
