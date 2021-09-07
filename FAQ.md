@@ -105,3 +105,7 @@ The original email is being fetched from the mail server. So performance of the 
 1) Change APP_URL in `/.env` file and clear cache.
 
 2) [Reactivate](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses no a new domain.
+
+### Is email develed from my mail server when I delete in FreeScout?
+
+No. It's done by design.
