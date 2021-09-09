@@ -141,7 +141,7 @@ You receive an invoice to the email address you provide during the payment.
 
 ### Payment keeps failing?
 
-If FastSpring payment gateway rejects you bank card, try using PayPal instead (usually FastSpring can not do anything when bank card is being rejected).
+If FastSpring payment gateway rejects you bank card, try using PayPal instead (usually FastSpring can not do anything when the bank card is being rejected).
 
 You receive an invoice to the email address you provide during the payment.
 
