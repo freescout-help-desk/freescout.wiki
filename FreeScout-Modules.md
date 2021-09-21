@@ -139,11 +139,12 @@ Yes.
 
 You receive an invoice to the email address you provide during the payment.
 
-### Payment keeps failing?
+### Payment is not working?
 
 If FastSpring payment gateway rejects you bank card, try using PayPal instead (usually FastSpring can not do anything when the bank card is being rejected).
 
-You receive an invoice to the email address you provide during the payment.
+Also our payment gateway (FastSpring) sometimes experiences technical issues. In such cases just try to make the purchase again after some time.
+
 
 ### Are the pricing inclusive of tax?
 
