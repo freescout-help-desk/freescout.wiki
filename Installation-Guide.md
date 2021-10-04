@@ -379,6 +379,8 @@ In you are using **Plesk**, see [this instruction](https://github.com/freescout-
 
 **Make sure that the cron task user is not messing up file permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
 
+Alternatively cron job can be executed via the URL which can be found in "Manage » System » Cron Commands". But this method is not recommended as some features may not work as expected, use it at your own risk.
+
 ## 10. Final Configuration
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
