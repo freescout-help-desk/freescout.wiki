@@ -137,7 +137,7 @@ Yes.
 
 ### Can you send me a tax invoice?
 
-You receive an invoice to the email address you provide during the payment.
+We don't send invoices by request. You receive an invoice to the email address you provide during the payment.
 
 ### Payment is not working?
 
