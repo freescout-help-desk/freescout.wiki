@@ -113,3 +113,9 @@ No. It's done by design.
 ### Why does "Show Original" window shows truncated message without previous history?
 
 FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message from stored in the DB.
+
+### Why am I receiving "Unable to process your update" email?
+
+![136544734-3c9b99e4-2afd-49c7-b4a5-c710d7ea6af9](https://user-images.githubusercontent.com/40499291/137299684-c795c903-5e56-49e5-b847-45fd6e3c8b10.png)
+
+User is allowed to reply to email notifications only from his/her email or Alternate emails (specified in user's profile). In other cases if some mailbox receives a reply to the user notification from some other email you will get the error described above.
