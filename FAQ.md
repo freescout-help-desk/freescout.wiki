@@ -119,3 +119,9 @@ FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP con
 ![136544734-3c9b99e4-2afd-49c7-b4a5-c710d7ea6af9](https://user-images.githubusercontent.com/40499291/137299684-c795c903-5e56-49e5-b847-45fd6e3c8b10.png)
 
 User is allowed to reply to email notifications only from his/her email or Alternate emails (specified in user's profile). In other cases if some mailbox receives a reply to the user notification from some other email you will get the error described above.
+
+### There are few issues in mobile apps
+
+There is a bunch of known issues in mobile apps and they won't be fixed in the nearest future:
+- Android app is not showing the taskbar.
+- Attachments can't be downloaded (except images).
