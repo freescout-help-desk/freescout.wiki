@@ -124,4 +124,4 @@ User is allowed to reply to email notifications only from his/her email or Alter
 
 There is a bunch of known issues in mobile apps and they won't be fixed in the nearest future:
 - Android app is not showing the taskbar.
-- Attachments can't be downloaded (except images).
+- On Android attachments can't be downloaded (except images).
