@@ -33,6 +33,8 @@ source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/ma
 
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 
+#### [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
+
 ## 1. Prerequisites
 
 Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
