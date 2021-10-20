@@ -4,8 +4,8 @@
 
 ## Table of Contents
 
-* [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Demo](https://github.com/freescout-helpdesk/freescout#demo)
+* [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
 * [Installation](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
 * [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
