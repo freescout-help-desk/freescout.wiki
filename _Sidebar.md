@@ -6,6 +6,7 @@
 **Installation**
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
+* [Cloud Hosted](https://freescout.net/cloud-hosted/)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 * [Updating](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
