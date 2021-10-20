@@ -35,7 +35,7 @@ source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/ma
 
 #### Cloud Hosted
 
-[Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
+* [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
 
 ## 1. Prerequisites
 
