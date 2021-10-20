@@ -1,4 +1,4 @@
-FreeScout is not provided as a common Cloud Hosted managed app. Instead we are offering a list of web hustings where FreeScout can be installed in one click.
+FreeScout is not provided in a common Cloud Hosted version. Instead we are offering a list of web hustings where FreeScout can be installed in one click.
 
 * [Kualo](https://www.kualo.com/webhosting/freescout-hosting) ($8.99/mo)
 * [KnownHost](https://www.knownhost.com/freescout-hosting.html) ($3.47/mo)
