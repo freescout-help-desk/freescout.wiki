@@ -128,4 +128,4 @@ There is a bunch of known issues in mobile apps and they won't be fixed in the n
 
 ### I want to have an extra status for conversations - Resolved
 
-We are not planning to add more statuses. Feel free to use [Tags](https://freescout.net/module/tags/) or [Custom Felds](https://freescout.net/module/custom-fields/).
+We are not planning to add more statuses to conversations. Feel free to use [Tags](https://freescout.net/module/tags/) or [Custom Felds](https://freescout.net/module/custom-fields/).
