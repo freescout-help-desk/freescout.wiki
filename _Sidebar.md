@@ -10,7 +10,7 @@
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 * [Update FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
-* [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP-Version)
+* [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP)
 
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
