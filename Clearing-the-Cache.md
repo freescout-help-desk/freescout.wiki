@@ -7,4 +7,4 @@ There are three ways to clear application cache:
 php artisan freescout:clear-cache
 ```
 
-3) If you don't have an access to the console, go to https://yourwebsite.com/tools.php, enter application key and click **Clear Cache**.
+3) If you don't have an access to the console, go to https://yourwebsite.com/tools.php, enter application key (you can find it in /.env file in the root folder of your FreeScout) and click **Clear Cache**.
