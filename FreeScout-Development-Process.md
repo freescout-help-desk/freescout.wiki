@@ -1,0 +1,17 @@
+Main Application
+
+1) Feature requests are received via [GitHub Forum](https://freescout.net/request-feature/) and [Feature Requests](https://freescout.net/request-feature/).
+
+2) Bug reports are received via [GitHub Forum](https://freescout.net/request-feature/) and by email.
+
+3) FreeScout Team periodically checks and implements issues.
+
+4) If you want to contribute [](https://github.com/freescout-helpdesk/freescout/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If you are a developer feel free to implement the functionality and submit pull requests or you can find a developer (for example [here](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer))
+
+Official Modules
+
+1) Feature requests are received via [GitHub Forum](https://freescout.net/request-feature/) and [Feature Requests](https://freescout.net/request-feature/).
+
+2) Requests are being analyzed and periodically implemented by FreeScout Team.
+
+4) If you need updates to be made in Official Modules add the feature to or implement features yourself (see [Modifying Official Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#5-modifying-modules))
