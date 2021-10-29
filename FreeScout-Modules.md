@@ -113,7 +113,7 @@ To fix this do the following (during this process no data is lost):
 
 ## 5. Modifying Modules
 
-You can change modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
+You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us the module at support@freescout.net, so that we add your updates to the Modules Directory.
 
 ## 6. Modules Development
 
