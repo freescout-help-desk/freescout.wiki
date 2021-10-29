@@ -13,15 +13,15 @@ The main idea is to keep FreeScout core **neat and clean** and not to turn appli
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep the dist as small as possible and install & update the app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
-### New Features
+#### New Features
 
 New features are not added to the core just in case or when just someone just wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
 
-### Laravel No-Upgrade Policy
+#### Laravel No-Upgrade Policy
 
 To think that updating Laravel to the latest version makes your application much better and secure is a BIG illusion - every framework update brings new bugs, new security issues, tons of useless never-ending work and adds extra megabytes to the dist size of the app. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding vendor files. This way FreeScout always stays secure, stable and lightweight.
 
-## Contributing
+#### Contributing
 
 Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters). Inability to understand this may lead to the ban of your account. See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of how contribution should not be done.
 
@@ -93,12 +93,12 @@ APP_DEBUG=true
 
 ## Additional Information
 
-### Naming conventions
+#### Naming conventions
 Conventions: https://github.com/alexeymezenin/laravel-best-practices#follow-laravel-naming-conventions
 
 Regular variables: snake_case.
 
-### JavaScript localization and PHP variables
+#### JavaScript localization and PHP variables
 
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
 2. Run `php artisan freescout:build`
@@ -113,7 +113,7 @@ Retrieving variables in JS:
 alert(Vars.sample);
 ```
 
-### Routes in JavaScript
+#### Routes in JavaScript
 
 In order to have access to the route in JS, add `laroute => true` to the route:
 
@@ -124,7 +124,7 @@ Using in JS:
 laroute.route('conversations.view', { id: 7' });
 ```
 
-### Ajax requests
+#### Ajax requests
 Project JSON specifiction:
 ```
 {
@@ -139,7 +139,7 @@ Project JSON specifiction:
 - msg - Error message.
 - msg_success - Success message.
 
-### Background jobs
+#### Background jobs
 
 Queues:
 - email (sending outgoing emails)
@@ -159,7 +159,7 @@ php artisan cache:clear
 
 Failed background jobs are cleaned once a week in scheduler.
 
-### Real-time notifications
+#### Real-time notifications
 
 Modified version of https://github.com/leemason/polycast is used to pass notifications to JavaScript in real time:
 
@@ -169,7 +169,7 @@ Modified version of https://github.com/leemason/polycast is used to pass notific
 1. `PolycastBroadcaster->broadcast()` saves notification data to `polycast_events` table.
 1. Polycast JS script via ajax request receives new notification and displays in the menu and if needed as browser push notification.
 
-### Actions and Filters
+#### Actions and Filters
 
 Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)). See how to use actions & filters in the [Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
 
@@ -177,13 +177,13 @@ Actions and filters are hooks which allow to extend application functionality. A
 
 **Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Afilter%22))
 
-### Folders
+#### Folders
 
 There are two types of folders:
 - Common folders (Unassigned, Drafts, Assigned, Closed, Spam, Deleted).
 - Personal folders (Mine, Starred), they are counting conversations on per user basis.
 
-### Useful links
+#### Useful links
 
 * [Laravel 5.5 Docs](https://laravel.com/docs/5.5/)
 * [Bootstrap 3.3.7](https://getbootstrap.com/docs/3.3/)
