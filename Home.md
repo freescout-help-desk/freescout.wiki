@@ -21,3 +21,6 @@ Missing some features? Suggest features [here](https://freescout.net/request-fea
 
 ### Support the Project
 You can support the project by [voting for the app](https://github.com/freescout-helpdesk/freescout/issues/288).
+
+### FreeScout Development Process
+[Here](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process) is the FreeScout development process described in details.
