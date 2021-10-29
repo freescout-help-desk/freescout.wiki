@@ -12,4 +12,4 @@
 
 2) Requests are being analyzed and periodically implemented by FreeScout Team.
 
-4) If you need updates to be made in Official Modules add the feature to or implement features yourself (see [Modifying Official Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#5-modifying-modules))
+4) If can also contribute to official modules (see [Modifying Official Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#5-modifying-modules))
