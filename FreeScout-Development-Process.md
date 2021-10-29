@@ -4,7 +4,7 @@
 
 2) FreeScout Team periodically checks and implements issues.
 
-3) If you also want to contribute fell free to choose from issues marked as [help wanted](https://github.com/freescout-helpdesk/freescout/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If you are a developer you can implement the functionality and submit the pull request or you can find a developer (for example [here](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer))
+3) If you also want to contribute fell free to choose from issues marked as [help wanted](https://github.com/freescout-helpdesk/freescout/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If you are a developer you can implement the functionality and submit the pull request or you can find a developer (for example [here](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer)).
 
 ### Official Modules
 
