@@ -1,4 +1,4 @@
-Main Application
+# Main Application
 
 1) Feature requests are received via [GitHub Forum](https://freescout.net/request-feature/) and [Feature Requests](https://freescout.net/request-feature/).
 
