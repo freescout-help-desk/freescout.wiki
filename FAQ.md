@@ -1,4 +1,5 @@
-You have questions regarding modules see [Modules FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#7-faq).
+_You have questions regarding modules see [Modules FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#7-faq)._
+
 
 ### Are there any limitations on the number of agents or tickets?
 No. There are no any limitations.
