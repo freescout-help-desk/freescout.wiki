@@ -4,7 +4,7 @@
 
 ## Community Modules
 
-* [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146)
+* [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) - dark theme
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
