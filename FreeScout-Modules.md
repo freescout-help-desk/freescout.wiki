@@ -145,9 +145,9 @@ We don't send invoices by request. You receive an invoice to the email address y
 
 ### Payment is not working?
 
-If FastSpring payment gateway rejects you bank card, try using PayPal instead (usually FastSpring can not do anything when the bank card is being rejected).
+If our payment gateway (FastSpring) rejects your bank card, try using PayPal instead (usually FastSpring can not do anything when the bank card is being rejected).
 
-Also our payment gateway (FastSpring) sometimes experiences technical issues. In such cases just try to make the purchase again after some time.
+Sometimes FastSpring also experiences technical issues. In such cases just try to make the purchase again after some time.
 
 
 ### Are the pricing inclusive of tax?
