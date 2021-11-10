@@ -121,6 +121,10 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Developm
 
 ## 7. FAQ
 
+### Do I need to pay for official modules once or every month?
+
+All payments are one-time only.
+
 ### What payment methods are supported for official modules?
 
 Bank Cards, PayPal, Amazon Pay, Wire Transfer.
