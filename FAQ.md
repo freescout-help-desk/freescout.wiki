@@ -123,11 +123,9 @@ FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP con
 
 User is allowed to reply to email notifications only from his/her email or Alternate emails (specified in user's profile). In other cases if some mailbox receives a reply to the user notification from some other email you will get the error described above.
 
-### There are few issues in mobile apps
+### Do you provide source code of mobile apps?
 
-There is a bunch of known issues in mobile apps and they won't be fixed in the nearest future:
-- Android app is not showing the taskbar.
-- On Android attachments can't be downloaded (except images) - technical thing.
+You can download APK file using [https://apkcombo.com/](apkcombo tool) for example and unzip it. Original source code is not provided.
 
 ### I want to have an extra status for conversations - Resolved
 
