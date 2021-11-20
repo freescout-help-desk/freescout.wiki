@@ -136,3 +136,6 @@ No. FreeScout shows number of active conversations only.
 
 ### I want to have separate Contacts and Tags for each mailbox
 There is no plans to make Contacts or Tags separate for mailboxes. The only solution we can suggestion is to set up separate FreeScout instances.
+
+### How to remove "Support powered by FreeScout" from emails sent to customers
+You can do this by unchecking "Spread the Word" checkbox in your FreeScout in "Manage » Settings".
