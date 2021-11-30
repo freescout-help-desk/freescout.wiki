@@ -5,9 +5,9 @@
 ## Community Modules
 
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
-* [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) - dark theme
+* [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) — dark theme
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
-* [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
+* [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
 * [WordPress Integration Plugin](https://wordpress.org/plugins/freescout/)
