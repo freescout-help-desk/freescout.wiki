@@ -147,6 +147,8 @@ git checkout master
 
 When running composer commands always add --ignore-platform-reqs flag: `composer install --ignore-platform-reqs`
 
+> **When making a pull request make sure to submit it to the `master` branch, NOT `dist`!!!**
+
 ## 6. Configuring Web Server
 
 We are installing application in `/var/www/html/` (application directory), so server's web root directory must be `/var/www/html/public`.
