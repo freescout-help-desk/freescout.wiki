@@ -25,8 +25,10 @@
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 
 #### Interactive installation bash-script (Ubuntu):
+_Ubuntu 18 LTS and below..._
 ```
-sudo apt install curl | source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh)
+sudo apt install curl
+source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh)
 ```
 
 #### Systems-specific tutorials:
