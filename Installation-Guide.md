@@ -59,6 +59,7 @@ Keep in mind that for the browser **push notifications** to work, **HTTPS** prot
 sudo apt-get update
 sudo apt remove apache2
 sudo apt install nginx
+sudo rm /var/www/html/*nginx*.html
 ```
 
 #### PHP
