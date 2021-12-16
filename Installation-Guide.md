@@ -111,7 +111,7 @@ Log into the MySQL root administrative account:
 mysql -u root -p
 ```
 
-Create FreeScout database and user:
+Create FreeScout database and user (replace "XXX" with the real password):
 
 ```sql
 CREATE DATABASE `freescout` CHARSET utf8mb4 COLLATE utf8mb4_unicode_ci;
