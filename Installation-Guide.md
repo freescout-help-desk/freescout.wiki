@@ -250,7 +250,7 @@ service nginx reload
 
 Install Certbot:
 
-_(below Ubuntu 20 LTS)_
+_Ubuntu 18 LTS and below..._
 ```
 apt-get update
 apt-get install software-properties-common
@@ -259,7 +259,7 @@ add-apt-repository ppa:certbot/certbot
 apt-get update
 apt-get install certbot python-certbot-nginx
 ```
-_(Ubuntu 20 LTS and above)_
+_Ubuntu 20 LTS and above_
 ```
 sudo snap install --classic certbot
 sudo ln -s /snap/bin/certbot /usr/bin/certbot
