@@ -249,6 +249,8 @@ service nginx reload
 ```
 
 Install Certbot:
+
+_(below Ubuntu 20 LTS)_
 ```
 apt-get update
 apt-get install software-properties-common
@@ -257,6 +259,13 @@ add-apt-repository ppa:certbot/certbot
 apt-get update
 apt-get install certbot python-certbot-nginx
 ```
+_(Ubuntu 20 LTS and above)_
+```
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+sudo certbot --nginx
+```
+_The specific commands to use for other distros can be obtained from [https://certbot.eff.org/](https://certbot.eff.org/)_
 
 Enable HTTPS on Nginx and test automatic certificate renewal:
 ```
