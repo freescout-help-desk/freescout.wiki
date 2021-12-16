@@ -182,7 +182,7 @@ If you are installing FreeScout in a subdirectory, just make corresponding chang
 
 ### 6.1 Nginx
 
-Create a new server config:
+Create a new server config (make sure to replace "example.com" with your actual site name):
 ```
 sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/example.com
 rm /etc/nginx/sites-enabled/default
