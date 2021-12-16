@@ -26,7 +26,7 @@
 
 #### Interactive installation bash-script (Ubuntu):
 ```
-source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh)
+sudo apt install curl | source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh)
 ```
 
 #### Systems-specific tutorials:
