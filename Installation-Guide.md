@@ -259,7 +259,7 @@ add-apt-repository ppa:certbot/certbot
 apt-get update
 apt-get install certbot python-certbot-nginx
 ```
-_Ubuntu 20 LTS and above_
+_Ubuntu 20 LTS and above..._
 ```
 sudo snap install --classic certbot
 sudo ln -s /snap/bin/certbot /usr/bin/certbot
