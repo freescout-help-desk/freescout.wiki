@@ -139,7 +139,7 @@ Now you need to download the app. There are two ways to do it:
 
 2) Download the app using Git into the current directory (it must be empty):
 ```
-git clone https://github.com/freescout-helpdesk/freescout .
+sudo git clone https://github.com/freescout-helpdesk/freescout .
 ```
 This will install the app from `dist` branch with all the composer dependencies included.
 
