@@ -25,11 +25,12 @@
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 
 #### Interactive installation bash-script (Ubuntu):
+```
 sudo apt install wget
 wget https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh
 chmod u+x ubuntu.sh
 sudo ./ubuntu.sh
-
+```
 #### Systems-specific tutorials:
 
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
