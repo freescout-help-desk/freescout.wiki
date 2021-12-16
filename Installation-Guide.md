@@ -92,12 +92,12 @@ sudo apt install git
 
 For FPM we need to fix_pathinfo:
 
-if you are working under the root user:
+If you are working under the root user:
 ```
 echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.4/fpm/php.ini
 ```
 
-in other cases:
+In other cases:
 ```
 sudo -- "$SHELL" -c "echo 'cgi.fix_pathinfo=0' >> /etc/php/7.4/fpm/php.ini"
 ```
