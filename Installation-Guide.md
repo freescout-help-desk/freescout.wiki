@@ -25,13 +25,10 @@
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 
 #### Interactive installation bash-script (Ubuntu):
-_Ubuntu 18 LTS and below..._
-```
 sudo apt install wget
 wget https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh
 chmod u+x ubuntu.sh
 sudo ./ubuntu.sh
-```
 
 #### Systems-specific tutorials:
 
@@ -43,7 +40,7 @@ sudo ./ubuntu.sh
 
 ## 1. Prerequisites
 
-Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu 16.04 and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
+Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu LTS and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
 
 You will also need a **mailbox email address** which will be used to fetch incoming emails (and optionally to send outgoing emails). This email can be set up anywhere (Gmail, G Suite, Yahoo, Office365, Zoho Mail, etc). This email is supposed to be accessed via FreeScout only, as all incoming emails will be automatically marked as READ and FreeScout will not fetch emails which have been read by people accessing the mailbox. If in your company you already have a mail server allowing SMTP and IMAP connection, just create a new email address (for example, support@company.com) and use it as a support mailbox email.
 
@@ -254,22 +251,12 @@ service nginx reload
 
 Install Certbot:
 
-_Ubuntu 18 LTS and below..._
-```
-apt-get update
-apt-get install software-properties-common
-add-apt-repository universe
-add-apt-repository ppa:certbot/certbot
-apt-get update
-apt-get install certbot python-certbot-nginx
-```
-_Ubuntu 20 LTS and above..._
 ```
 sudo snap install --classic certbot
 sudo ln -s /snap/bin/certbot /usr/bin/certbot
 sudo certbot --nginx
 ```
-_The specific commands to use for other distros can be obtained from [https://certbot.eff.org/](https://certbot.eff.org/)_
+_The specific commands to use for different distros can be obtained from [https://certbot.eff.org/](https://certbot.eff.org/)_
 
 Enable HTTPS on Nginx and test automatic certificate renewal:
 ```
