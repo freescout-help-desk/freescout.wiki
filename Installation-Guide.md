@@ -27,8 +27,10 @@
 #### Interactive installation bash-script (Ubuntu):
 _Ubuntu 18 LTS and below..._
 ```
-sudo apt install curl
-source <(curl -s https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh)
+sudo apt install wget
+wget https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh
+chmod u+x ubuntu.sh
+sudo ./ubuntu.sh
 ```
 
 #### Systems-specific tutorials:
