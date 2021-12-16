@@ -128,7 +128,7 @@ GRANT ALL PRIVILEGES ON `freescout`.* TO `freescout`@`localhost`;
 
 Create the new directory, set permissions. Make sure to replace `/var/www/html` with the path on your server (this is just an example):
 ```
-mkdir -p /var/www/html
+sudo mkdir -p /var/www/html
 sudo chown www-data:www-data /var/www/html
 cd /var/www/html
 ```
