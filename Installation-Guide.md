@@ -211,8 +211,6 @@ server {
         try_files $uri $uri/ /index.php?$query_string;
     }
     location ~ \.php$ {
-        add_header X-Frame-Options "SAMEORIGIN";
-
 	fastcgi_split_path_info ^(.+\.php)(/.+)$;
 	fastcgi_pass unix:/run/php/php7.4-fpm.sock;
 	fastcgi_index index.php;
