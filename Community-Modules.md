@@ -10,4 +10,3 @@
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
-* [WordPress Integration Plugin](https://wordpress.org/plugins/freescout/)
