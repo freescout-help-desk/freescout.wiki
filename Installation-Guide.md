@@ -456,19 +456,6 @@ crontab -u www-data -e
 
 On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.4).
 
-### — I'm activating (deactivating) a module but it stays inactive (active)
-
-It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear cache. Run the following command to make www-data user an owner of all the FreeScout files:
-```
-sudo chown -R www-data:www-data /var/www/html
-```
-
-### — If you forgot your admin password
-Just create a new admin user via console:
-```
-php artisan freescout:create-user
-```
-
 ### — If styles or JavaScripts are working incorrectly (top menu is not working)
 Manually create a `/public/storage` symlink:
 ```
@@ -483,6 +470,19 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 ### — FreeScout redirects into public/public ("Request exceeded the limit of 10 internal redirects" error)
 
 This error is mostly related to the Apache web server. In this case check your Apache redirect rules, check or remove all higher-level .htaccess file (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1607)).
+
+### — I'm activating (deactivating) a module but it stays inactive (active)
+
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear cache. Run the following command to make www-data user an owner of all the FreeScout files:
+```
+sudo chown -R www-data:www-data /var/www/html
+```
+
+### — If you forgot your admin password
+Just create a new admin user via console:
+```
+php artisan freescout:create-user
+```
 
 ### — FreeScout is crashing as cache files are being created as root
 
