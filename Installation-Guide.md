@@ -467,7 +467,7 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
-### — FreeScout redirects into public/public ("Request exceeded the limit of 10 internal redirects" error)
+### — FreeScout redirects into public/public ("Request exceeded the limit of 10 internal redirects")
 
 This error is mostly related to the Apache web server. In this case check your Apache redirect rules, check or remove all higher-level .htaccess file (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1607)).
 
