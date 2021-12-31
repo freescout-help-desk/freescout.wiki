@@ -469,7 +469,7 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 
 ### — FreeScout redirects into public/public ("Request exceeded the limit of 10 internal redirects")
 
-This error is mostly related to the Apache web server. In this case check your Apache redirect rules, check or remove all higher-level .htaccess file (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1607)).
+This error is mostly related to the Apache web server. In this case check your Apache redirect rules, check or remove all higher-level .htaccess file. Try to add try to add the following to the Apache virtual host configuration: `RewriteBase /`
 
 ### — I'm activating (deactivating) a module but it stays inactive (active)
 
