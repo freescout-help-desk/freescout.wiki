@@ -205,4 +205,4 @@ Before translating make sure that you have the latest version of the FreeScout i
 
 ### How do official paid modules comply with AGPL-license?
 
-Authorship and copyrights on official modules belongs to FreeScout. Modules are open source and licensed under AGPL-3.0 license. Open source license does not mean that software has to be free. AGPL license does not prohibit to sell the software.
+Modules are open source and licensed under AGPL-3.0 license. Open source license does not mean that software has to be free. GPL licenses do not prohibit to sell the software.
