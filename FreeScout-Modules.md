@@ -202,3 +202,7 @@ Before translating make sure that you have the latest version of the FreeScout i
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
 1. Click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
+
+### How do official paid modules comply with AGPL-license?
+
+Authorship and copyrights on official modules belongs to FreeScout. Modules are open source and licensed under AGPL-3.0 license. Open source license does not mean that software has to be free. AGPL license does not prohibit to sell the software.
