@@ -134,6 +134,9 @@ We are not planning to add more statuses to conversations. Feel free to use [Tag
 ### Is it possible to show numbers of messages in folders?
 No. FreeScout shows number of active conversations only.
 
+### How can I move a conversation to some mailbox to which I don't have access?
+Select "Move" in the conversation's actions dropdown and enter those mailbox's email address.
+
 ### I want to have separate Contacts and Tags for each mailbox
 There is no plans to make Contacts or Tags separate for mailboxes. The only solution we can suggestion is to set up separate FreeScout instances.
 
