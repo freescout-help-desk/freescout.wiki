@@ -43,7 +43,7 @@ If you want to install a custom module:
 
 2. Go to `Maganage > Modules` and activate module.
 
-### 4. Troubleshooting
+## 4. Troubleshooting
 
 #### — One of official modules does not work properly or just stopped working
 
