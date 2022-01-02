@@ -206,3 +206,5 @@ Before translating make sure that you have the latest version of the FreeScout i
 ### How do official paid modules comply with AGPL-license?
 
 Modules are open source and licensed under AGPL-3.0 license. Open source license does not mean that software has to be free. GPL licenses do not prohibit to sell the software.
+
+Official modules are acquired by purchasing a license key. Each license key can be activated only on one FreeScout instance. This way FreeScout is using the same approach as for example used to sell GPL-plugins for WordPress. See Codecanyon for example: https://codecanyon.net/category/wordpress?term=plugin
