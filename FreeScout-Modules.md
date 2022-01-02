@@ -121,4 +121,4 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Developm
 
 ## 7. FAQ
 
-[Official Modules FAQ](https://freescout.net/modules-faq/#faq)
+[Official Modules FAQ](https://freescout.net/modules-faq/?cc=1)
