@@ -1,4 +1,6 @@
-Modules allow to extend FreeScout functionality. All modules are open source (AGPL-3.0 license).  Official modules source code is downloaded to your server upon installation. Official modules are developed and maintained by FreeScout Team. Third party modules can be developed by anyone.
+Modules allow to extend FreeScout functionality. All modules are open source (AGPL-3.0 license).  Official modules source code is downloaded to your server upon installation.
+
+Official modules are developed and maintained by FreeScout Team. Third party modules can be developed by anyone.
 
 1. [Modules](#modules)
 1. [Installing Official Modules](#2-installing-official-modules)
