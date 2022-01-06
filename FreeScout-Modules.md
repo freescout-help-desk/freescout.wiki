@@ -81,6 +81,10 @@ Try to install/activate the module again.
 4. If application is not functioning at all, rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 5. Try to reinstall the module.
 
+#### — "open_basedir restriction in effect" error when trying to update FreeScout or activate the module
+
+See [this issue](https://github.com/freescout-helpdesk/freescout/issues/1606) and try this [solution](https://stackoverflow.com/a/34980645).
+
 #### — Base table or view not found
 
 By some reason DB table migration did not work during module activation on your FreeScout installation:
