@@ -525,3 +525,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#
 ### — FreeScout sends multiple duplicate emails to customers
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
+
+### — composer does not work
+
+When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
