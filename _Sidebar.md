@@ -27,7 +27,8 @@
 **Tools & Integrations**
 * [API](https://api-docs.freescout.net/)
 * [Migrate to FreeScout](http://freescout.net/migrate/)
-* [Zapier Integration](https://freescout.net/zapier/)
+* [Zapier](https://freescout.net/zapier/)
+* [Integromat](https://freescout.net/integromat/)
 
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
