@@ -1,7 +1,7 @@
 **About**
 * [Home](https://github.com/freescout-helpdesk/freescout/wiki)
-* [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ)
 * [Modules](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules)
+* [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ)
 
 **Installation**
 * [Requirements](https://github.com/freescout-helpdesk/freescout#requirements)
