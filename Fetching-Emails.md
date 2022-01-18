@@ -9,7 +9,7 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan freescout:fetch-emails >> /dev/null 2>&1
 ```
 
-## G Suite
+## G Suite (syncing via oAuth is not possible)
 * Protocol: IMAP
 * Server: imap.gmail.com
 * Port: 993
@@ -22,7 +22,7 @@ crontab -u www-data -e
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
-## Gmail
+## Gmail (syncing via oAuth is not possible)
 * Protocol: IMAP
 * Server: imap.gmail.com
 * Port: 993
