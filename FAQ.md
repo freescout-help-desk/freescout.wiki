@@ -140,8 +140,8 @@ Select "Move" in the conversation's actions dropdown and enter those mailbox's e
 ### I want to have separate Contacts and Tags for each mailbox
 There is no plans to make Contacts or Tags separate for mailboxes. The only solution we can suggestion is to set up separate FreeScout instances.
 
-### How to remove "Support powered by FreeScout" from emails sent to customers
-You can do this by unchecking "Spread the Word" checkbox in your FreeScout in "Manage » Settings".
+### Modules cannot be loaded via Proxy
+If you are using a Web Proxy and cannot see Modules, enable access to https://freescout.net
 
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
