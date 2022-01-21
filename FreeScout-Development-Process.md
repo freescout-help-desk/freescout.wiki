@@ -1,3 +1,5 @@
+New features are not added to the core just in case or when just someone just wants to have them.
+
 ### Main Application
 
 1) Feature requests are received via [GitHub Forum](https://freescout.net/request-feature/) and [Feature Requests](https://freescout.net/request-feature/). Bug reports are received via [GitHub Forum](https://freescout.net/request-feature/) and by email.
