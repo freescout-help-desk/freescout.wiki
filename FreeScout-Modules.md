@@ -121,7 +121,7 @@ You can change official modules code according to your needs. If you add some aw
 
 ## 6. Developing Modules
 
-[FreeScout Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
+[FreeScout Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development)
 
 ## 7. FAQ
 
