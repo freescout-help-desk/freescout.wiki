@@ -76,6 +76,7 @@ php artisan migrate
 
 **Permission denied when writing to some file**
 
-Check permissions section in "Manage > System > Status".
+Check permissions section in "Manage > System > Status" and see https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue
 
-See https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#if-you-are-receiving-failed-to-open-stream-error-message-upon-logging-in
+**open_basedir restriction in effect**
+Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645)
