@@ -66,11 +66,22 @@ sudo rm /var/www/html/*nginx*.html
 
 #### PHP
 
-Install PHP 7.1 - 8.x in FPM mode and all required extensions.
+Install PHP in FPM mode and all required extensions. Below are instructions for PHP 7.x or PHP 8.x
+
+***PHP 7.x***
 
 ```
 sudo apt install php7.4 php7.4-mysqli php7.4-fpm php7.4-mbstring php7.4-xml php7.4-imap php7.4-json php7.4-zip php7.4-gd php7.4-curl
 ```
+
+***PHP 8.x***
+
+```
+sudo apt install php php8.0-mysql php8.0-fpm php8.0-mbstring php8.0-xml php8.0-imap php8.0-json php8.0-zip php8.0-gd php8.0-curl
+```
+
+Make sure that correct version of PHP is using in console by running: `php -v`
+
 Make sure that extensions are also enabled in console version by running: `php -m`
 
 #### MySQL
