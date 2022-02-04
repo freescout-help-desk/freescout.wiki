@@ -2,7 +2,7 @@
 * [Method 2. Update using console script](#method-2-update-using-console-script)
 * [Method 3. Update using GIT](#method-3-update-using-git)
 * [Method 4. Update via tools.php](#method-4-update-via-toolsphp)
-* [Method 4. Update manually](#method-5-update-manually)
+* [Method 5. Update manually](#method-5-update-manually)
 * [Troubleshooting](#troubleshooting)
 
 ***
