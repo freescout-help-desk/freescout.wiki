@@ -58,6 +58,10 @@ Use this method only if you can not use console or GIT.
 2. Enter APP_KEY from your `.env` file and click **Update App** button.
 3. Open and check application.
 
+## Method 5. Update manually
+
+[Download](https://freescout.net/download/) and extract FreeScout archive directory on your server.
+
 ## Troubleshooting
 
 First thing you need to do is to check logs in `/storage/logs`.
