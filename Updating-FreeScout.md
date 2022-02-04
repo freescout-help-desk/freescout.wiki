@@ -1,7 +1,7 @@
 * [Method 1. Update from web interface](#method-1-update-from-web-interface) (recommended)
 * [Method 2. Update using console script](#method-2-update-using-console-script)
 * [Method 3. Update using GIT](#method-3-update-using-git)
-* [Method 4. Manual updating](#method-4-update-via-toolsphp)
+* [Method 4. Update via tools.php](#method-4-update-via-toolsphp)
 * [Troubleshooting](#troubleshooting)
 
 ***
