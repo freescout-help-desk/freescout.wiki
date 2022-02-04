@@ -47,7 +47,7 @@ git pull
 php artisan freescout:after-app-update
 ```
 
-## Method 4. Updating via tools.php
+## Method 4. Update via tools.php
 
 Use this method only if you can not use console or GIT.
 
