@@ -62,11 +62,12 @@ Use this method only if you can not use console or GIT.
 ## Method 5. Update manually
 
 1. [Download](https://freescout.net/download/) and extract FreeScout archive directory on your server.
-2. Open https://example.com/tools.php
-3. Enter APP_KEY from your `.env` file and click **Update App** button.
-4. Click "Clear Cache".
-5. Click "Migrate DB".
-6. Open and check application.
+2. Login to FreeScout, go to "Manage » System » Tools", click "Clear Cache" and "Migrate DB".
+3. If previous step did not work, jpen https://example.com/tools.php
+4. Enter APP_KEY from your `.env` file and click **Update App** button.
+5. Click "Clear Cache".
+6. Click "Migrate DB".
+7. Open and check application.
 
 ## Troubleshooting
 
