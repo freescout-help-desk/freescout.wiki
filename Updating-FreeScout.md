@@ -17,7 +17,7 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
-Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message, but FreeScout shows a new version and functions normally.
+Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message, but FreeScout shows a new version and functions normally. Sometimes you just need to clear the cache after FreeScout shows an "Error occurred" message during updating.
 
 If self-updater script fails:
 - Try to update again.
