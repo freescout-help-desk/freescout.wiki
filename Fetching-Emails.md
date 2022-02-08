@@ -1,3 +1,5 @@
+**Make sure that you don't have any routings or autoresponders configured in the email account which you connect to FreeScout. As it may cause infinite email loops like in [this case](https://github.com/freescout-helpdesk/freescout/issues/1697#issuecomment-1031719221).**
+
 ## Troubleshooting Fetching Issues
 1. Check **Fetching Emails** errors in `Manage » Logs`.
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
