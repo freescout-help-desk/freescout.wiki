@@ -537,6 +537,10 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
 
+### — Auto replies are not being sent
+
+Make sure that it's not connected to the [Office Hours](https://freescout.net/module/office-hours/) module.
+
 ### — Composer does not work
 
 When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
