@@ -9,5 +9,5 @@
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
-* [SAML Authentication](https://github.com/vladaman/freescout-saml2)
+* [SAML 2.0 Authentication](https://github.com/vladaman/freescout-saml2)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
