@@ -4,7 +4,7 @@
 
 ## Community Modules
 
-* [Alternative Signature](https://github.com/LJPc-solutions/freescout-alternative-signatures-module)
+* [Alternative Signature](https://bit.ly/36sqwOl) — custom signatures for mailboxes
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) — dark theme
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
