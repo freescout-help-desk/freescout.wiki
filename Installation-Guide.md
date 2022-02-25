@@ -525,6 +525,10 @@ If you are using Nginx, make sure it has correct [config](#61-nginx).
 
 Set correct APP_URL in .env file and clear cache in Manage » System » Tools.
 
+### — Undefined constant "FT_UID"
+
+Make sure you have php-imap extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
+
 ### — Emails are not delivered
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
