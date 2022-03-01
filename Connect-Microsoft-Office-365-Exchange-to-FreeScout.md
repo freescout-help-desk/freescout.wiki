@@ -11,3 +11,5 @@ In order to **fetch** emails from Microsoft 365 mailbox give Microsoft's shared 
 4) Click Reset password and select `Let me create the password` and enter the desired password. Save it.
 
 You can now enter the shared mailbox as username and the password in FreeScout's mailbox connection settings.
+
+Microsoft made some changes. So after performing steps above see also this [instruction](https://github.com/freescout-helpdesk/freescout/issues/1769#issuecomment-1054713140).
