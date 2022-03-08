@@ -22,7 +22,7 @@ Syncing via oAuth is not possible.
 * Encryption: SSL
 
 1. As G Suite admin in "Apps -> G Suite -> Settings for Gmail -> [End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en)" make sure that **POP and IMAP access** is enabled.
-2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
+2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)). According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
@@ -35,7 +35,7 @@ Syncing via oAuth is not possible.
 * Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)
 * Encryption: SSL
 
-1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)).
+1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
 2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
 **Possible Error #1**
