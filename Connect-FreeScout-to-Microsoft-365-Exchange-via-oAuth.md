@@ -1,4 +1,4 @@
-1) Register an app in "Azure Active Directory » App registrations » New Registration". Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth (make sure to change the domain to yours). You can read more on creating apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
+1) Register an app in "Azure Active Directory » App registrations » New Registration". Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth (make sure to change the domain to yours). Also you can read more on creating apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
 2) In the app settings in "API permissions" click "Add a permission", then "Microsoft Graph" and choose Delegated permissions: IMAP.AccessAsUser.All, offline_access, SMTP.Send
 
