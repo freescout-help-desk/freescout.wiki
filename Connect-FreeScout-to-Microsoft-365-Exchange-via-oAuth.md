@@ -14,3 +14,12 @@
 
 ![2022-03-09_17-00-37](https://user-images.githubusercontent.com/40499291/157456604-5327891b-2fd4-4249-8918-d51e8efed7bf.png)
 
+6) In "Fetching Emails" enter connection details and save settings:
+* Protocol: IMAP
+* Server: outlook.office365.com
+* Port: 993
+* Encryption: SSL
+
+7) Click "Connect" next to "Microsoft Exchange":
+
+![2022-03-09_17-05-51](https://user-images.githubusercontent.com/40499291/157457902-158b6ef5-ead8-409d-ae35-88d920dff5c0.png)
