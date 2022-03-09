@@ -1,16 +1,16 @@
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth (make sure to change the domain to yours). Also you can read more on creating apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
-2) In the app settings in "API permissions" click "Add a permission", then "Microsoft Graph" and choose Delegated permissions: IMAP.AccessAsUser.All, offline_access, SMTP.Send
+2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `offline_access`, `SMTP.Send`
 
 ![2022-03-09_16-54-36](https://user-images.githubusercontent.com/40499291/157455524-ef5641dc-9024-4214-96d0-01b5aab14fbb.png)
 
 3) In "Authentication » Supported account types" select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)**.
 
-4) Open app's Overview and copy "Application (client) ID" to FreeScout into Username field in "Fetching Emails" for the mailbox.
+4) Open app's Overview copy "Application (client) ID" to FreeScout into **Username** field in "Fetching Emails" for the mailbox.
 
 ![2022-03-09_16-57-26](https://user-images.githubusercontent.com/40499291/157456097-80b11ae7-3c30-4ddc-89f7-8eb2ea7eec1e.png)
 
-5) Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy it to FreeScout into Passwords field in "Fetching Emails" for the mailbox.
+5) Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy it to FreeScout into **Password** field in "Fetching Emails" for the mailbox.
 
 ![2022-03-09_17-00-37](https://user-images.githubusercontent.com/40499291/157456604-5327891b-2fd4-4249-8918-d51e8efed7bf.png)
 
