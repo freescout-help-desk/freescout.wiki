@@ -10,7 +10,7 @@
 
 ![2022-03-09_16-57-26](https://user-images.githubusercontent.com/40499291/157456097-80b11ae7-3c30-4ddc-89f7-8eb2ea7eec1e.png)
 
-4. Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy it to FreeScout into Passwords field in "Fetching Emails" for the mailbox.
+5) Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy it to FreeScout into Passwords field in "Fetching Emails" for the mailbox.
 
 ![2022-03-09_17-00-37](https://user-images.githubusercontent.com/40499291/157456604-5327891b-2fd4-4249-8918-d51e8efed7bf.png)
 
