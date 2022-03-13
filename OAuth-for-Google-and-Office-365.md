@@ -1,6 +1,6 @@
 ### Microsoft Office 265
 
-* [Connect FreeScout to Microsoft Office 265 via OAuth](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Microsoft-Office-365-Exchange-to-FreeScout)
+* [Connect FreeScout to Microsoft Office 365 via OAuth](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-oAuth)
 
 * [Sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)
 
