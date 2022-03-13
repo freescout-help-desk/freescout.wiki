@@ -58,7 +58,7 @@ This happens due to some issues on your hosting provider, just disable `Validate
 * Port: 993
 * Encryption: SSL
 
-Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Microsoft-Office-365-Exchange-to-FreeScout) instruction for OAuth.
+Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth) instruction for OAuth.
 
 ## Zoho Mail
 Fetching from Zoho Mail via POP3 does not work (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1560#issuecomment-981961294)). Switch Zoho settings to allow IMAP connections, then set up FreeScout to retrieve via IMAP.
