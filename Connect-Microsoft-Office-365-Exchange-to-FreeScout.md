@@ -1,3 +1,5 @@
+**Method for fetching emails from Microsoft Exchange described below does not work anymore. See updated instruction [here](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth).**
+
 Usually you can **send** emails from FreeScout on behalf of your Microsoft Office 365 Exchange email without any problems (see instruction [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)). If sending is not working for you, see instructions below.
 
 In order to **fetch** emails from Microsoft 365 mailbox give Microsoft's shared mailbox's user (same alias) a password by 'resetting' it and use that to authenticate. When creating a shared mailbox, Exchange assigns a 'user' to it with the same alias. So when you, for example, create a shared mailbox called info@example.org, Exchange will create a user called info with the same mail address. Obviously, you can't login to this user because it has no password until you give it one!
