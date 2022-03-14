@@ -1,4 +1,4 @@
-### Microsoft Office 265
+### Microsoft Exchange 365
 
 * [Connect FreeScout to Microsoft Office 365 via OAuth](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-oAuth)
 
