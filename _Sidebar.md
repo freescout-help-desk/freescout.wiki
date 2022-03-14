@@ -15,7 +15,7 @@
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
-* [OAuth for Google & Microsoft 365](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365)
+* [Connect G Suite & Microsoft 365](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365)
 * [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
 
 **Troubleshooting**
