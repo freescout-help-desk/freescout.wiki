@@ -20,3 +20,5 @@ Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=e
 
 
 Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings.
+
+According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
