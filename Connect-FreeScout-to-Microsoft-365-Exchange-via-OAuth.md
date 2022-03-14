@@ -1,5 +1,5 @@
 ### Sending Emails
-Usually you can send emails from FreeScout on behalf of your Microsoft Exchange email without any problems (see [details](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)).
+Usually you can send emails from FreeScout on behalf of your Microsoft Exchange email without any problems (see [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-365-exchange) instructions).
 
 ### Fetching Emails
 
