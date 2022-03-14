@@ -71,7 +71,7 @@ Install PHP in FPM mode and all required extensions. Below are instructions for 
 _PHP 8.x_
 
 ```
-sudo apt install php8.0 php8.0-mysql php8.0-fpm php8.0-mbstring php8.0-xml php8.0-imap php8.0-json php8.0-zip php8.0-gd php8.0-curl
+sudo apt install php8.0 php8.0-mysql php8.0-fpm php8.0-mbstring php8.0-xml php8.0-imap php8.0-zip php8.0-gd php8.0-curl
 ```
 
 _PHP 7.x_
