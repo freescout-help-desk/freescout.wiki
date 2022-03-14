@@ -1,7 +1,7 @@
-# Sending Emails
+### Sending Emails
 Usually you can send emails from FreeScout on behalf of your Microsoft Exchange email without any problems (see [details](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)).
 
-# Fetching Emails
+### Fetching Emails
 
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
