@@ -108,12 +108,12 @@ For FPM we need to fix_pathinfo:
 
 If you are working under the root user:
 ```
-echo ‘cgi.fix_pathinfo=0’ >> /etc/php/7.4/fpm/php.ini
+echo ‘cgi.fix_pathinfo=0’ >> /etc/php/8.0/fpm/php.ini
 ```
 
 In other cases:
 ```
-sudo -- "$SHELL" -c "echo 'cgi.fix_pathinfo=0' >> /etc/php/7.4/fpm/php.ini"
+sudo -- "$SHELL" -c "echo 'cgi.fix_pathinfo=0' >> /etc/php/8.0/fpm/php.ini"
 ```
 
 ## 4. Configuring MySQL
@@ -223,7 +223,7 @@ server {
     }
     location ~ \.php$ {
 	fastcgi_split_path_info ^(.+\.php)(/.+)$;
-	fastcgi_pass unix:/run/php/php7.4-fpm.sock;
+	fastcgi_pass unix:/run/php/php8.0-fpm.sock;
 	fastcgi_index index.php;
 	fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 	include fastcgi_params;
@@ -328,13 +328,13 @@ Nginx:
 ```
 nginx -t
 service nginx restart
-service php7.4-fpm restart
+service php8.0-fpm restart
 ```
 
 Apache:
 ```
 service apache2 restart
-service php7.4-fpm restart
+service php8.0-fpm restart
 ```
 
 ## 8. Installing the Application
@@ -396,7 +396,7 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
-Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.4`).
+Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify full path to the PHP executable (for example, `/usr/local/bin/php-8.0`).
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
 
@@ -468,7 +468,7 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan queue:work --queue='emails,default' --sleep=5 --tries=1 >> /dev/null 2>&1
 ```
 
-On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-7.4).
+On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-8.0).
 
 ### — If styles or JavaScripts are working incorrectly (top menu is not working)
 Manually create a `/public/storage` symlink:
