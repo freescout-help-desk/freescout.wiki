@@ -547,7 +547,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomme
 
 ### — Auto replies are not being sent
 
-Make sure that it's not connected to the [Office Hours](https://freescout.net/module/office-hours/) module.
+Make sure that it's not connected to the [Office Hours](https://freescout.net/module/office-hours/) module or [Noreply Emails](https://freescout.net/module/noreply-emails/) module.
 
 ### — Composer does not work
 
