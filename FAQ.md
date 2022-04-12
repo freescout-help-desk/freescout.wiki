@@ -155,11 +155,15 @@ Outgoing Emails log is cleaned automatically once a month and keeps logs for the
 ### Does freescout.net collect any statistics after FreeScout is installed locally?
 No. Helpdesk just makes API calls to freescout.net in "Manage » Modules" page.
 
-### Admins get notifications for all mailboxes
+### Admins get notifications for all mailboxes. What to do?
 
 Admins have access to all mailboxes and receive notifications from all mailboxes. Admins can mute notifications for specific mailboxes this way:
 
 ![2022-03-29_09-25-19](https://user-images.githubusercontent.com/40499291/160547017-8942248e-471b-4a76-b5e5-69e85dd3c19a.png)
+
+### How does collision detection work?
+
+![2022-04-12_20-17-37](https://user-images.githubusercontent.com/40499291/163018215-9e7325b1-93a1-4987-9d79-8d3f07446242.png)
 
 ### How can attachments be stored in Amazon AWS S3?
 
