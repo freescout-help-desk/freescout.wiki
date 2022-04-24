@@ -70,7 +70,7 @@ You can forward email to FreeScout and use "New Conversation" button in the mess
 
 ![](https://user-images.githubusercontent.com/40499291/61270986-eda88000-a7ab-11e9-90b0-9bfd5d31f362.png)
 
-### How can I determine what happens after changing conversation status?
+### How can I determine what happens after changing conversation status or assigning a conversation?
 
 You can do so in the Send dropdown.
 
