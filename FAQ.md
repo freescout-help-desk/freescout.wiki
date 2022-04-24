@@ -74,7 +74,7 @@ You can forward email to FreeScout and use "New Conversation" button in the mess
 
 You can do so in the Send dropdown.
 
-![2022-04-05_14-27-26](https://user-images.githubusercontent.com/40499291/161744173-19964128-546a-4fa3-a93c-c41bfaf3f470.png)
+![2022-04-24_08-47-04](https://user-images.githubusercontent.com/40499291/164958473-d1ee28d6-03cf-4d0d-999c-61a59fb6dab9.png)
 
 ### What do we need to make a complete backup?
 
