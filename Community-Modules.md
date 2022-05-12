@@ -9,5 +9,6 @@
 * [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) — dark theme
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
+* [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
