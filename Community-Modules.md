@@ -13,4 +13,4 @@
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
 
-Need more modules? Check our [Third-Party Modules Marketplace](https://freescout.net/marketplace/).
+Need more modules? Check out [Third-Party Modules Marketplace](https://freescout.net/marketplace/).
