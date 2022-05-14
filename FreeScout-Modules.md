@@ -13,6 +13,7 @@ Official modules are developed and maintained by FreeScout Team. Third party mod
 ## 1. Modules
 
 * [Official Modules](https://freescout.net/modules/)
+* [Third-Party Modules Marketplace](https://freescout.net/marketplace/)
 * [Community Modules](https://github.com/freescout-helpdesk/freescout/wiki/Community-Modules)
 
 ## 2. Installing Official Modules
