@@ -12,3 +12,5 @@
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
+
+Need more modules? Check our [Third-Party Modules Marketplace](https://freescout.net/marketplace/).
