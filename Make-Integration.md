@@ -1,6 +1,6 @@
 FreeScout can be integrated basically with anything via **[Make Integration](https://www.make.com/en/integrations/freescout)** (Formerly "Integromat")
 
-To use FreeScout with Integromat you will need to install [API & Webhooks Module](https://freescout.net/module/api-webhooks/)
+To use FreeScout with Make you will need to install [API & Webhooks Module](https://freescout.net/module/api-webhooks/)
 
 FreeScout integration looks like this in Make:
 
