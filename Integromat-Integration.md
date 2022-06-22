@@ -1,0 +1,1 @@
+Integromat has evolved into Make: https://github.com/freescout-helpdesk/freescout/wiki/Make-Integration
