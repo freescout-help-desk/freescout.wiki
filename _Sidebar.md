@@ -28,7 +28,7 @@
 * [API](https://api-docs.freescout.net/)
 * [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Zapier](https://freescout.net/zapier/)
-* [Make](https://freescout.net/integromat/)
+* [Make](https://freescout.net/integromat/) (Integormat)
 
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
