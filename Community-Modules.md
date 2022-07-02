@@ -7,6 +7,7 @@
 * [Alternative Signature](https://bit.ly/36sqwOl) — alternative signatures for mailboxes
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Darkmode](https://github.com/freescout-helpdesk/freescout/issues/1069#issuecomment-788873146) — dark theme
+* [Delete Notes](https://github.com/FreeScout-shop/delete-notes)
 * [Envato Integration](https://github.com/scout-devs/EnvatoIntegration)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
