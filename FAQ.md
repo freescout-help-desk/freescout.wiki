@@ -179,13 +179,13 @@ Make sure that it's not connected to the [Office Hours](https://freescout.net/mo
 
 ### Endless tickets due to Auto-Reply
 
-It means that the external system sends an auto-reply but does not add a special autoresponder header to the email. One of the following headers must be present:
+It means that the external system sends an auto-reply but does not add a special autoresponder header to the email. One of the following headers must be present for auto-replies:
 ```
-            'x-autoreply'    => '',
-            'x-autorespond'  => '',
-            'auto-submitted' => 'auto-replied',
-            'precedence' => ['auto_reply', 'bulk', 'junk'],
-            'x-precedence' => ['auto_reply', 'bulk', 'junk'],
+'x-autoreply'    => '',
+'x-autorespond'  => '',
+'auto-submitted' => 'auto-replied',
+'precedence' => ['auto_reply', 'bulk', 'junk'],
+'x-precedence' => ['auto_reply', 'bulk', 'junk'],
 ```
 
 ### Why FreeScout is called free helpdesk when there are non-free modules?
