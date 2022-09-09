@@ -553,3 +553,16 @@ Make sure that it's not connected to the [Office Hours](https://freescout.net/mo
 ### — Composer does not work
 
 When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
+
+### — schedule:run uses default path to PHP
+Even if you execute `schedule:run` command with a custom path to PHP it will execute commands using the default path:
+```
+$ /usr/bin/php8.0 /path/to/freescout/installation/artisan schedule:run
+Running scheduled command: '/usr/bin/php' 'artisan' freescout:fetch-monitor > '/dev/null' 2>&1
+Running scheduled command: '/usr/bin/php' 'artisan' freescout:check-conv-viewers > '/dev/null' 2>&1
+Running scheduled command: '/usr/bin/php' 'artisan' freescout:fetch-emails > '/path/to/freescout/installation/storage/logs/fetch-emails.log' 2>&1
+Running scheduled command: '/usr/bin/php' 'artisan' queue:work --queue='emails,default,1e0dfc970c9f3c1aca93f5554779bc52' --sleep=5 --tries=1 > '/path/to/freescout/installation/storage/logs/queue-jobs.log' 2>&1
+Content-type: text/html; charset=UTF-8
+```
+
+It looks like there is no good solution for this. The only way is to hardcode the path to your PHP in /app/Console/Kernel.php like this: https://stackoverflow.com/a/45962045
