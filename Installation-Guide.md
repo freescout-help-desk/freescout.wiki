@@ -399,7 +399,7 @@ crontab -u www-data -e
 
 Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify the full path to the PHP executable, for example, `/usr/local/bin/php-8.0`:
 ```
-* * * * * export PHP_PATH=/usr/bin/php8.0; $PHP_PATH /path/to/freescout/installation/artisan schedule:run >> /dev/null 2>&1
+* * * * * export PHP_PATH=/usr/local/bin/php-8.0; $PHP_PATH /path/to/freescout/installation/artisan schedule:run >> /dev/null 2>&1
 ```
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
