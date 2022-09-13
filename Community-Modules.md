@@ -4,8 +4,7 @@
 
 ## Community Modules
 
-* [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
-* [Darkmode](https://bit.ly/3eCdkur) — dark theme
+* [Calendar](https://bit.ly/3RReDEo)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [oAuth Authentication](https://github.com/bolsunovskyi/freescout-oauth)
