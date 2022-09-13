@@ -78,8 +78,8 @@ Try to install/activate the module again.
 1. Check application logs in "Manage » System » Logs".
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
 3. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
-4. If application is not functioning at all, rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
-5. Try to reinstall the module.
+4. Rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). Try to reinstall the module.
+5. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container.
 
 #### — "open_basedir restriction in effect" error when trying to update FreeScout or activate some module
 
