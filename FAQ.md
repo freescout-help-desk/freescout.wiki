@@ -151,7 +151,7 @@ Select "Move" in the conversation's actions dropdown and enter those mailbox's e
 There is no plans to make Contacts or Tags separate for mailboxes. The only solution we can suggestion is to set up separate FreeScout instances.
 
 ### Modules cannot be loaded via Proxy
-If you are using a Web Proxy and cannot see Modules, enable access to https://freescout.net
+If you are using a Web Proxy and cannot see Modules, enable access to https://freescout.net on your server. Also you can use `APP_PROXY` variable in .env file in order to specify your proxy.
 
 ### How to clear the Outgoing Emails logs?
 Outgoing Emails log is cleaned automatically once a month and keeps logs for the last 6 months.
