@@ -18,7 +18,7 @@ Usually you can send emails from FreeScout on behalf of your Microsoft Exchange 
 
 ![2022-03-09_16-57-26](https://user-images.githubusercontent.com/40499291/157456097-80b11ae7-3c30-4ddc-89f7-8eb2ea7eec1e.png)
 
-5) Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy it to FreeScout into **Password** field in "Fetching Emails" for the mailbox.
+5) Create secret in "Certificates & secrets" (set expiration date as far as possible - usually 2 years) and copy Secret Value (not Secret ID!!!) to FreeScout into **Password** field in "Fetching Emails" for the mailbox.
 
 ![2022-03-18_08-23-14](https://user-images.githubusercontent.com/40499291/158942584-fa2536f3-db05-4551-9ae2-16d4d6c3ce0c.png)
 
