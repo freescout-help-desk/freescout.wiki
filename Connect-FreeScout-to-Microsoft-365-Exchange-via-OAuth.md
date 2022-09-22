@@ -5,6 +5,8 @@ Usually you can send emails from FreeScout on behalf of your Microsoft Exchange 
 
 ### Fetching Emails
 
+**The MS365 user you will be using to connect to FreeScout must have a MS365 license allowing to access it's email (here https://outlook.office365.com/mail/)**
+
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
 " in Supported account types.Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
@@ -12,7 +14,7 @@ Usually you can send emails from FreeScout on behalf of your Microsoft Exchange 
 
 ![2022-03-09_16-54-36](https://user-images.githubusercontent.com/40499291/157455524-ef5641dc-9024-4214-96d0-01b5aab14fbb.png)
 
-3) In "Authentication » Supported account types" select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)**.
+3) In "Authentication » Supported account types" make sure that **Accounts in any organizational directory (Any Azure AD directory - Multitenant)** is selected.
 
 4) Open app's Overview copy "Application (client) ID" to FreeScout into **Username** field in "Fetching Emails" for the mailbox.
 
