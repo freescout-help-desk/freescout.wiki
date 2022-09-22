@@ -1,5 +1,7 @@
 1. Log in as admin and go to `Manage » Translate`.
-1. Click `Import translations` (if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`). If importing process timeouts, you can execute importing using console command: `php artisan translations:import`
+
+1. Click `Import translations` (if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`). If importing process timeouts, you can execute importing using the following console command: `php artisan translations:import`
+
 1. Choose a group in the dropdown to display translations.
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
