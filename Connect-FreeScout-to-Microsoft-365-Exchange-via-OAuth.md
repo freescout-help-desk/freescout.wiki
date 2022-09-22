@@ -5,7 +5,8 @@ Usually you can send emails from FreeScout on behalf of your Microsoft Exchange 
 
 ### Fetching Emails
 
-1) Register an app in "Azure Active Directory » App registrations » New Registration". Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
+1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
+" in Supported account types.Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
 2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `offline_access`, `SMTP.Send`
 
