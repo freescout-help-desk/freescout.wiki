@@ -13,19 +13,19 @@ The main idea is to keep FreeScout core **neat and clean** and not to turn appli
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep the dist as small as possible and install & update the app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
-#### New Features
-
-New features are not added to the core just in case or when just someone just wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
-
 #### Laravel No-Upgrade Policy
 
 To think that updating Laravel to the latest version makes your application much better and secure is a BIG illusion - every framework update brings new bugs, new security issues, tons of useless never-ending work and adds extra megabytes to the dist size of the app. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding vendor files. This way FreeScout always stays secure, stable and lightweight.
 
-## Contributing
+#### New Features
+
+New features are not added to the core just in case or when just someone just wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
 
 Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters). See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of how contribution should not be done.
 
 Try to be polite, friendly and positive. Otherwise your account may be banned.
+
+`I've bought a lot of modules and now I'm the manager of the project` - this kind of attitude is a big mistake (such accounts are banned without a warning).
 
 Here is the [FreeScout Development Process](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process) described in details.
 
