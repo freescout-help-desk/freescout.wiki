@@ -27,7 +27,7 @@ Keep in mind, that not all your feature requests, ideas and pull requests will b
 
 Try to be polite, friendly and positive. Otherwise your account may be banned.
 
-`"I've bought a lot of modules and now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned.
+`"I've bought a lot of modules (or I've spent $$$ on modules), now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned.
 
 Here is the [FreeScout Development Process](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process) described in details.
 
