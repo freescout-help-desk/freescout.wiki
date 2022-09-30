@@ -195,5 +195,10 @@ The Search by default shows also Deleted conversations - this can be adjusted us
 ### Can't add to CC extra mailbox when replying to an email notification.
 It's a known limitation. See [this](https://github.com/freescout-helpdesk/freescout/issues/2251).
 
+### Trash folder is not visible.
+
+It's by design. `Deleted` folder becomes visible only after opening `Closed` folder.
+
+
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
