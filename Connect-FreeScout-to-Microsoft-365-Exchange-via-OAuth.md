@@ -40,4 +40,11 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 ### Debugging Emails Fetching
 
-If you need to debug the process of fetching emails via IMAP & OAuth, run fetching in the console with `php artisan freescout:fetch-emails` and will show the process of interaction between FreeScout and MS365 IMAP server.
+If you need to debug the process of fetching emails via IMAP & OAuth, run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
+```
+php artisan freescout:fetch-emails
+```
+After that you can connect directly from console to MS365 IMAP server and pass obtained instructions:
+```
+openssl s_client -crlf -connect outlook.office365.com:993
+```
