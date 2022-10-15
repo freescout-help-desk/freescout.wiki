@@ -4,7 +4,7 @@ To use FreeScout with Zapier you will need to install [API & Webhooks Module](ht
 
 ### Troubleshooting
 
-— Conversation Created trigger not firing
+**— Conversation Created trigger not firing**
 
 1. Make sure that Zapier app created a webhook in your FreeScout in Manage > Settings > API & Webhooks.
 2. If the webhook exists, check it's logs.
