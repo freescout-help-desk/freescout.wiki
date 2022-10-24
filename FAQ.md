@@ -205,7 +205,9 @@ This error may happen for example when your mail server is not available. Check 
 
 ### Some emails are empty in FreeScout
 
-It does happen sometimes, but so far no solution was found. In such cases the email can be viewed using "Show Original" button.
+It does happen sometimes with Microsoft Exchange (https://github.com/freescout-helpdesk/freescout/issues/1972), but no solution has been found so far.
+
+In some cases the email can be viewed using "Show Original" button.
 
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
