@@ -52,7 +52,7 @@ Go to "Manage » System » Tools" and fetch all undread emails.
 
 ### I'm trying to fetch large amount of email but getting 504 Gateway Time-out
 
-If you are running the fetch command from "Manage » System » Tools" your web server won't allow it to run for a long time. Instead use the following console command: https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands#fetch-emails
+If you are running the fetch command from "Manage » System » Tools" your web server won't allow it to run for a long time. Instead use the following [console command](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands#fetch-emails).
 
 ### Is it possible to set priorities for tickets?
 
