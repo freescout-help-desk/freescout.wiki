@@ -7,7 +7,8 @@ Official modules are developed and maintained by FreeScout Team. Third party mod
 1. [Installing Custom Modules](#3-installing-custom-modules)
 1. [Troubleshooting](#4-troubleshooting)
 1. [Modifying Modules](#5-modifying-modules)
-1. [Developing Modules](#6-developing-modules)
+1. [Translating Modules](#6-translating-modules)
+1. [Developing Modules](#7-developing-modules)
 1. [FAQ](#7-faq)
 
 ## 1. Modules
@@ -119,7 +120,11 @@ To fix this do the following (during this process no data is lost):
 
 You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory.
 
-## 6. Developing Modules
+## 6. Translating Modules
+
+See instruction [here](https://freescout.net/modules-faq/#translate-modules).
+
+## 7. Developing Modules
 
 [FreeScout Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development)
 
