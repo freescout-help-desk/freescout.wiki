@@ -1,3 +1,5 @@
+This instruction allows to translate the core application and Modules.
+
 1. Log in as admin and go to `Manage » Translate`.
 
 1. Click `Import translations` (if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`). If importing process timeouts, you can execute importing using the following console command: `php artisan translations:import`
