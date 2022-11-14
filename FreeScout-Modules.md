@@ -116,6 +116,12 @@ To fix this do the following (during this process no data is lost):
 1. Login via SSH and check the `/public/modules/` folder to see if the new install has created symlinks
 1. Check if modules are working properly
 
+#### — Modules page is empty. I can't download modules
+
+You PHP must be able to connect to `https://freescout.net`. Without it it's impossible to download modules.
+
+If you are receiving `cURL error 28: Connection timed out after 10000 milliseconds` error in Manage > Logs > App Logs - it means your PHP can't connect to `https://freescout.net`. Contact your hosting provider to figure out why.
+
 ## 5. Modifying Modules
 
 You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory.
