@@ -120,7 +120,7 @@ To fix this do the following (during this process no data is lost):
 
 If your server is located in a local network and access to external URLs is blocked in your local network, you can install FreeScout on some other server, download modules there and copy them from there (from `/Modules` folder).
 
-If you are receiving `cURL error 28: Connection timed out after 10000 milliseconds` error in Manage > Logs > App Logs - it means your PHP can't connect to `https://freescout.net`. Contact your hosting provider to figure out why. You PHP must be able to connect to `https://freescout.net`. Without it it's impossible to download modules.
+If you are receiving `cURL error 28: Connection timed out after 10000 milliseconds` error in Manage > Logs > App Logs - it means your PHP can't connect to `https://freescout.net`. Contact your hosting provider to figure out why. Your PHP must be able to connect to `https://freescout.net`, without it it's impossible to download modules.
 
 ## 5. Modifying Modules
 
