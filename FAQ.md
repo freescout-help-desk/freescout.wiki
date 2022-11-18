@@ -13,7 +13,7 @@ Customers create conversations by sending emails to the mailbox's email address 
 
 ### Is it possible to have separate contacts/customers per mailbox?
 
-Unfortunately not and will not be implemented due to various reasons. Also see [this](https://github.com/freescout-helpdesk/freescout/issues/2377#issuecomment-1311731220).
+Unfortunately not and will not be implemented due to various reasons. Users see all customers in the Search, in To, Cc and Bcc autosuggest dropdowns.
 
 ### How to remove branding from emails to customers
 
