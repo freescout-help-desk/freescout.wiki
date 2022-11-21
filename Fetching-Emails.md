@@ -11,11 +11,14 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan freescout:fetch-emails >> /dev/null 2>&1
 ```
 
-### Common issue
+### Common issues
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. No such host as imap.gmail.com**
 
-This means your server has problems accessing imap.gmail.com. Contact your hosting provider.
+Install `flock` utility and use the following in your cron:
+```
+* * * * * flock -n /tmp/cronlock.freescout php /var/www/html/artisan schedule:run >> /dev/null 2>&1 
+```
 
 
 ## G Suite
