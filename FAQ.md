@@ -213,6 +213,10 @@ It does happen sometimes with Microsoft Exchange (https://github.com/freescout-h
 
 In some cases the email can be viewed using "Show Original" button.
 
+### When a customer replies within the cited text FreeScout does not show it.
+
+It is a known thing. The only solution for now is to use "Show Original" button under message's dropdown menu.
+
 ### How can I prefill To and Subject fields when creating a conversation?
 
 You can do it via GET parameters: `/mailbox/1/new-ticket?to=test@example.org&subject=Test`
