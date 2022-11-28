@@ -4,6 +4,7 @@
 
 ## Community Modules
 
+* [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Calendar](https://bit.ly/3RReDEo)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
