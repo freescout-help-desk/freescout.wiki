@@ -553,6 +553,10 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomme
 
 Make sure that it's not connected to the [Office Hours](https://freescout.net/module/office-hours/) module or [Noreply Emails](https://freescout.net/module/noreply/) module.
 
+### — FreeScout sends multiple replies to customers
+
+Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-helpdesk/freescout/issues/2428) or [this](https://github.com/freescout-helpdesk/freescout/issues/2422)
+
 ### — Composer does not work
 
 When running composer commands always add `--ignore-platform-reqs` flag: `composer install --ignore-platform-reqs`
