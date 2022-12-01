@@ -555,7 +555,7 @@ Make sure that it's not connected to the [Office Hours](https://freescout.net/mo
 
 ### — FreeScout sends multiple replies to customers
 
-Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-helpdesk/freescout/issues/2428) or [this](https://github.com/freescout-helpdesk/freescout/issues/2422)
+Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-helpdesk/freescout/issues/2428) or [this](https://github.com/freescout-helpdesk/freescout/issues/2422).
 
 ### — Composer does not work
 
