@@ -2,9 +2,9 @@ There can be issues of two kinds:
 1) Emails are not sent.
 2) Emails are sent but not delivered to the recipien.
 
-## If emails are not sent
+## If emails are not sent or sent with delay
 
-1. Check `sending emails` errors in `Manage » Logs`.
+1. Check `Sending Emails` errors in `Manage » Logs`.
 1. Check `Outgoing Emails` under three dots in conversation threads.
 1. Make sure that you have all the required PHP extensions enabled in `Manage » System » PHP` and run `php -m` in console to check if those extensions are also enabled in console version of PHP.
 1. Check your mail driver's logs according to the sending method specified for the mailbox (in `Connection Settings`):
