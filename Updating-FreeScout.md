@@ -9,7 +9,7 @@
 
 **Before updating the app make sure to backup application files and database.**
 
-**After updating go to Manage > System and make sure that "queue:work" is running.**
+**After updating go to Manage > System and make sure that "queue:work" is running and there are not duplicates.**
 
 ***
 
