@@ -72,7 +72,7 @@ These errors means that you have a [Permissions issue](https://github.com/freesc
 
 5) Make sure file [permissions are correct](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue)
 
-Try to install/activate the module again.
+6) Try to install/activate the module again.
 
 #### — Application or module is not working after installing a module
 
