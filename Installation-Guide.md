@@ -537,6 +537,10 @@ Make sure you have php-imap extension enabled in web and console PHP: https://gi
 
 If you are using PHP's mail() function to send outgoing emails keep in mind that there is a bug in some PHP versions causing outgoing emails to be broken (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1670)). Just upgrade or downgrade your PHP version
 
+### — Emails are not sent and there are many queued jobs in System Status
+
+Make sure your [background jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running properly.
+
 ### — Emails are not delivered
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
