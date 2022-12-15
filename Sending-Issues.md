@@ -1,5 +1,5 @@
 There can be issues of two kinds:
-1) Emails are not sent.
+1) Emails are not sent or sent with delay.
 2) Emails are sent but not delivered to the recipient.
 
 ## If emails are not sent or sent with delay
