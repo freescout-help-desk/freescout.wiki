@@ -2,7 +2,7 @@ There are three ways to clear application cache:
 
 1) Go to `Manage » System » Tools` and click **Clear Cache**.
 
-2) Run the following console command:
+2) Or run the following console command:
 ```
 php artisan freescout:clear-cache
 ```
