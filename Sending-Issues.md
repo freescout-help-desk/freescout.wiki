@@ -13,6 +13,7 @@ There can be issues of two kinds:
     * SMTP: see your SMTP server logs
     * Email Service Provider: see your Email Service Provider's logs
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
+4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
 ## If emails are sent but not delivered to the recipient
 
