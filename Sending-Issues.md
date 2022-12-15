@@ -1,6 +1,6 @@
 There can be issues of two kinds:
 1) Emails are not sent.
-2) Emails are sent but not delivered to the recipien.
+2) Emails are sent but not delivered to the recipient.
 
 ## If emails are not sent or sent with delay
 
