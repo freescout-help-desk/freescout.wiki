@@ -2,7 +2,7 @@ There can be issues of two kinds:
 1) Emails are not sent or sent with delay.
 2) Emails are sent but not delivered to the recipient.
 
-## If emails are not sent or sent with delay
+## 1) If emails are not sent or sent with delay
 
 1. Check `Sending Emails` errors in `Manage » Logs`.
 1. Check errors in `Manage » Logs » App Logs`.
@@ -16,9 +16,9 @@ There can be issues of two kinds:
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
 4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
-## If emails are sent but not delivered to the recipient
+## 2) If emails are sent but not delivered to the recipient
 
-Sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
+If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
 
 ### Yahoo.com
 
