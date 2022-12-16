@@ -221,5 +221,9 @@ It is a known thing. The only solution for now is to use "Show Original" button 
 
 You can do it via GET parameters: `/mailbox/1/new-ticket?to=test@example.org&subject=Test`
 
+### How can I show customer fields like Company or Country in conversation list?
+
+Use [CRM Module](https://freescout.net/module/crm/).
+
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
