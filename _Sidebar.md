@@ -21,7 +21,7 @@
 **Troubleshooting**
 * [Troubleshooing](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting)
 * [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
-* [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
+* [Fetching Issues](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues)
 * [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs)
 
 **Tools & Integrations**
