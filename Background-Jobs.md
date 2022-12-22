@@ -2,7 +2,7 @@ Queued jobs are processed by `schedule:run` cron task. This task runs `queue:wor
 
 If jobs are not being processed:
 
-1)) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
+1) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
 
 ```
 ps aux | grep queue
@@ -23,3 +23,5 @@ php artisan freescout clear-cache
 ```
 
 4) Check daemon log: `/storage/logs/queue-jobs.log`
+
+5) Make sure that your server has enough memory - try `htop` console command and check server system logs.
