@@ -22,6 +22,4 @@ kill -KILL 5534 5535
 php artisan freescout clear-cache
 ```
 
-4) Check daemon log: `/storage/logs/queue-jobs.log`
-
-5) Make sure that your server has enough memory - try `htop` console command and check server system logs.
+**4)** Check daemon log: `/storage/logs/queue-jobs.log`
