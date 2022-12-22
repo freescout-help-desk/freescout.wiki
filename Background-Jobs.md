@@ -2,7 +2,7 @@ Queued jobs are processed by `schedule:run` cron task. This task runs `queue:wor
 
 If jobs are not being processed:
 
-1) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
+1)) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
 
 ```
 ps aux | grep queue
