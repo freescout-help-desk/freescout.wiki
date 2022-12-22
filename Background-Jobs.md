@@ -2,7 +2,7 @@ Queued jobs are processed by `schedule:run` cron task. This task runs `queue:wor
 
 If jobs are not being processed:
 
-1) Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
+**1)** Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
 
 ```
 ps aux | grep queue
@@ -15,9 +15,9 @@ If there are more than 2 processes running, clear application cache (see #3) or 
 kill -KILL 5534 5535
 ```
 
-2) If daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
+**2)** If daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
 
-3) Clear application cache to kill all `queue:work` daemons and to remove all jobs mutexes:
+**3)** Clear application cache to kill all `queue:work` daemons and to remove all jobs mutexes:
 ```
 php artisan freescout clear-cache
 ```
