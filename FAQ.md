@@ -64,7 +64,7 @@ Use [Workflows](https://freescout.net/module/workflows/) module.
 
 ### When viewing a ticket in FreeScout, the original formatting and styles are removed
 
-Some styles are removed not to break FreeScout layout (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1719)). You can view original email like this:
+Some styles are removed not to break FreeScout layout (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1719)). There is no workaround for this for now. You can view original email like this:
 
 ![2020-10-28_16-45-10](https://user-images.githubusercontent.com/40499291/97444267-00ad7800-193d-11eb-9069-0d14f0444320.png)
 
