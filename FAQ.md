@@ -221,6 +221,10 @@ It is a known thing. The only solution for now is to use "Show Original" button 
 
 You can do it via GET parameters: `/mailbox/1/new-ticket?to=test@example.org&subject=Test`
 
+### How to convert phone conversation into email conversation?
+
+Simply add an email to the customer or change the customer to another one having an email address. After that reply to the phone conversation and it will be automatically converted into standard email conversation.
+
 ### How can I show customer fields like Company or Country in conversation list?
 
 Use [CRM Module](https://freescout.net/module/crm/).
