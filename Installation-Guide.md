@@ -389,7 +389,7 @@ php artisan freescout:create-user
 
 ## 9. Configuring Cron Jobs
 
-Set up a cron task for **www-data** SSH user (if you don't know how to do it, contact your hosting provider).
+Set up a cron task for **www-data** SSH user (_if you don't know how to do it, contact your hosting provider_). Make sure to replace `/var/www/html/` with the path to your installation.
 
 ```
 crontab -u www-data -e
@@ -397,16 +397,25 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
-Make sure to replace `/var/www/html/` with the path to your installation. On some shared hostings you may need to specify the full path to the PHP executable, for example, `/usr/local/bin/php-8.0`:
+On some shared hostings you may need to specify the full path to the PHP executable, for example, `/usr/local/bin/php-8.0`:
 ```
-* * * * * export PHP_PATH=/usr/local/bin/php-8.0; $PHP_PATH /path/to/freescout/installation/artisan schedule:run >> /dev/null 2>&1
+* * * * * export PHP_PATH=/usr/local/bin/php-8.0; $PHP_PATH /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
 
 In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
 
-**Make sure that the cron task user is not messing up file permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
+**Make sure that console version of PHP which you are using satisfies all the requirements:**
+```
+php /var/www/html/artisan freescout:check-requriements
+
+(or)
+
+/usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requriements
+```
+
+**Make sure that the cron job user is not messing up file permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
 
 If regular cron jobs are not functioning on your hosting cron job can be executed via the URL which can be found in "Manage » System » Cron Commands". But this method is not recommended as some features may not work as expected. Use it at your own risk.
 
