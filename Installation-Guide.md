@@ -406,7 +406,7 @@ This command runs every minute and also makes sure one instance of it runs as a 
 
 In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
 
-**Make sure that console version of PHP which you are using satisfies all the requirements:**
+Run the following command to make sure that console version of PHP which you are using satisfies all the requirements:
 ```
 php /var/www/html/artisan freescout:check-requriements
 
