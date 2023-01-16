@@ -1,6 +1,10 @@
 This instruction allows to translate the core application and Modules.
 
-1. Log in as admin and go to `Manage » Translate`.
+1. Log in as admin and update application to the latest version in "Manage » System".
+
+1. Go to "Manage » Modules" and update all modules to the latest versions.
+
+1. Go to "Manage » Translate".
 
 1. Click `Import translations` (if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`). If importing process timeouts, you can execute importing using the following console command: `php artisan translations:import`
 
