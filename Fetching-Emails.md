@@ -14,6 +14,8 @@ crontab -u www-data -e
 
 ### Common issues
 
+— **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
+
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. No such host as imap.gmail.com**
 
 Install `flock` utility and use the following in your cron:
