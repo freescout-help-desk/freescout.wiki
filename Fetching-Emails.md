@@ -15,6 +15,7 @@ crontab -u www-data -e
 ### Common issues
 
 — **connection setup failed**
+
 Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection.
 
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
