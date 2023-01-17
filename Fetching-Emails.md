@@ -22,10 +22,7 @@ Mail service may have limitations on number of connections per minute. So if you
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. No such host as imap.gmail.com**
 
-Install `flock` utility and use the following in your cron:
-```
-* * * * * flock -n /tmp/cronlock.freescout php /var/www/html/artisan schedule:run >> /dev/null 2>&1 
-```
+These errors indicate a connection issue between your server and mail server.
 
 
 ## G Suite
