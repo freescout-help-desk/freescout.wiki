@@ -9,7 +9,8 @@
 * [Cloud Hosted](https://freescout.net/cloud-hosted/)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
-* [Update FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
+* [Backup](https://github.com/freescout-helpdesk/freescout/wiki/FAQ#how-to-backup-and-restore-the-freescout)
+* [Update](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 * [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP)
 
 **Configuration**
