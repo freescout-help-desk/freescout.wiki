@@ -5,12 +5,6 @@
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
 1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output.
 1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`. Some shared hostings may require to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.2`).
-1. If emails are still not being fetched try to add the following cron job:
-```
-crontab -u www-data -e
-
-* * * * * php /var/www/html/artisan freescout:fetch-emails >> /dev/null 2>&1
-```
 
 ### Common issues
 
