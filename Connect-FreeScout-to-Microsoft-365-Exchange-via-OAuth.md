@@ -16,7 +16,7 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `Mail.Read`, `Mail.Read.Shared`, `Mail.ReadBasic`, `Mail.ReadBasic.Shared`, `Mail.ReadWrite`, `Mail.ReadWrite.Shared`, `Mail.Send`, `Mail.Send.Shared`, `offline_access`, `SMTP.Send`, `User.Read`.
 
-![1](https://user-images.githubusercontent.com/40499291/213097584-fb4cd994-c957-44b0-90e1-b1b6b3d4f25e.png)
+![2](https://user-images.githubusercontent.com/40499291/213097702-c3bef7c6-0305-45cc-9aa2-f1a348eef618.png)
 
 3) In "Authentication » Supported account types" make sure that **Accounts in any organizational directory (Any Azure AD directory - Multitenant)** is selected.
 
