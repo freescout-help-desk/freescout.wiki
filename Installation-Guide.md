@@ -494,6 +494,13 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
+### — Base table or view not found
+
+Something went wrong during DB migration. Try to execute the following console command:
+```
+php artisan migrate
+```
+
 ### — FreeScout redirects into public/public ("Request exceeded the limit of 10 internal redirects")
 
 This error is mostly related to the Apache web server. In this case check your Apache redirect rules, check or remove all higher-level .htaccess file. Try to add the following to the Apache virtual host configuration: `RewriteBase /`
@@ -526,7 +533,6 @@ If you are using Nginx, make sure it has correct [config](#61-nginx).
 * Keep in mind that each user has also Timezone settings in the profile.
 * Make sure that server time is correct
 * Check Timezone in "Manage » Settings"
-
 
 ### — If browser push notifications are not working
 - Make sure that HTTPS is configured.
