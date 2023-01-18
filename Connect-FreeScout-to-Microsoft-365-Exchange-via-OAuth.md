@@ -14,9 +14,9 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
 " in Supported account types.Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
-2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `Mail.Read`, `Mail.Read.Shared`, `Mail.ReadBasic`, `Mail.ReadBasic.Shared`, `Mail.ReadWrite`, `Mail.ReadWrite.Shared`, `Mail.Send`, `Mail.Send.Shared`, `offline_access`, `SMTP.Send`
+2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `Mail.Read`, `Mail.Read.Shared`, `Mail.ReadBasic`, `Mail.ReadBasic.Shared`, `Mail.ReadWrite`, `Mail.ReadWrite.Shared`, `Mail.Send`, `Mail.Send.Shared`, `offline_access`, `SMTP.Send`, `User.Read`.
 
-![212931977-9a9f4f26-340a-453c-8bd2-78463117511b](https://user-images.githubusercontent.com/40499291/212970807-dfd8b32f-9fa1-4a58-a419-6b8c81effcc2.jpg)
+![1](https://user-images.githubusercontent.com/40499291/213097584-fb4cd994-c957-44b0-90e1-b1b6b3d4f25e.png)
 
 3) In "Authentication » Supported account types" make sure that **Accounts in any organizational directory (Any Azure AD directory - Multitenant)** is selected.
 
