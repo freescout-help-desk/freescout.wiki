@@ -69,7 +69,6 @@ APP_DEBUG=true
   * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
   * Use only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
   * Always specify length for strings in migrations.
-  * Do not reference models in migrations. For example instead of `User::where()` use `DB::table('users')->where()`.
   * After changing routes, make sure to run `php artisan freescout:build` to make new routes available in JS via `laroute.url()` function.
   * Scripts and styles must be included using `Minify::stylesheet` or `Minify::javascript`, as in .htaccess browser caching is enabled in `css` and `js` folders.
   * Class for miscellaneous functions - `App\Misc\Helper`, available via `\Helper` alias.
