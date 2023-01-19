@@ -194,6 +194,8 @@ find /var/www/html -type d -exec chmod 775 {} \;
 
 If you are installing FreeScout in a subdirectory, just make corresponding changes in the web server configuration files and specify proper App URL when installing the app.
 
+If you are using Cloudflare make sure NOT TO ENABLE "Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset" option as will cause all kinds of issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+
 ### 6.1 Nginx
 
 Create a new server config (make sure to replace "example.com" with your actual site name):
@@ -575,6 +577,10 @@ Make sure that it's not connected to the [Office Hours](https://freescout.net/mo
 ### — FreeScout sends multiple replies to customers
 
 Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-helpdesk/freescout/issues/2428) or [this](https://github.com/freescout-helpdesk/freescout/issues/2422).
+
+### — General error: 2006 MySQL server has gone away
+
+If you are using Cloudflare make sure NOT TO ENABLE "Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset" option as will cause all kinds of issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
 
 ### — Composer does not work
 
