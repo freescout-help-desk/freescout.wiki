@@ -1,5 +1,5 @@
 * [Troubleshooting Fetching Issues](#troubleshooting-fetching-issues)
-* [Mail Services Configuration](#g-suite)
+* [Mail Services Configuration](#mail-services-configuration)
 * - [G Suite](#g-suite)
 * - [Gmail](#gmail)
 * - [Microsoft 365 Office Exchange](#microsoft-365-office-exchange)
@@ -7,7 +7,7 @@
 
 > Make sure that you don't have any routings or autoresponders configured in the email account which you connect to FreeScout. As it may cause infinite email loops like in [this case](https://github.com/freescout-helpdesk/freescout/issues/1697#issuecomment-1031719221).
 
-## Troubleshooting Fetching Issues
+# Troubleshooting Fetching Issues
 1. Check **Fetching Emails** errors in `Manage » Logs`.
 1. Check **fetch-emails.log** in `Manage » Logs » App Logs`.
 1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output.
@@ -30,6 +30,7 @@ Mail service may have limitations on number of connections per minute. So if you
 
 These errors indicate a connection issue between your server and mail server.
 
+# Mail Services Configuration
 
 ## G Suite
 Syncing via oAuth is not possible.
@@ -58,7 +59,7 @@ Syncing via oAuth is not possible.
 1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
 2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
-#### Possible Issues
+### Possible Issues
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;**
 
