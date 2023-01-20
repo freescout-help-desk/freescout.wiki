@@ -47,7 +47,7 @@ Syncing via oAuth is not possible.
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
-Some G Suite accounts are experiencing **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-helpdesk/freescout/issues/2594) issue). There is no solution for it found yet.
+New GSuite accounts may receive the following error: **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-helpdesk/freescout/issues/2594) issue). Just wait for a day and it will disappear.
 
 ## Gmail
 Syncing via oAuth is not possible.
