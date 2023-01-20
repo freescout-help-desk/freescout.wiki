@@ -9,6 +9,10 @@
 
 ### Common issues
 
+— **imap_open(): Couldn't open stream {example.org:143/imap/novalidate-cert}. TLS/SSL failure for example.org: SSL negotiation failed**
+
+Try to change TLS to SSL or vice versa: https://stackoverflow.com/a/72376387
+
 — **connection setup failed**
 
 Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection.
