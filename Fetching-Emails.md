@@ -51,8 +51,9 @@ Syncing via oAuth is not possible.
 1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
 2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
-**Possible Error #1**
-> Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;
+### Possible Issues
+
+**Error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: https://support.google.com/mail/acco;**
 
 Allow **Unknown device** at https://myaccount.google.com/u/1/device-activity
 
@@ -60,8 +61,7 @@ You may also need to do Google's "Captcha Unlock" (https://accounts.google.com/D
 
 If you keep getting this error over and over, make sure you turn on 2FA in your Google account and set up an ["App Specific Password"](https://www.lifewire.com/get-a-password-to-access-gmail-by-pop-imap-2-1171882) for FreeScout. Google seems less likely to block FreeScout using this method.
 
-**Possible Error #2**
-> imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com
+**imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com**
 
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
 
