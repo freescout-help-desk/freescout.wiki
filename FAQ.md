@@ -133,7 +133,7 @@ No. It's done by design.
 
 ### Why does "Show Original" window shows truncated message without previous history?
 
-FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message from stored in the DB.
+FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
 
 ### Why am I receiving "Unable to process your update" email?
 
