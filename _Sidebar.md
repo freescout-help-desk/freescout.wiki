@@ -9,15 +9,16 @@
 * [Cloud Hosted](https://freescout.net/cloud-hosted/)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
 * [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
-* [Backup](https://github.com/freescout-helpdesk/freescout/wiki/FAQ#how-to-backup-and-restore-the-freescout)
-* [Update](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
-* [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP)
 
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
 * [Fetching Emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails)
 * [Connect G Suite & Microsoft 365](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365)
 * [Console Commands](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands)
+* [Backup](https://github.com/freescout-helpdesk/freescout/wiki/FAQ#how-to-backup-and-restore-the-freescout)
+* [Update](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
+* [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP)
+
 
 **Troubleshooting**
 * [Troubleshooing](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting)
