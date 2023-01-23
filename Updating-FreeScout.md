@@ -19,7 +19,7 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 ![](https://freescout-helpdesk.github.io/img/misc/check_for_updates.png)
 
-Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message, but FreeScout shows a new version and functions normally. Sometimes you just need to clear the cache after FreeScout shows an "Error occurred" message during updating.
+Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message, but FreeScout shows a new version and functions normally. Sometimes you just need to [clear the cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) after FreeScout shows an "Error occurred" message during updating.
 
 If self-updater script fails:
 - Try to update again.
@@ -65,7 +65,7 @@ Use this method only if you can not use console or GIT.
 
 1. [Download](https://freescout.net/download/) and extract FreeScout archive directory on your server overwriting all existing files (no worries, no configuration files will be overriden).
 2. Login to FreeScout, go to "Manage » System » Tools", click "Clear Cache" and "Migrate DB".
-3. If previous step did not work, jpen https://example.com/tools.php
+3. If previous step did not work, open https://example.com/tools.php
 4. Enter APP_KEY from your `.env` file and click **Update App** button.
 5. Click "Clear Cache".
 6. Click "Migrate DB".
