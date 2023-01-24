@@ -63,7 +63,8 @@ Use this method only if you can not use console or GIT.
 
 ## Method 5. Update manually
 
-1. [Download](https://freescout.net/download/) and extract FreeScout archive directory on your server overwriting all existing files (no worries, no configuration files will be overriden).
+1. Remove /vendor directory: `rm -rf /path/to/freescout/vendor`
+2. [Download](https://freescout.net/download/) and extract archive into FreeScout directory on your server overwriting all existing files (no worries, no configuration files will be overridden).
 2. Login to FreeScout, go to "Manage » System » Tools", click "Clear Cache" and "Migrate DB".
 3. If previous step did not work use some other method to [clear the cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 6. Click "Migrate DB".
