@@ -121,6 +121,12 @@ Open a customer profile, add additional email addresses and customers will be me
 
 The original email is being fetched from the mail server. So performance of the "Original Message" window depends only on the speed of your mail server's IMAP.
 
+### Why does Show Original window shows truncated message without previous history?
+
+FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
+
+The message may not found via IMAP if you delete emails from the mail server or if you remove some IMAP folder from mailbox's "Fetching Emails" settings.
+
 ### How can I change FreeScout domain?
 
 1) Change APP_URL in `/.env` file and clear cache.
@@ -130,10 +136,6 @@ The original email is being fetched from the mail server. So performance of the 
 ### Is email develed from my mail server when I delete in FreeScout?
 
 No. It's done by design.
-
-### Why does "Show Original" window shows truncated message without previous history?
-
-FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
 
 ### Why am I receiving "Unable to process your update" email?
 
