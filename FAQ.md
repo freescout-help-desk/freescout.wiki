@@ -215,7 +215,7 @@ This error may happen for example when your mail server is not available. Check 
 
 ### Some emails are empty in FreeScout
 
-It does happen sometimes with Microsoft Exchange (https://github.com/freescout-helpdesk/freescout/issues/1972), but no solution has been found so far.
+It does happen sometimes with Microsoft Exchange (https://github.com/freescout-helpdesk/freescout/issues/1972).
 
 In some cases the email can be viewed using "Show Original" button.
 
