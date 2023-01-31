@@ -125,7 +125,7 @@ The original email is being fetched from the mail server. So performance of the 
 
 FreeScout first tries to fetch the email via IMAP and get it's body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
 
-The message may not found via IMAP if you delete emails from the mail server or if you remove some IMAP folder from mailbox's "Fetching Emails" settings.
+The message may not be found via IMAP if you delete emails from the mail server or if you remove some IMAP folder from mailbox's "Fetching Emails" settings.
 
 ### How can I change FreeScout domain?
 
