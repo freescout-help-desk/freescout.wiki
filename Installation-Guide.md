@@ -34,6 +34,7 @@ sudo ./ubuntu.sh
 ```
 #### Systems-specific tutorials:
 
+* Windows (there is any tutorial yet, but some people [managed to install](https://github.com/freescout-helpdesk/freescout/issues/709) FreeScout on Windows)
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 
 #### Cloud Hosted
