@@ -1,4 +1,4 @@
-**Releases: https://github.com/freescout-helpdesk/freescout/releases**
+**FreeScout Releases: https://github.com/freescout-helpdesk/freescout/releases**
 
 Watch this repository in order to receive notifications on new releases:
 
