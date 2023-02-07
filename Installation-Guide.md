@@ -531,6 +531,10 @@ In Manage » System make sure that directories are writable.
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
+### — Error when uploading attachments: client intended to send too large body
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomment-1420030559)
+
 ### — FreeScout displays incorrect time
 
 * Keep in mind that each user has also Timezone settings in the profile.
