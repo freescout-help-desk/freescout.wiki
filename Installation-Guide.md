@@ -470,7 +470,7 @@ This issue means that the web server user does (www-data) not have permissions t
 > sudo chown -R www-data:www-data /var/www/html
 > ```
 
-Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) is not messing up file permissions.
+Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file permissions.
 
 ### — open_basedir restriction in effect
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
