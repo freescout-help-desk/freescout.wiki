@@ -418,7 +418,7 @@ php /var/www/html/artisan freescout:check-requriements
 /usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requriements
 ```
 
-**Make sure that the cron job user is not messing up file permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
+**Make sure that the cron job user is not messing up file ownership and permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
 
 If regular cron jobs are not functioning on your hosting cron job can be executed via the URL which can be found in "Manage » System » Cron Commands". But this method is not recommended as some features may not work as expected. Use it at your own risk.
 
@@ -470,7 +470,7 @@ This issue means that the web server user does (www-data) not have permissions t
 > sudo chown -R www-data:www-data /var/www/html
 > ```
 
-Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file permissions.
+Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file ownership and permissions.
 
 ### — open_basedir restriction in effect
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
