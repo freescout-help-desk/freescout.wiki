@@ -25,7 +25,7 @@ New features are not added to the core just in case or when just someone just wa
 
 Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters). See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of how contribution should not be done.
 
-Try to be polite, friendly and positive. Otherwise your account may be banned.
+Try to be polite, friendly and positive. Don't forget that you are not a project manager but just humble contributor. Otherwise your account may be banned.
 
 `"I've bought a lot of modules (or I've spent $$$ on modules), now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned.
 
