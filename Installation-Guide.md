@@ -475,17 +475,6 @@ Also make sure that the [cron task user](https://github.com/freescout-helpdesk/f
 ### — open_basedir restriction in effect
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
 
-### — queue:work is not running
-
-Try to add to add the following cron job:
-```
-crontab -u www-data -e
-
-* * * * * php /var/www/html/artisan queue:work --queue='emails,default' --sleep=5 --tries=1 >> /dev/null 2>&1
-```
-
-On some shared hostings you may need to specify the full path to the PHP executable (for example, /usr/local/bin/php-8.0).
-
 ### — If styles or JavaScripts are working incorrectly (top menu is not working)
 Manually create a `/public/storage` symlink:
 ```
