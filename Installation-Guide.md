@@ -560,6 +560,10 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
 
 See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
 
+### — queue:work is not running
+
+Check running processes using `htop` or `ps aux` console command and see what kind of FreeScout's `artisan` commands are running.
+
 ### — FreeScout sends multiple duplicate emails to customers
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
