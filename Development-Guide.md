@@ -96,6 +96,7 @@ APP_DEBUG=true
   * DB tables should always have `id` field to avoid [this](https://github.com/laravel/framework/issues/33238).
   * Custom data for Mailboxes, Customers and Threads can be stored in meta fields: `$mailbox->setMetaParam('eup', $meta_settings )` and `$meta_settings = $mailbox->meta['eup'] ?? []`
   * When running `\Artisan::call()` not in the console make sure to pass `'--force' => true` to avoid [this](https://divinglaravel.com/the-problem-behind-undefined-constant-stdin-when-running-laravel-artisan-command-programmatically) issue.
+  * When using `curl` or `GuzzleHttp` set timeout, otherwise they may run forever.
 
 ## Additional Information
 
