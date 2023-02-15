@@ -96,7 +96,7 @@ By some reason DB table migration did not work during module activation on your 
 
 ### — "Failed to create folder" error when updating/installing a module
 
-It means you have an [issue with permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue) in Modules folder ([example](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1429158732)). Or there is [some issue](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1431254355) with module's 'Public` folder.
+It means you have an [issue with permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue) in Modules folder ([example](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1429158732)). Or there is [some issue](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1431254355) with module's `Public` folder.
 
 #### — License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
