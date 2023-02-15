@@ -111,7 +111,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guid
 
 ### How can I merge customers?
 
-Open a customer profile, add additional email addresses and customers will be merged automatically.
+Open a customer profile, add additional email addresses and customers will be merged automatically (only email is being moved, no other user data is copied/moved).
 
 ### Show Original window is too slow
 
