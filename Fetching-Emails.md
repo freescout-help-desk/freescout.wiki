@@ -19,7 +19,7 @@
 
 — **imap_open(): Couldn't open stream {example.org:143/imap/novalidate-cert}. TLS/SSL failure for example.org: SSL negotiation failed**
 
-Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716)
+Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716).
 
 — **connection setup failed**
 
