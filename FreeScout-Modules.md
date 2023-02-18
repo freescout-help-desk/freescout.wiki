@@ -80,7 +80,7 @@ These errors means that you have a [Permissions issue](https://github.com/freesc
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
 3. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 4. Rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). Try to reinstall the module.
-5. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container.
+5. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container. Re-install the module.
 
 #### — "open_basedir restriction in effect" error when trying to update FreeScout or activate some module
 
