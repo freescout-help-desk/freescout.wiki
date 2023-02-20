@@ -89,7 +89,7 @@ APP_DEBUG=true
   * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
   * By default Storage::put() saves files in _app/storage/public_, to save in _app/storage_ use `Storage::disk('private')->put()`.
   * Application must be able to work in a subdirectory.
-  * In templates and PHP all assets must be included using `assets` function application to be able to work in subdirectory.
+  * In templates and PHP all assets must be included using `asset('favicon.ico')` function application to be able to work in subdirectory.
   * Do not use `enum` fields in DB, instead use `unsignedTinyInteger` type and constants.
   * Instead of `json_encode()` use `\Helper::jsonEncodeUtf8()` to avoid converting symbols into `\u0411`.
   * Instead of `json_decode()` use `\Helper::jsonDecode()`.
