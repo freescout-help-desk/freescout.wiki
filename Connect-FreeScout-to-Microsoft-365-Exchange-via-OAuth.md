@@ -40,6 +40,8 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 ![2022-03-09_17-05-51](https://user-images.githubusercontent.com/40499291/157457902-158b6ef5-ead8-409d-ae35-88d920dff5c0.png)
 
+You may see "Error: connection setup failed" in logs from time to time. It's MS365 thing (see [this discussion]https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811) - just ignore it.
+
 ### Debugging OAuth Emails Fetching
 
 If you need to debug the process of fetching emails via IMAP & OAuth, run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
