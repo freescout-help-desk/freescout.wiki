@@ -52,6 +52,8 @@ If you want to install a custom module:
 
 2) Check errors in "Manage » System » Logs".
 
+3) Check errors in [browser console](https://screenful.com/how-to-open-the-browser-console).
+
 #### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
 #### — Error occurred creating [...] symlink: symlink(): No such file or directory
