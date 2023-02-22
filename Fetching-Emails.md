@@ -23,7 +23,9 @@ Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). A
 
 — **connection setup failed**
 
-Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection.
+Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection. You can adjust Fetching interval in "Manage » Mail Settings".
+
+You may see "Error: connection setup failed" in logs from time to time. It's MS365 thing - just ignore it (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
 
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
 
