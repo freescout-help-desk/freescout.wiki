@@ -40,7 +40,7 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 ![2022-03-09_17-05-51](https://user-images.githubusercontent.com/40499291/157457902-158b6ef5-ead8-409d-ae35-88d920dff5c0.png)
 
-You may see "Error: connection setup failed" in logs from time to time. It's MS365 thing (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)) - just ignore it.
+You may see "Error: connection setup failed" in logs from time to time. It's MS365 thing - just ignore it (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
 
 ### Debugging OAuth Emails Fetching
 
