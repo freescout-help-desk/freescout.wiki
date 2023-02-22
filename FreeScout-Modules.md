@@ -52,7 +52,7 @@ If you want to install a custom module:
 
 2) Check errors in "Manage » System » Logs".
 
-3) Check errors in [browser console](https://screenful.com/how-to-open-the-browser-console).
+3) Check errors in [browser console](https://screenful.com/how-to-open-the-browser-console). If there are some JavaScript errors - uninstall and install problematic module again.
 
 #### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
@@ -96,7 +96,7 @@ By some reason DB table migration did not work during module activation on your 
 3) If still no luck, find a developer who can find out why migration does not work on your FreeScout installation.
 
 
-### — "Failed to create folder" error when updating/installing a module
+#### — "Failed to create folder" error when updating/installing a module
 
 It means you have an [issue with permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue) in Modules folder ([example](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1429158732)). Or there is [some issue](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1431254355) with module's `Public` folder.
 
