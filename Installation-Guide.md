@@ -258,7 +258,7 @@ server {
     }
 }
 ```
-If you want to run FreeScout in a subdirectory (for example `https://example.com/subdirectory`) see recommendations for Nginx config [here](https://github.com/freescout-helpdesk/freescout/issues/2747)
+_If you want to run FreeScout in a subdirectory (for example `https://example.com/subdirectory`) see recommendations for Nginx config [here](https://github.com/freescout-helpdesk/freescout/issues/2747)._
 
 Apply Nginx config:
 ```
