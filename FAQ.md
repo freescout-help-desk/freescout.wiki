@@ -243,9 +243,12 @@ You can use [Workflows Module](https://freescout.net/module/workflows/) to set u
 
 It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issues/1504)).
 
-### How to configure filesystem with Digital Ocean spaces or S3?
+### Is it possible to fetch email for often than every minute?
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/2173).
+1) Standard system cron does not allow to run commands more often than one minute.
+
+2) If you will connect by IMAP too often the mail server may start blocking FreeScout connections via IMAP.
+
 ### How to configure filesystem with Digital Ocean spaces or S3?
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/2173).
