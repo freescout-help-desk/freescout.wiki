@@ -247,7 +247,7 @@ It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issu
 
 1) Standard system cron does not allow to run commands more often than one minute.
 
-2) If you will connect by IMAP too often the mail server may start blocking FreeScout connections via IMAP.
+2) If you will connect by IMAP too often your mail server may start blocking FreeScout connections via IMAP.
 
 ### How to configure filesystem with Digital Ocean spaces or S3?
 
