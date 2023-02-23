@@ -70,7 +70,7 @@ Some styles are removed not to break FreeScout layout (see [this issue](https://
 
 ### Is it possible to forward customer's email to FreeScout and make it look like it came from the customer?
 
-Support agent can forward customer's email to FreeScout, FreeScout will grad customer's email from the email body and create a conversation on behalf of this customer.
+Support agent can forward customer's email to FreeScout, FreeScout will grab customer's email from the email body (first email found in the body) and create a conversation on behalf of this customer. If no email address is found FreeScout creates a conversation as usually using sender (from "From:" header) as a customer.
 
 ### Is it possible to create a conversation on behalf of a customer?
 
