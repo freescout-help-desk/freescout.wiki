@@ -245,7 +245,7 @@ It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issu
 
 ### Is it possible to fetch email for often than every minute?
 
-1) Standard system cron does not allow to run commands more often than one minute.
+1) Standard cron does not allow to run commands more often than one minute.
 
 2) If you will connect by IMAP too often your mail server may start blocking FreeScout connections via IMAP.
 
