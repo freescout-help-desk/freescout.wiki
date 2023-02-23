@@ -70,7 +70,11 @@ Some styles are removed not to break FreeScout layout (see [this issue](https://
 
 ### Is it possible to forward customer's email to FreeScout and make it look like it came from the customer?
 
-You can forward email to FreeScout and use "New Conversation" button in the message's dropdown menu:
+Support agent can forward customer's email to FreeScout, FreeScout will grad customer's email from the email body and create a conversation on behalf of this customer.
+
+### Is it possible to create a conversation on behalf of a customer?
+
+Use "New Conversation" button in the message's dropdown menu:
 
 ![](https://user-images.githubusercontent.com/40499291/61270986-eda88000-a7ab-11e9-90b0-9bfd5d31f362.png)
 
