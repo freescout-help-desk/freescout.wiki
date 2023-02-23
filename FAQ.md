@@ -243,7 +243,7 @@ You can use [Workflows Module](https://freescout.net/module/workflows/) to set u
 
 It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issues/1504)).
 
-### Is it possible to fetch email for often than every minute?
+### Is it possible to fetch emails more often than every minute?
 
 1) Standard cron does not allow to run commands more often than one minute.
 
