@@ -68,15 +68,17 @@ Some styles are removed not to break FreeScout layout (see [this issue](https://
 
 ![2020-10-28_16-45-10](https://user-images.githubusercontent.com/40499291/97444267-00ad7800-193d-11eb-9069-0d14f0444320.png)
 
-### Is it possible to forward customer's email to FreeScout and make it look like it came from the customer?
+### Is it possible to forward customer's email to FreeScout and make it look like it came from this customer?
 
-Support agent can forward customer's email to FreeScout, FreeScout will grab customer's email from the email body (first email found in the body) and create a conversation on behalf of this customer. If no email address is found FreeScout creates a conversation as usually using sender (from "From:" header) as a customer.
+Support agent can forward customer's email to FreeScout, FreeScout will grab customer's email from the email body (first email found in the body) and create a conversation on behalf of this customer. If no email address is found FreeScout, creates a conversation as usually using sender (from "From:" header) as a customer.
 
-FreeScout searches for the first email address it can find in the email body to use a customer email address. If support agent forwarding an email has an email address mentioned in his/her signature, this email will be used as a customer email address for the new ticket. See an example marked with red on the image below.
+FreeScout searches for the first email address it can find in the email body to use as a customer email address. If support agent forwarding an email to FreeScout has an email address mentioned in his/her signature, this email address will be used as a customer email address for the new ticket. See an example marked with red on the image below.
 
 ![2023-02-23_17-31-43](https://user-images.githubusercontent.com/40499291/220936798-14f05bcb-21eb-4300-83fb-8991b6d85e60.png)
 
-To prevent this behavior the support agent should remove his/her signature from the email when forwarding it (or simply remove his email address from his signature in the email body).
+To prevent this behavior the support agent should remove his/her signature from the email when forwarding it (or simply remove his/her email address from the signature in the email body).
+
+No auto-reply is being sent when new conversation is created from forwarded customer's email.
 
 ### Is it possible to create a conversation on behalf of a customer?
 
