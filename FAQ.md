@@ -257,6 +257,8 @@ It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issu
 
 2) If you will connect by IMAP too often your mail server may start blocking FreeScout connections via IMAP.
 
+3) Laravel commands system is designed to be executed every minute. Running it more often may have unpredictable results.
+
 ### How to configure filesystem with Digital Ocean spaces or S3?
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/2173).
