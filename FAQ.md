@@ -177,7 +177,7 @@ No. Helpdesk just makes API calls to freescout.net in "Manage » Modules" page.
 
 ### Admins get notifications for all mailboxes. What to do?
 
-Admins have access to all mailboxes and receive notifications from all mailboxes. Admins can mute notifications for specific mailboxes this way:
+Admins have access to all mailboxes and receive notifications from all mailboxes. Admins (and other users too) can mute notifications for specific mailboxes this way:
 
 ![2022-03-29_09-25-19](https://user-images.githubusercontent.com/40499291/160547017-8942248e-471b-4a76-b5e5-69e85dd3c19a.png)
 
