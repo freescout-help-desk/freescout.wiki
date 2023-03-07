@@ -42,13 +42,15 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 You may see "Error: connection setup failed" in logs from time to time, try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If it does not help - just ignore it (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
 
-### Debugging OAuth Emails Fetching
+### Troubleshooting OAuth Emails Fetching
 
-If you need to debug the process of fetching emails via IMAP & OAuth, run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
+
+
+If you need to debug the process of fetching emails via IMAP & OAuth, add `APP_DEBUG=true` to the .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). After that run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
 ```
 php artisan freescout:fetch-emails
 ```
-After that you can connect via console directly to the MS365 IMAP server and pass obtained from `php artisan freescout:fetch-emails` instructions:
+After that you can also connect via console directly to the MS365 IMAP server and pass obtained from `php artisan freescout:fetch-emails` instructions:
 ```
 openssl s_client -crlf -connect outlook.office365.com:993
 ```
