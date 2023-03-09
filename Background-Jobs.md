@@ -15,7 +15,7 @@ If there are more than 2 processes running, clear application cache (see #3) or 
 kill -KILL 5534 5535
 ```
 
-**2)** If daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
+**2)** If `queue:work` daemon is not running , make sure that you have `schedule:run` cron task [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs).
 
 **3)** Clear application cache to kill all `queue:work` daemons and to remove all jobs mutexes:
 ```
