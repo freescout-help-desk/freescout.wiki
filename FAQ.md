@@ -72,7 +72,8 @@ Some styles are removed not to break FreeScout layout (see [this issue](https://
 
 Support agent can forward customer's email to FreeScout, FreeScout will grab customer's email from the email body (first email found in the body) and create a conversation on behalf of this customer. This won't happen if:
 - the email is forwarded to more than one recipient
-- support agent adds `@fwd` text to the very beginning of the email when forwarding it
+- support agent adds `@fwd` text to the very beginning of the email when forwarding it:
+![2023-03-10_13-23-17](https://user-images.githubusercontent.com/40499291/224291730-c05e4e79-1166-4709-9e39-e6eb23fb40e8.png)
 
 No auto-reply is being sent when new conversation is created from forwarded customer's email.
 
