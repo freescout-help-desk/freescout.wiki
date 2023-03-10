@@ -406,7 +406,7 @@ On some shared hostings you may need to specify the full path to the PHP executa
 * * * * * export PHP_PATH=/usr/local/bin/php-8.0; $PHP_PATH /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
-This command runs every minute and also makes sure one instance of it runs as a daemon in the background.
+This command runs every minute and also makes sure one instance of it runs as a daemon in the background. **DO NOT ADD `--no-interaction` flag to the command as in this it will not run the background `queue:work` daemon!**
 
 In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
 
