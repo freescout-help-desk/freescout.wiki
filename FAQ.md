@@ -122,7 +122,7 @@ No. But you can find someone [here](https://github.com/freescout-helpdesk/freesc
 
 ### Why FreeScout is still using Laravel 5?
 
-See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#laravel-no-upgrade-policy)
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#laravel-no-upgrade-policy).
 
 ### How can I merge customers?
 
@@ -156,7 +156,7 @@ User is allowed to reply to email notifications only from his/her email or Alter
 
 ### Do you provide source code of mobile apps?
 
-You can download APK file using [https://apkcombo.com/](apkcombo tool) for example and unzip it. Original source code is not provided.
+You can download APK file using [apkcombo tool](https://apkcombo.com/) for example and unzip it. Original source code is not provided.
 
 ### I want to have an extra status for conversations - Resolved
 
