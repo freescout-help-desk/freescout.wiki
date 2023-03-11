@@ -83,7 +83,7 @@ FreeScout searches for the first email address it can find in the email body to 
 
 To prevent this behavior the support agent should remove his/her signature from the email when forwarding it (or simply remove his/her email address from the signature in the email body).
 
-### Is it possible to create a conversation on behalf of a customer?
+### Is it possible to create a conversation on behalf of a customer in FreeScout?
 
 Use "New Conversation" button in the message's dropdown menu:
 
