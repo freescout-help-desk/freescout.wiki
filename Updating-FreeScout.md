@@ -9,11 +9,14 @@
 
 **Before updating the app make sure to backup application files and database.**
 
-**If some updating method does not work or results in error simply use the next one or manual updating which works always.**
+**If some updating method does not work or results in error simply use the next one or use manual updating which works always.**
 
 **After updating go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
 
-**After updating if you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM: `etc/init.d/php8.0-fpm restart`**
+**After updating if you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM:**
+```
+etc/init.d/php8.0-fpm restart
+```
 
 ***
 
