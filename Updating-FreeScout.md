@@ -13,7 +13,7 @@
 
 **After updating go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
 
-**After updating if you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM: `etc/init.d/php8.0-fpm restart`
+**After updating if you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM: `etc/init.d/php8.0-fpm restart`**
 
 ***
 
