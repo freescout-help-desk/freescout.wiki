@@ -118,7 +118,7 @@ The Team is international. Some developers are contributing openly, some do not 
 
 ### Do you have developers for custom development, managing and helping out?
 
-No.
+No. But you can find someone [here](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer).
 
 ### Why FreeScout is still using Laravel 5?
 
