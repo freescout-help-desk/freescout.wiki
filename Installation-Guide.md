@@ -68,7 +68,9 @@ sudo rm /var/www/html/*nginx*.html
 
 #### PHP
 
-Install PHP in FPM mode and all required extensions. Below are instructions for PHP 8.x or PHP 7.x
+Install PHP in FPM mode and all required extensions. Below are instructions for PHP 8.x or PHP 7.x.
+
+***DO NOT use PHP 8.1 as it contains critical bugs causing problems with parsing XML/HTML some cases.***
 
 _PHP 8.x_
 
