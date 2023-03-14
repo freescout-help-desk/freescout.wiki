@@ -57,4 +57,4 @@ Try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If
 
 #### — Error: connection failed; File: /overrides/webklex/php-imap/src/Connection/Protocols/ImapProtocol.php
 
-This may mean that something is wrong in the "Fetching Emails" settings: check Server, Port, etc.
+This may mean that something is wrong in "Fetching Emails" settings - check Server, Port, etc.
