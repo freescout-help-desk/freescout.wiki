@@ -541,7 +541,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomm
 
 ### — If HTTPS is configured but the app is loading via HTTP instead of HTTPS
 
-Set correct APP_URL in .env file and clear cache in Manage » System » Tools.
+Set correct APP_URL and `APP_FORCE_HTTPS=true` in .env file. After that clear cache in Manage » System » Tools.
 
 ### — Undefined constant "FT_UID"
 
