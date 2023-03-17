@@ -53,6 +53,8 @@ openssl s_client -crlf -connect outlook.office365.com:993
 
 #### — If you see "Error: connection setup failed" in logs from time to time
 
+Check "Manage » Logs » Fetch Errors". If you see something like _"Error occurred refreshing oAuth Access Token: The redirect URI 'http://example.org/mailbox/oauth' specified in the request does not match the redirect URIs configured for the application"_ it means you need to add 'http://example.org/mailbox/oauth' to the App settings in Azure.
+
 Try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If it does not help - just ignore it (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
 
 #### — Error: connection failed; File: /overrides/webklex/php-imap/src/Connection/Protocols/ImapProtocol.php
