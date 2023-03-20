@@ -414,11 +414,11 @@ In you are using **Plesk**, see [this instruction](https://github.com/freescout-
 
 Run the following command to make sure that console version of PHP which you are using satisfies all the requirements (use the same `php` as in the cron job):
 ```
-php /var/www/html/artisan freescout:check-requriements
+php /var/www/html/artisan freescout:check-requirements
 
 (or)
 
-/usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requriements
+/usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requirements
 ```
 
 **Make sure that the cron job user is not messing up file ownership and permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue). If you execute cron job under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.**
