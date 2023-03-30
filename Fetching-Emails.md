@@ -22,6 +22,8 @@
 
 Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716).
 
+If you are using Microsoft Exchange on premises, make sure that `ImapProxy` and `PopProxy` components are active in your Microsoft Exchange (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2848)).
+
 — **connection setup failed**
 
 Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection. You can adjust Fetching interval in "Manage » Mail Settings".
