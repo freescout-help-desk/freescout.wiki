@@ -10,3 +10,4 @@
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) — load content into sidebar via AJAX from another server.
+* [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
