@@ -1,3 +1,4 @@
+* [After Updating](#after-updating)
 * [Method 1. Update from web interface](#method-1-update-from-web-interface) (recommended)
 * [Method 2. Update using console script](#method-2-update-using-console-script)
 * [Method 3. Update using GIT](#method-3-update-using-git)
@@ -11,14 +12,14 @@
 
 **If some updating method does not work or results in error simply use the next one or use manual updating which works always.**
 
-**After updating go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
+## After Updating
 
-**After updating if you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM:**
+Go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
+
+If you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM:**
 ```
 etc/init.d/php8.0-fpm restart
 ```
-
-***
 
 ## Method 1. Update from web interface
 
