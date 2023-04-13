@@ -598,7 +598,7 @@ Running scheduled command: '/usr/bin/php' 'artisan' queue:work --queue='emails,d
 Content-type: text/html; charset=UTF-8
 ```
 
-See a solution [here](https://github.com/freescout-helpdesk/freescout/issues/2196#issuecomment-1243644580)
+See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2196#issuecomment-1243644580).
 
 ### "More than 'max_user_connections' active connections" error
 
