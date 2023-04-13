@@ -598,7 +598,7 @@ Running scheduled command: '/usr/bin/php' 'artisan' queue:work --queue='emails,d
 Content-type: text/html; charset=UTF-8
 ```
 
-It looks like there is no an elegant solution for this. The only way is to hardcode the path to your PHP in /app/Console/Kernel.php like this: https://stackoverflow.com/a/45962045
+See a solution [here](https://github.com/freescout-helpdesk/freescout/issues/2196#issuecomment-1243644580)
 
 ### "More than 'max_user_connections' active connections" error
 
