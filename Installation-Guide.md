@@ -599,3 +599,7 @@ Content-type: text/html; charset=UTF-8
 ```
 
 It looks like there is no an elegant solution for this. The only way is to hardcode the path to your PHP in /app/Console/Kernel.php like this: https://stackoverflow.com/a/45962045
+
+### "More than 'max_user_connections' active connections" error
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/2906#issuecomment-1506636726).
