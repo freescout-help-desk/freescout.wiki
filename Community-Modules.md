@@ -6,6 +6,7 @@
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Calendar](https://bit.ly/3RReDEo)
+* [ChatGPT (Open AI) Integration](https://github.com/code-debug228/hostetskigpt)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
