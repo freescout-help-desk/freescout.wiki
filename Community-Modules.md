@@ -6,7 +6,7 @@
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Calendar](https://bit.ly/3RReDEo)
-* [ChatGPT (Open AI) Integration](https://github.com/code-debug228/hostetskigpt)
+* [ChatGPT Integration](https://github.com/code-debug228/hostetskigpt) - Open AI integration.
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
