@@ -603,3 +603,7 @@ See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2
 ### "More than 'max_user_connections' active connections" error
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/2906#issuecomment-1506636726).
+
+### When I reply to a message via FreeScout it shows back up as an unread conversation
+
+Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folder To Save Outgoing Replies" in your mailbox fetching settings.
