@@ -225,9 +225,7 @@ This error may happen for example when your mail server is not available. Check 
 
 ### Some emails are empty in FreeScout
 
-It does happen sometimes with Microsoft Exchange (https://github.com/freescout-helpdesk/freescout/issues/1972).
-
-In some cases the email can be viewed using "Show Original" button.
+In such cases the email can be viewed using "Show Original" button.
 
 ### When a customer replies within the cited text FreeScout does not show it.
 
