@@ -12,7 +12,7 @@
 
 **If some updating method does not work or results in error simply use the next one or use manual updating which works always.**
 
-**If after updating you receive some new errors re-update using manual updating.**
+**If after updating you receive some new errors re-update using manual updating method.**
 
 ## After Updating
 
