@@ -12,6 +12,8 @@
 
 **If some updating method does not work or results in error simply use the next one or use manual updating which works always.**
 
+**If after updating you receive some new errors re-update using manual updating.**
+
 ## After Updating
 
 Go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
