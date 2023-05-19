@@ -490,6 +490,8 @@ ln -s /var/www/html/storage/app/public public/storage
 ```
 Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
+If using HTTPS make sure it's properly configured: https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-if-https-is-configured-but-the-app-is-loading-via-http-instead-of-https
+
 ### — Base table or view not found
 
 Something went wrong during DB migration. Try to execute the following console command:
