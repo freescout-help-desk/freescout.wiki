@@ -610,3 +610,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2906#issuecomm
 ### When I reply to a message via FreeScout it shows back up as an unread conversation
 
 Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folder To Save Outgoing Replies" in your mailbox fetching settings.
+
+### Emails are send as a plain text instead of HTML
+
+Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3024)).
