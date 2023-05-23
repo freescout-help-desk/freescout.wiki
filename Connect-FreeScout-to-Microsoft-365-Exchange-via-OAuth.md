@@ -9,7 +9,7 @@ If you are receiving `CN='your.server.com' did not match expected CN='smtp.offic
 
 > Keep in mind that sometimes MS365 mail is experiencing some [technical issues](https://github.com/freescout-helpdesk/freescout/issues/2264#issuecomment-1255149413) which may result in errors like `connection setup failed` or `Connected, but no IMAP folders found`.
 
-The MS365 user you will be using to connect to FreeScout must have a MS365 mailbox and a license allowing to access it (try to open https://outlook.office365.com/mail/)
+The MS365 user you will be using to connect to FreeScout must have a MS365 mailbox and a license allowing to access it (try to open https://outlook.office365.com/mail/). Also make sure to disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2979)).
 
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
 " in Supported account types.Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
@@ -50,6 +50,9 @@ After that you can also connect via console directly to the MS365 IMAP server an
 ```
 openssl s_client -crlf -connect outlook.office365.com:993
 ```
+
+#### — Emails are fetched from MS365 mailbox without attachments.
+Disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2979)).
 
 #### — If you see "Error: connection setup failed" in logs from time to time
 
