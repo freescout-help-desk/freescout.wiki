@@ -542,10 +542,6 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomm
 - Check app logs in Manage » Logs.
 - Make sure that "Mute Notifications" option is disabled for the user.
 
-### — If HTTPS is configured but the app is loading via HTTP instead of HTTPS
-
-Set correct `APP_URL` and `APP_FORCE_HTTPS=true` in .env file. After that clear cache in Manage » System » Tools.
-
 ### — Undefined constant "FT_UID"
 
 Make sure you have php-imap extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
