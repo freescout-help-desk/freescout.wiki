@@ -46,18 +46,24 @@ When running composer commands always add `--ignore-platform-reqs` flag.
 ## Step-by-Step Instruction
 
 1. **Create an issue to get an approval on implementing this or that feature or comment on the existing issue to let others know that you are working on it.**
-1. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
-1. Run `composer install --ignore-platform-reqs`
-1. Run the following command to populate test data into your database: `php artisan db:seed`
-1. Enable debugging via `.env` file:
+2. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
+3. Run `composer install --ignore-platform-reqs`
+4. Run the following command to populate test data into your database: `php artisan db:seed`
+5. Enable debugging via `.env` file:
 ```
 APP_ENV=local
 APP_DEBUG=true
 ```
-1. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
-1. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
-1. Write or adapt tests as needed.
-1. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
+6. [Fork](https://help.github.com/articles/fork-a-repo/) **master** branch of the project.
+7. Implement/fix your feature (comment your code, follow the code style of the project, make sure that design is mobile-friendly).
+8. Write or adapt tests as needed.
+9. Perform a [pull request](https://help.github.com/articles/creating-a-pull-request/) into **master** branch.
+
+After pulling updates from `master` branch always run the following commands afterwards:
+```
+composer install --ignore-platform-reqs
+php artisan freescout:after-app-update
+```
 
 ## Development Guidelines
 
