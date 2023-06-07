@@ -291,7 +291,7 @@ Keep in mind that each user has Timezone settings in their profile - it has prec
 
 ![2023-03-09_10-58-23](https://user-images.githubusercontent.com/40499291/223957682-6910be23-880b-42ce-87a9-9a51682542f6.png)
 
-FreeScout is trying to resend emails for a week re-trying every hour. You can manage sending queue in "Manage » System » Background Jobs".
+FreeScout is trying to resend emails for a week re-trying every hour. You can manage sending queue in "Manage » System » Background Jobs" (search for "SendReplyToCustomer" jobs).
 
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
