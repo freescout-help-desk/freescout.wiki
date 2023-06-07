@@ -610,3 +610,7 @@ Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folde
 ### Emails are send as a plain text instead of HTML
 
 Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3024)).
+
+### Some modal windows are not loading
+
+Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-helpdesk/freescout/issues/1596)).
