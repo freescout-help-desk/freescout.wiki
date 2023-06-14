@@ -34,7 +34,7 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 * Port: 993
 * Encryption: SSL
 
-7) Click "Connect" next to "Microsoft Exchange" and authenticate Microsoft Exchange under the user corresponding to the email address your are using for the mailbox in FreeScout.
+7) Click "Connect" next to "Microsoft Exchange" and authenticate Microsoft Exchange under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username).
 
 **Make sure to authenticate in Microsoft Exchange under mailbox user!!! Otherwise you will be getting "Connected, but no IMAP folders found" error (like in [this case](https://github.com/freescout-helpdesk/freescout/issues/2264))**
 
