@@ -293,7 +293,7 @@ Keep in mind that each user has Timezone settings in their profile - it has prec
 
 FreeScout is trying to resend emails for a week re-trying every hour. You can manage sending queue in "Manage » System » Background Jobs" (search for "SendReplyToCustomer" jobs).
 
-### How to start ticket number a higher value?
+### How to start ticket number from a higher value?
 
 Go to "Manage » Settings"
 
