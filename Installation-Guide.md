@@ -611,6 +611,10 @@ Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folde
 
 Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3024)).
 
+### 'Allowed memory size of NNN bytes exhausted' error when fetching large attachments
+
+Increase `memory_limit` value in php.ini
+
 ### Some modal windows are not loading
 
 Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-helpdesk/freescout/issues/1596)).
