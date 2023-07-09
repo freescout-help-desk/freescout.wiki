@@ -12,6 +12,7 @@
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
+* [Shopify Integration](https://scoutify.app)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
