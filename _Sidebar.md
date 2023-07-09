@@ -19,7 +19,6 @@
 * [Update](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout)
 * [Upgrade PHP](https://github.com/freescout-helpdesk/freescout/wiki/Upgrade-PHP)
 
-
 **Troubleshooting**
 * [Troubleshooing](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting)
 * [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues)
@@ -31,6 +30,7 @@
 * [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Zapier](https://freescout.net/zapier/)
 * [Make](https://freescout.net/integromat/) (Integormat)
+* [Shopify](https://scoutify.app/)
 
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
