@@ -613,7 +613,7 @@ Try to use some other than `PHP's mail function` sending method (See [this issue
 
 ### 'Allowed memory size of NNN bytes exhausted' error when fetching large attachments
 
-Increase `memory_limit` value in php.ini
+Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have it's own php.ini file.
 
 ### Some modal windows are not loading
 
