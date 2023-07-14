@@ -30,7 +30,6 @@
 * [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Zapier](https://freescout.net/zapier/)
 * [Make](https://freescout.net/integromat/) (Integormat)
-* [Shopify](https://scoutify.app/)
 
 **Development**
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
