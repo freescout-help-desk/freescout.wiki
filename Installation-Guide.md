@@ -618,3 +618,7 @@ Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have
 ### Some modal windows are not loading
 
 Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-helpdesk/freescout/issues/1596)).
+
+### Android app shows a http access Error: err_cleartext_not_permitted
+
+Configure HTTPS protocol in your FreeScout instance.
