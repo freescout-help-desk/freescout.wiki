@@ -625,4 +625,4 @@ Configure HTTPS protocol in your FreeScout instance.
 
 ### Sometimes customer replies are connected to the wrong conversation in FreeScout
 
-Such issue existed old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
+Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
