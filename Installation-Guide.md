@@ -622,3 +622,7 @@ Make sure that your server does not set `X-Frame-Options` header or sets `X-Fram
 ### Android app shows a http access Error: err_cleartext_not_permitted
 
 Configure HTTPS protocol in your FreeScout instance.
+
+### Sometimes customer replies are connected to the wrong conversation in FreeScout
+
+Such issue existed old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
