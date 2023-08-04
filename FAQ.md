@@ -1,4 +1,5 @@
-_You have questions regarding modules see [Modules FAQ](https://freescout.net/modules-faq/)._
+_If you have questions regarding modules see [Modules FAQ](https://freescout.net/modules-faq/)._ _Also see [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting) section_.
+
 
 
 ### Are there any limitations on the number of agents or tickets?
