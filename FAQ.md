@@ -231,6 +231,10 @@ In such cases the email can be viewed using "Show Original" button.
 
 It is a known thing. The only solution for now is to use "Show Original" button under message's dropdown menu.
 
+Also feel free to enable the following option in Mailbox settings:
+
+![2023-08-04_08-28-29](https://github.com/freescout-helpdesk/freescout/assets/40499291/d572ab2e-6d90-400a-ba5c-c54906f485c6)
+
 ### How can I prefill To and Subject fields when creating a conversation?
 
 You can do it via GET parameters: `/mailbox/1/new-ticket?to=test@example.org&subject=Test`
