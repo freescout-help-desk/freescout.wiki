@@ -1,4 +1,4 @@
-> _If you have questions regarding modules see [Modules FAQ](https://freescout.net/modules-faq/)._ _Also see [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting) section_.
+> _If you have questions regarding modules see [Modules FAQ](https://freescout.net/modules-faq/)._ _Also see FreeScout [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting) section_.
 
 
 
