@@ -1,8 +1,10 @@
 Queued jobs are processed by `schedule:run` cron task. This task runs `queue:work` daemon which processed queued jobs. You can view jobs status under `Manage » System » Jobs` (normally there should be zero jobs in the queue). 
 
-=== If jobs are not being processed
+### If jobs are not being processed
 
-**1)** Run `php artisan freescout:check-requirements` command and make sure that `pctl` extension is installed in your console PHP (without this extension FreeScout can't kill processes that get stuck). When running the command make sure to use the same PHP as in your [cron jobs](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) - for example if in your cron you are using `/usr/local/bin/php-8.0` run the command as: `/usr/local/bin/php-8.0 artisan freescout:check-requirements`
+**1)** Run `php artisan freescout:check-requirements` command and make sure that `pctl` extension is installed in your console PHP (without this extension FreeScout can't kill processes that get stuck).
+
+_When running the command make sure to use the same PHP as in your [cron jobs](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs). For example if in your cron you are using `/usr/local/bin/php-8.0` run the command as: `/usr/local/bin/php-8.0 artisan freescout:check-requirements`_
 
 **2)** Run `ps aux | grep queue` command to check if `queue:work` daemon is running:
 
