@@ -16,7 +16,7 @@
 
 ## After Updating
 
-Go to Manage > System and make sure that "queue:work" is running (it may take a few minutes for it to strat) and there are not duplicates.**
+Go to Manage > System and make sure that "queue:work" is running and there are no duplicates (it may take a few minutes for it to start).
 
 If you are receiving an error [in some cases](https://github.com/freescout-helpdesk/freescout/issues/2819) it may be needed to restart PHP FPM:**
 ```
