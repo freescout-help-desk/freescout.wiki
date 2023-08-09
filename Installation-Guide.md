@@ -36,6 +36,7 @@ sudo ./ubuntu.sh
 
 * Windows (there is no any tutorial yet but some people [managed to install](https://github.com/freescout-helpdesk/freescout/issues/709) FreeScout on Windows)
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
+* [CentOS / Rocky / RHEL](https://techviewleo.com/install-freescout-help-desk-on-centos-rocky-rhel/?expand_article=1)
 * [Laragon](https://github.com/freescout-helpdesk/freescout/issues/2760)
 
 #### Cloud Hosted
