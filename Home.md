@@ -15,12 +15,11 @@
 * [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ)
 
 
-***
-### Feature Requests
-Missing some features? Suggest features [here](https://freescout.net/request-feature/).
+### FreeScout Development Process
+
+FreeScout Development Process is explained [here](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process). Make sure to read it before posting on the repository forum.
 
 ### Support the Project
 You can support the project by [voting for the app](https://github.com/freescout-helpdesk/freescout/issues/288).
 
-### FreeScout Development Process
-If you want to contribute or request some features, here is the [FreeScout Development Process](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process) described in details.
+
