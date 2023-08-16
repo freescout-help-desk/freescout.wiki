@@ -290,9 +290,9 @@ Keep in mind that each user has Timezone settings in their profile - it has prec
 
 ### How can support team know that there are problems with sending emails and emails are not being sent?
 
-1) Enable Logs Monitoring in "Manage » Settings » Alerts" to be notified by email on Send Errors.
+1) In FreeScout admin is responsible for monitoring email sending issues. Admin should enable Logs Monitoring in "Manage » Settings » Alerts" to be notified by email on Send Errors.
 
-2) If there are any problems with background mail queue processing the following alert will be shown in the mailbox:
+2) If there are any problems with background mail queue processing the following alert will be shown in the mailbox to all support agents:
 
 ![2023-03-09_10-58-23](https://user-images.githubusercontent.com/40499291/223957682-6910be23-880b-42ce-87a9-9a51682542f6.png)
 
