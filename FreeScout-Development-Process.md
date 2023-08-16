@@ -24,4 +24,4 @@ Keep in mind, that not all your feature requests, ideas and pull requests will b
 
 Don't forget that you are not a project manager. Try to be polite, friendly and positive. Otherwise your account may be banned.
 
-`"I've bought a lot of modules (or I've spent $$$ on modules), now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned.
+`"I've bought a lot of modules (or I've spent $$$ on modules), now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned. See also repo forum [posting guidelines](https://github.com/freescout-helpdesk/freescout/blob/dist/.github/ISSUE_TEMPLATE/general_help_request.md).
