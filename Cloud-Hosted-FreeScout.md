@@ -1,5 +1,6 @@
 FreeScout is not provided as a common Cloud Hosted service. Instead we are offering a list of web hostings where FreeScout can be installed in one click.
 
+* [Rochen](https://www.rochen.com/web-hosting/) (12.57 EUR/mo)
 * [Kualo](https://www.kualo.com/webhosting/freescout-hosting) ($8.99/mo)
 * [KnownHost](https://www.knownhost.com/freescout-hosting.html) ($6.71/mo)
 * [A2 HOSTING](https://www.a2hosting.com/freescout-hosting) ($6.99/mo)
