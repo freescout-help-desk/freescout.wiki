@@ -104,7 +104,7 @@ php artisan freescout:after-app-update
   * When running `\Artisan::call()` not in the console make sure to pass `'--force' => true` to avoid [this](https://divinglaravel.com/the-problem-behind-undefined-constant-stdin-when-running-laravel-artisan-command-programmatically) issue.
   * When using `curl` or `GuzzleHttp` set timeout, otherwise they may run forever.
 
-### PostgreSQL Specifica
+#### PostgreSQL
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-helpdesk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1)
 
 ## Additional Information
