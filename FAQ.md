@@ -190,6 +190,10 @@ Admins have access to all mailboxes and receive notifications from all mailboxes
 
 ![2022-04-12_20-17-37](https://user-images.githubusercontent.com/40499291/163018215-9e7325b1-93a1-4987-9d79-8d3f07446242.png)
 
+### How can I restrict some user to see only tickets assigned to him/her?
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/701#issuecomment-1685250202)
+
 ### How can attachments be stored in Amazon AWS S3?
 
 See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/filesystem)
