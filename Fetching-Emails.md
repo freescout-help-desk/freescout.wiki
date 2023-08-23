@@ -39,7 +39,7 @@ These errors indicate a connection issue between your server and mail server.
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
 
-Sometimes Google can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
+Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
 
 # Mail Services Configuration
@@ -86,6 +86,10 @@ If you keep getting this error over and over, make sure you turn on 2FA in your 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Certificate failure for imap.gmail.com**
 
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
+
+— **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
+
+Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
 ## Microsoft 365 Office Exchange
 * Protocol: IMAP
