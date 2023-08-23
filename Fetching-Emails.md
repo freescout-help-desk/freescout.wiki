@@ -16,7 +16,7 @@
 1. If emails are still not being fetched try to clear cache.
 1. If your mail server does not like frequent connections try to increase "Fetch Mail Schedule" option in "Manage » Settings » Mail Settings".
 
-### Common Issues
+# Common Issues
 
 — **imap_open(): Couldn't open stream {example.org:143/imap/novalidate-cert}. TLS/SSL failure for example.org: SSL negotiation failed**
 
@@ -36,7 +36,7 @@ This error may be seen from time to time when using Microsoft Office 365 (see [t
 
 These errors indicate a connection issue between your server and mail server.
 
-- **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
+— **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
 Sometimes Google can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
 
 
