@@ -85,6 +85,10 @@ If you keep getting this error over and over, make sure you turn on 2FA in your 
 
 This happens due to some issues on your hosting provider, just disable `Validate Certificate` option on Fetching page.
 
+- **Google Workspace error: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
+
+Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
+
 ## Microsoft 365 Office Exchange
 * Protocol: IMAP
 * Server: outlook.office365.com
