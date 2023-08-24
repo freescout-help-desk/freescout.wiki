@@ -41,6 +41,10 @@ These errors indicate a connection issue between your server and mail server.
 
 Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
+— **'Allowed memory size of NNN bytes exhausted' error when fetching large attachments**
+
+Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have it's own php.ini file.
+
 
 # Mail Services Configuration
 
