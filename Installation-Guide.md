@@ -433,6 +433,8 @@ Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admi
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
 
+Pay attention to the `memory_limit` parameter in the php.ini of your console PHP. This parameter determines maximum size of attachments which FreeScout can fetch with incoming emails (read more [here](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
+
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
 
 ## 11. Troubleshooting
