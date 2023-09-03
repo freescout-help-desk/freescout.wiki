@@ -213,6 +213,10 @@ It means that the external system sends an auto-reply but does not add a special
 'x-precedence' => ['auto_reply', 'bulk', 'junk'],
 ```
 
+### How to disable auto replies for some senders?
+
+It can be done via [Workflows Module](https://freescout.net/module/workflows/).
+
 ### The Search shows more conversations than I see in the mailbox
 
 The Search by default shows also Deleted conversations - this can be adjusted using "State" filter in the Search.
