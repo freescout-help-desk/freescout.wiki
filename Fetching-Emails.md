@@ -45,6 +45,10 @@ Sometimes Google Workspace can ban your server's IP address - see [this issue](h
 
 Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have it's own php.ini file.
 
+— **IMAP connection broken (server response)**
+See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716) and discussion [here](https://github.com/freescout-helpdesk/freescout/issues/3345).
+
+
 
 # Mail Services Configuration
 
