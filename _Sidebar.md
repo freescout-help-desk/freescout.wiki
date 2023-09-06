@@ -37,3 +37,4 @@
 * [Hire Developer](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer)
 * [Todo List](https://github.com/freescout-helpdesk/freescout/wiki/Todo-List)
 * [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate)
+* [Debugging](https://github.com/freescout-helpdesk/freescout/wiki/Debugging)
