@@ -92,7 +92,7 @@ php artisan freescout:after-app-update
   * Keep in mind that user can be deleted. Deleted user still visible in the past threads, notifications, etc, but does not receive notifications, etc.
   * To perform ajax request create an `ajax` method in controller (see other controllers) and use `fsAjax` function in JavaScript. Each controller has one `ajax()` method.
   * To log exceptions use `\Helper::logException($e);`
-  * You can write messages to the App Log using standard '\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
+  * You can write messages to the App Log using standard `\Log::error()` function or you can write to activity log visible in `Manage » Logs` using `\Helper::log()` function.
   * By default Storage::put() saves files in _app/storage/public_, to save in _app/storage_ use `Storage::disk('private')->put()`.
   * Application must be able to work in a subdirectory.
   * In templates and PHP all assets must be included using `asset('favicon.ico')` function application to be able to work in subdirectory.
