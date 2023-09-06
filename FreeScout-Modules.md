@@ -129,6 +129,8 @@ If your server is located in a local network and access to external URLs is bloc
 
 If you are receiving `cURL error 28: Connection timed out after 10000 milliseconds` error in Manage > Logs > App Logs - it means your PHP can't connect to `https://freescout.net`. Contact your hosting provider to figure out why. Your PHP must be able to connect to `https://freescout.net`, without it it's impossible to download modules.
 
+#### — "Invalid or missing modules symlinks" error
+
 ## 5. Modifying Modules
 
 You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory.
