@@ -133,6 +133,8 @@ If you are receiving `cURL error 28: Connection timed out after 10000 millisecon
 
 Go to `/public/modules` folder on your server and make sure that symlinks for active modules are valid. There should be no folders in `/public/modules`, only symlinks. If some simlink is missing, incorrect or you see a folder instead of symlink just remove it, deactivate corresponding module and activate the module again and correct symlink should be created.
 
+If `Public` folder is missing in some module directory just create an empty `Public` folder manually.
+
 ## 5. Modifying Modules
 
 You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory.
