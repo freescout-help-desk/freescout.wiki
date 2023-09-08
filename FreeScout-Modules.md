@@ -135,7 +135,7 @@ When you are viewing Modules or System Status page in FreeScout, it tries to det
 
 If some simlink is missing, incorrect or you see a folder instead of symlink just remove it, deactivate corresponding module and activate the module again and correct symlink should be created automatically. If it does not help create the symlink manually.
 
-If `Public` folder is missing in some module directory just create an empty `Public` folder manually. If you have a symlink instead of `Public` folder - just remove it.
+If `Public` folder is missing in some module directory just create an empty `Public` folder manually. If you have a symlink instead of `Public` folder - just remove it and create an empty Public folder manually.
 
 ## 5. Modifying Modules
 
