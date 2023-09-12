@@ -326,7 +326,7 @@ See [this](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/
 
 ### How can we import old emails from mail server and keep their original dates?
 
-Set `APP_USE_MAIL_DATE_ON_FETCHING=true` parameter in the .env file and clear cache. After that make sure your old emails have been fetched, remove this parameter from the .env file and clear cache again. Use this parameter ONLY TO FETCH OLD EMAILS, do not keep it ON all the time as it may cause problems with new incoming emails dates - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3380)
+Set `APP_USE_MAIL_DATE_ON_FETCHING=true` parameter in the .env file and clear cache. After that import your old emails, remove this parameter from the .env file and clear cache again. Use this parameter ONLY TO FETCH OLD EMAILS, do not keep it ON all the time as it may cause problems with new incoming emails dates - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3380).
 
 ### What libraries does FreeScout use to connect via IMAP?
 
