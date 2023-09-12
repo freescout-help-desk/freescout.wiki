@@ -112,7 +112,7 @@ When you activate some [official module](https://freescout.net/modules/), applic
 
 ### Who is behind the project? Is there a list of developers working on the FreeScout?
 
-The Team is international. Some developers are contributing openly, some do not want to be disclosed.
+The team is international and consist of volunteers. Team members prefer to work anonymously and do not want to be disclosed.
 
 ### Do you have developers for custom development, managing and helping out?
 
