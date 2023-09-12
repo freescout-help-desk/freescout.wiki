@@ -196,6 +196,10 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/701#issuecomme
 
 See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/filesystem)
 
+### FreeScout attachments are available via direct link
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/308#issuecomment-582722689).
+
 ### Auto replies are not being sent
 
 Make sure that it's not connected to the [Office Hours](https://freescout.net/module/office-hours/) module or [Noreply Emails](https://freescout.net/module/noreply/) module.
