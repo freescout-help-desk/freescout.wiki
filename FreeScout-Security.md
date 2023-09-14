@@ -4,6 +4,10 @@ How FreeScout Team [ensures application security](https://github.com/freescout-h
 
 Coming soon.
 
+### SBOM
+
+Software Bill of Materials (SBOM) can be found in JSON format in the application's `documentation` folder.
+
 ### Security Vulnerabilities Log
 
 Coming soon.
