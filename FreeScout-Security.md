@@ -2,6 +2,12 @@ How FreeScout Team [ensures application security](https://github.com/freescout-h
 
 ### Automatic Updates
 
+Coming soon.
+
+### Security Vulnerabilities Log
+
+Coming soon.
+
 ### Report a Security Vulnerability
 
 https://freescout.net/contact-us/
