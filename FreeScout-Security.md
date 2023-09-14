@@ -10,7 +10,7 @@ Software Bill of Materials (SBOM) can be found in JSON format in the app's `/doc
 
 ### Security Vulnerabilities Log
 
-Coming soon.
+https://freescout.net/security/vulnerabilities/
 
 ### Report a Security Vulnerability
 
