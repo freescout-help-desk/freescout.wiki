@@ -6,7 +6,7 @@ Coming soon.
 
 ### SBOM
 
-Software Bill of Materials (SBOM) can be found in JSON format in the application's `documentation` folder.
+Software Bill of Materials (SBOM) can be found in JSON format in the application's `/documentation` folder.
 
 ### Security Vulnerabilities Log
 
