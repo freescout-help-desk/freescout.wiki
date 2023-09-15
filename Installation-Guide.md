@@ -431,16 +431,16 @@ If regular cron jobs are not functioning on your hosting cron job can be execute
 
 ### 9.2. Cron Job for Automatic Updates
 
-This step is performed to comply with cybersecurity requirements.
+_This step is performed to comply with cybersecurity requirements._
 
 In order to allow FreeScout to update itself and modules automatically in the background configure the following cron job:
 
 ```
 0 1 * * * /var/www/html/tools/update.sh --yes >> /var/www/html/storage/logs/update.log
 ```
-This command will check for updates and install them every day at 1am (use [this tool](https://crontab.guru) to generate desired cron schedule)
+This command will check for updates and install them every day at 1am (use [this tool](https://crontab.guru) to generate desired cron schedule).
 
-Before setting up the cron task make sure to update FreeScout via `tools/update.sh` script at least once to make sure it works.
+Before setting up this cron task make sure to update FreeScout via `tools/update.sh` script at least once to make sure it works.
 
 ## 10. Final Configuration
 
