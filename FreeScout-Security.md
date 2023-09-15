@@ -2,7 +2,7 @@ How FreeScout Team [ensures application security](https://github.com/freescout-h
 
 ### Automatic Updates
 
-Coming soon.
+Configuring automatic updates is [described](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#92-cron-job-for-automatic-updates) in the Installation Guide.
 
 ### SBOM
 
