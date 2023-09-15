@@ -397,7 +397,7 @@ php artisan freescout:create-user
 
 ## 9. Configuring Cron Jobs
 
-### 9.1. Main Cron Job - schedule:run
+### 9.1. Main Cron Job — schedule:run
 
 Set up a cron task for **www-data** SSH user (_if you don't know how to do it, contact your hosting provider_). Make sure to replace `/var/www/html/` with the path to your installation.
 
@@ -440,7 +440,7 @@ In order to allow FreeScout to update itself and modules automatically in the ba
 ```
 This command will check for updates and install them every day at 1am (use [this tool](https://crontab.guru) to generate desired cron schedule).
 
-Before setting up this cron task make sure to update FreeScout via `tools/update.sh` script at least once to make sure it works.
+Before setting up this cron task make sure to update FreeScout via `tools/update.sh` script at least once to make sure it actually works.
 
 ## 10. Final Configuration
 
