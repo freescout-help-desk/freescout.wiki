@@ -25,12 +25,12 @@
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 * [Helm Chart](https://github.com/zzorica/helm-charts/tree/main/charts/freescout)
 
-#### Interactive installation bash-script (Ubuntu):
+#### Interactive installation bash-script (Ubuntu / Debian / etc):
 ```
 sudo apt install wget
-wget https://raw.githubusercontent.com/freescout-helpdesk/scripts/master/install/ubuntu.sh
-chmod u+x ubuntu.sh
-sudo ./ubuntu.sh
+wget https://raw.githubusercontent.com/freescout-helpdesk/freescout/dist/tools/install.sh
+chmod u+x install.sh
+sudo ./install.sh
 ```
 #### Systems-specific tutorials:
 
