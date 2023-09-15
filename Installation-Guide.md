@@ -431,7 +431,7 @@ If regular cron jobs are not functioning on your hosting cron job can be execute
 
 ### 9.2. Cron Job for Automatic Updates
 
-_This step is performed to comply with cybersecurity requirements._
+_This step is performed to comply with modern cybersecurity standarts._
 
 In order to allow FreeScout to update itself and modules automatically in the background configure the following cron job:
 
