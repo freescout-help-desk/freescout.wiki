@@ -397,7 +397,7 @@ php artisan freescout:create-user
 
 ## 9. Configuring Cron Jobs
 
-### 9.1. Main Cron Job — schedule:run
+### 9.1. Main Cron Job – schedule:run
 
 Set up a cron task for **www-data** SSH user (_if you don't know how to do it, contact your hosting provider_). Make sure to replace `/var/www/html/` with the path to your installation.
 
