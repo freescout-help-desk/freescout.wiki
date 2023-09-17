@@ -6,7 +6,7 @@ Configuring automatic updates is [described](https://github.com/freescout-helpde
 
 ### SBOM
 
-Coming soon... Software Bill of Materials (SBOM) can be found in JSON format in the app's `/documentation` folder.
+Software Bill of Materials (SBOM): https://github.com/freescout-helpdesk/freescout/network/dependencies (Export BOM)
 
 ### Security Vulnerabilities Log
 
