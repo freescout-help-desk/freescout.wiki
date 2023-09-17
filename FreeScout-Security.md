@@ -6,7 +6,8 @@ Configuring automatic updates is [described](https://github.com/freescout-helpde
 
 ### SBOM
 
-Software Bill of Materials (SBOM): https://github.com/freescout-helpdesk/freescout/network/dependencies (Export BOM)
+Software Bill of Materials (SBOM):
+https://github.com/freescout-helpdesk/freescout/network/dependencies (Export BOM)
 
 ### Security Vulnerabilities Log
 
