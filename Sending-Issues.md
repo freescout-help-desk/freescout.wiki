@@ -23,7 +23,11 @@ So here can be issues of two kinds:
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
 4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
-## 2) If emails are sent but not delivered to the recipient
+## 2) System emails and invites to support agents are garbled
+
+This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3208)
+
+## 3) If emails are sent but not delivered to the recipient
 
 If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
 
