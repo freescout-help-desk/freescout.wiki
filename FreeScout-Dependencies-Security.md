@@ -39,10 +39,19 @@ https://laravel.com/docs/5.6/upgrade#upgrade-5.6.30
 ```
 _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
+
+***
+
+```
+CVE-2018-15133: Laravel Framework RCE Vulnerability 
+https://github.com/advisories/GHSA-qvqm-h22r-4cp9
+```
+_Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
+
 ## symfony/http-foundation
 
 ```
-CVE-2019-10913: CVE-2019-10913: Reject invalid HTTP method overrides
+CVE-2019-10913: Reject invalid HTTP method overrides
 https://symfony.com/cve-2019-10913
 ```
 _Fix: [ba8296ef](https://github.com/freescout-helpdesk/freescout/commit/ba8296ef)_
