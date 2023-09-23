@@ -11,7 +11,9 @@ https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Dependencies-Secu
 ### SBOM
 
 Software Bill of Materials (SBOM):
-https://github.com/freescout-helpdesk/freescout/network/dependencies (Export BOM)
+https://github.com/freescout-helpdesk/freescout/network/dependencies
+
+Click "Export BOM" to download SBOM. Keep in mind that GitHub still shows dependencies from .yarn lock file, although this file has been removed and does not add dependencies anymore.
 
 ### Security Vulnerabilities Log
 
