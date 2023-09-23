@@ -13,7 +13,7 @@ The main idea is to keep FreeScout core **neat and clean** and not to turn appli
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep the dist as small as possible and install & update the app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
-#### Security and Laravel No-Upgrade Policy
+#### Maintaining Security and Laravel No-Upgrade Policy
 
 To think that updating Laravel to the latest version makes your application much better and secure is a BIG illusion - every framework update brings new bugs, new security issues, tons of useless never-ending work and extra megabytes of code making dist of the app bigger and heavier. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding `vendor`  files. This way FreeScout always stays secure, stable and lightweight.
 
