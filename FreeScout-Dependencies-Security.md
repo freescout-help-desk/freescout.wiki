@@ -48,3 +48,12 @@ https://symfony.com/cve-2019-10913
 _Fix: [ba8296ef](https://github.com/freescout-helpdesk/freescout/commit/ba8296ef)_
 
 ***
+
+
+```
+CVE-2019-18888: CVE-2019-18888: Prevent argument injection in a MimeTypeGuesser
+https://symfony.com/cve-2019-18888
+```
+_Fix: [c6b50b2c](https://github.com/freescout-helpdesk/freescout/commit/c6b50b2c)_
+
+***
