@@ -39,6 +39,13 @@ https://laravel.com/docs/5.6/upgrade#upgrade-5.6.30
 ```
 _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
+***
+
+```
+CVE-2018-15133: Laravel Framework RCE Vulnerability 
+https://github.com/advisories/GHSA-qvqm-h22r-4cp9
+```
+_Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
 ***
 
@@ -55,14 +62,6 @@ CVE-2020-24941: Improper Input Validation in Laravel
 https://github.com/advisories/GHSA-w2pm-r78h-4m7v  
 ```
 _Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327)_
-
-***
-
-```
-CVE-2018-15133: Laravel Framework RCE Vulnerability 
-https://github.com/advisories/GHSA-qvqm-h22r-4cp9
-```
-_Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
 ## symfony/http-foundation
 
