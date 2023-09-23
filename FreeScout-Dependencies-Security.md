@@ -56,4 +56,21 @@ https://symfony.com/cve-2019-18888
 ```
 _Fix: [c6b50b2c](https://github.com/freescout-helpdesk/freescout/commit/c6b50b2c)_
 
+## symfony/http-kernel
+
+```
+CVE-2022-24894: CVE-2022-24894: Prevent storing cookie headers in HttpCache
+https://symfony.com/cve-2022-2489
+```
+_Fix: [9c1c1806](https://github.com/freescout-helpdesk/freescout/commit/9c1c1806)_
+
+***
+
+
+```
+CVE-2019-18887: CVE-2019-18887: Use constant time comparison in UriSigner
+https://symfony.com/cve-2019-18887
+```
+_Fix: [6bb91df7](https://github.com/freescout-helpdesk/freescout/commit/6bb91df7)_
+
 ***
