@@ -59,7 +59,7 @@ _Fix: [cf072514](https://github.com/freescout-helpdesk/freescout/commit/cf072514
 
 ```
 CVE-2020-24941: Improper Input Validation in Laravel
-https://github.com/advisories/GHSA-w2pm-r78h-4m7v  
+https://github.com/advisories/GHSA-w68r-5p45-5rqp  
 ```
 _Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327)_
 
@@ -101,8 +101,24 @@ _Fix: [6bb91df7](https://github.com/freescout-helpdesk/freescout/commit/6bb91df7
 
 ```
 Possibility for Denial of Service by overwriting PHP files with language export
-https://github.com/advisories/GHSA-3fvf-2gp4-89wq
+https://github.com/advisories/GHSA-w68r-5p45-5rqp
 ```
 _Fix: [61335476](https://github.com/freescout-helpdesk/freescout/commit/61335476)_
+
+## webklex/laravel-imap
+
+```
+CVE-2023-35169: php-imap vulnerable to RCE through a directory traversal vulnerability
+https://github.com/advisories/GHSA-47p7-xfcc-4pv9
+```
+_Fix: [d62bf49e](https://github.com/freescout-helpdesk/freescout/commit/d62bf49e)_
+
+## webklex/php-imap
+
+```
+CVE-2023-35169: php-imap vulnerable to RCE through a directory traversal vulnerability
+https://github.com/advisories/GHSA-47p7-xfcc-4pv9
+```
+_Fix: [d62bf49e](https://github.com/freescout-helpdesk/freescout/commit/d62bf49e)_
 
 ***
