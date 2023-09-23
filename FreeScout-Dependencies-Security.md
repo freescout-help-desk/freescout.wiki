@@ -97,4 +97,12 @@ https://symfony.com/cve-2019-18887
 ```
 _Fix: [6bb91df7](https://github.com/freescout-helpdesk/freescout/commit/6bb91df7)_
 
+## barryvdh/laravel-translation-manager
+
+```
+Possibility for Denial of Service by overwriting PHP files with language export
+https://github.com/advisories/GHSA-3fvf-2gp4-89wq
+```
+_Fix: [61335476](https://github.com/freescout-helpdesk/freescout/commit/61335476)_
+
 ***
