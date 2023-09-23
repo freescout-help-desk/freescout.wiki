@@ -13,6 +13,7 @@
 * [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide)
 * [API](https://api-docs.freescout.net/)
 * [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ)
+* [Security](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Security)
 
 
 ### FreeScout Development Process
