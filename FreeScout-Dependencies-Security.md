@@ -43,6 +43,22 @@ _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503
 ***
 
 ```
+CVE-2020-19316: OS Command Injection in Laravel Framework 
+https://github.com/advisories/GHSA-w2pm-r78h-4m7v  
+```
+_Fix: [cf072514](https://github.com/freescout-helpdesk/freescout/commit/cf072514)_
+
+***
+
+```
+CVE-2020-24941: Improper Input Validation in Laravel
+https://github.com/advisories/GHSA-w2pm-r78h-4m7v  
+```
+_Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327)_
+
+***
+
+```
 CVE-2018-15133: Laravel Framework RCE Vulnerability 
 https://github.com/advisories/GHSA-qvqm-h22r-4cp9
 ```
