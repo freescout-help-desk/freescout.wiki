@@ -1,10 +1,12 @@
-How FreeScout Team [ensures application security](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy).
+FreeScout is built with strong focus on all aspects of cyber security.
 
 ### Automatic Updates
 
 Configuring automatic updates is [described](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#92-cron-job-for-automatic-updates) in the Installation Guide.
 
 ## Dependencies Security
+
+[Here](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy) you can read how FreeScout Team ensures application dependencies security.
 
 https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Dependencies-Security
 
