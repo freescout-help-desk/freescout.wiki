@@ -1,6 +1,6 @@
 FreeScout is built with strong focus on all aspects of cyber security.
 
-### Automatic Updates
+## Automatic Updates
 
 Configuring automatic updates is [described](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#92-cron-job-for-automatic-updates) in the Installation Guide.
 
@@ -10,10 +10,10 @@ Configuring automatic updates is [described](https://github.com/freescout-helpde
 
 https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Dependencies-Security
 
-### Security Vulnerabilities Log
+## Security Vulnerabilities Log
 
 https://freescout.net/security/vulnerabilities/
 
-### Report a Security Vulnerability
+## Report a Security Vulnerability
 
 https://freescout.net/contact-us/
