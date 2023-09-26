@@ -107,7 +107,9 @@ php artisan freescout:after-app-update
   * When using `sync()` function for models make sure you are passing an array to it: `$mailbox->users()->sync($request->users) ?: []);`. Otherwise PostgreSQL will through [an error](https://github.com/freescout-helpdesk/freescout/issues/3315).
 
 #### PostgreSQL
-* `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-helpdesk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1)
+* `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-helpdesk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1).
+
+For `timestamp` field the following works: `where('field', '!=', null);
 
 ## Additional Information
 
