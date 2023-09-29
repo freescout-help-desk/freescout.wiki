@@ -127,6 +127,7 @@ With this CSP configuration events can't be attached to DOM elements directly vi
 If you need to insert JavaScript tag `<script>` directly into the HTML, do it like this (this way your script will not be blocked by CSP):
 ```
 <script type="text/javascript" {!! \Helper::cspNonceAttr() !!}>
+// Some JS code
 </script>
 ```
 
@@ -136,12 +137,12 @@ APP_CSP_SCRIPT_SRC="example.org/js/script.js example.org/js/another-script.js"
 ```
 Or you can list your scripts via the hook:
 ```
-        \Eventy::addFilter('csp.script_src', function ($value) {
-            return $value.' example.org/js/script.js example.org/js/another-script.js';
-        });
+\Eventy::addFilter('csp.script_src', function ($value) {
+	return $value.' example.org/js/script.js example.org/js/another-script.js';
+});
 ```
 
-> It's very convenient to use Firefox browser console to debug CSP errors on the page.
+> Hint: It's very convenient to use Firefox browser console to debug CSP errors on the page.
 
 #### JavaScript localization and PHP variables
 
