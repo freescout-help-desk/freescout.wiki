@@ -120,17 +120,28 @@ Regular variables: snake_case.
 
 #### JavaScript and Content Security Policy (CSP)
 
-FreeScout Content Security Policy (CSP) via meta tag to `script-src 'self'` to prevent possible XSS attacks.
+FreeScout sets Content Security Policy (CSP) via meta tag to `script-src 'self'` to prevent possible XSS attacks.
 
-With this CSP configuration events can't be attached to DOM elements directly in the HTML: `<button onclick="someFunction" />`. All events should be attached via jQuery.
+With this CSP configuration events can't be attached to DOM elements directly via HTML (for example `<button onclick="someFunction" />`). All events should be attached via jQuery.
 
-If you need to insert `<script>` directly into the HTML, do it like this (this way your script will not be blocked by CSP):
+If you need to insert JavaScript tag `<script>` directly into the HTML, do it like this (this way your script will not be blocked by CSP):
 ```
 <script type="text/javascript" {!! \Helper::cspNonceAttr() !!}>
 </script>
 ```
 
-It's very convenient to use Firefox browser console to debug CSP errors.
+If you need to add some external JavaScript files to the page you need to list them in .env file:
+```
+APP_CSP_SCRIPT_SRC="example.org/js/script.js example.org/js/another-script.js"
+```
+Or you can list your scripts via the hook:
+```
+        \Eventy::addFilter('csp.script_src', function ($value) {
+            return $value.' example.org/js/script.js example.org/js/another-script.js';
+        });
+```
+
+> It's very convenient to use Firefox browser console to debug CSP errors on the page.
 
 #### JavaScript localization and PHP variables
 
