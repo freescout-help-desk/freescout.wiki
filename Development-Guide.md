@@ -118,6 +118,20 @@ Conventions: https://github.com/alexeymezenin/laravel-best-practices#follow-lara
 
 Regular variables: snake_case.
 
+#### JavaScript and Content Security Policy (CSP)
+
+FreeScout Content Security Policy (CSP) via meta tag to `script-src 'self'` to prevent possible XSS attacks.
+
+With this CSP configuration events can't be attached to DOM elements directly in the HTML: `<button onclick="someFunction" />`. All events should be attached via jQuery.
+
+If you need to insert `<script>` directly into the HTML, do it like this (this way your script will not be blocked by CSP):
+```
+<script type="text/javascript" {!! \Helper::cspNonceAttr() !!}>
+</script>
+```
+
+It's very convenient to use Firefox browser console to debug CSP errors.
+
 #### JavaScript localization and PHP variables
 
 1. Add strings or variables to `/resources/views/js/vars.blade.php`
