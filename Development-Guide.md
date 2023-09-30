@@ -122,7 +122,7 @@ Regular variables: snake_case.
 
 FreeScout sets Content Security Policy (CSP) via meta tag to `script-src 'self'` mode in order to strengthen security.
 
-With this CSP configuration events can't be attached to DOM elements directly via HTML (for example `<button onclick="someFunction" />`). All events should be attached via jQuery.
+With this CSP configuration events can't be attached to DOM elements directly via HTML (for example `<button onclick="someFunction" />` or `<a href="javascript:..."></a>`). All events should be attached via jQuery.
 
 If you need to insert JavaScript tag `<script>` directly into the HTML, do it like this (this way your script will not be blocked by CSP):
 ```
