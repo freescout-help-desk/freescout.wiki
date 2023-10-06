@@ -650,5 +650,9 @@ Configure HTTPS protocol in your FreeScout instance.
 
 Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
 
+### Attachments are showing "Access Denied" message
+
+See [this](https://github.com/freescout-helpdesk/freescout/issues/3431#issuecomment-1749636284).
+
 
 _Also see [FreeScout FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
