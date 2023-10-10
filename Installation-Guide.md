@@ -323,6 +323,12 @@ sudo a2enmod rewrite
 sudo systemctl restart apache2
 ```
 
+Also **mod_headers** is needed to secure `uploads` folder:
+```
+sudo a2enmod headers
+sudo systemctl restart apache2
+```
+
 If you receive error 500, try to add the following to the Apache virtual host configuration:
 ```
 RewriteBase /
