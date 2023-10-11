@@ -523,6 +523,10 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 
 If using HTTPS make sure it's properly configured: https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-if-https-is-configured-but-the-app-is-loading-via-http-instead-of-https
 
+### — I'm using CloudFlare Rocket Loader and some buttons are not working
+
+The only solution is to disable Rocket Loader in CloudFlare (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
+
 ### — Base table or view not found
 
 Something went wrong during DB migration. Try to execute the following console command:
