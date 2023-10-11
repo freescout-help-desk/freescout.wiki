@@ -199,7 +199,9 @@ find /var/www/html -type d -exec chmod 775 {} \;
 
 If you are installing FreeScout in a subdirectory, just make corresponding changes in the web server configuration files and specify proper App URL when installing the app.
 
-If you are using Cloudflare DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+If you are using **Cloudflare** DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+
+If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with Content Security Policy used by FreeScout (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
 
 ### 6.1 Nginx
 
