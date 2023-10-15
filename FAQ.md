@@ -344,7 +344,7 @@ FreeScout currently uses two libraries:
 
 If when checking new updates you are receiving `GET https://api.github.com/repos/freescout-helpdesk/freescout/tags resulted in a 403 rate limit exceeded` error: if you are using a shared hosting the only solution in this case is to move to a dedicated IP as apparently someone else on this IP is making requests to https://api.github.com.
 
-### I can't embed FreeScout via iframe on another website
+### I'm receiving "...sameorigin..." error in the browser when embedding FreeScout via iframe on another website
 
 By default FreeScout sets `X-Frame-Options` header to `SAMEORIGIN`. In order to allow embedding your FreeScout via iframe set `APP_X_FRAME_OPTIONS=false` in .env file and clear cache.
 
