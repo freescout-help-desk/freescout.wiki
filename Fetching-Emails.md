@@ -49,7 +49,7 @@ Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have
 
 See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716) and discussion [here](https://github.com/freescout-helpdesk/freescout/issues/3345).
 
-— **Error: Unexpected characters at end of address **
+— **Error: Unexpected characters at end of address**
 
 See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/1999#issuecomment-1774142197).
 
