@@ -369,6 +369,12 @@ There are two ways to install the app:
 - Use web installer (recommended).
 - Install manually.
 
+After finishing installation **if you are using CloudFlare** add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache):
+```
+APP_CLOUDFLARE_IS_USED=true
+```
+It will allow the application to properly detected visitor's IP address.
+
 ### 8.1 Using web installer
 
 > If you want to use web installer, **DO NOT** create `.env` file manually. If `.env` file exists in the root of your app, web installer won't run. To run web installer, remove `.env` file and `/storage/.installed` (if exists), then remove all files from /bootstrap/cache`.
