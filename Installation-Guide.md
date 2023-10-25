@@ -465,7 +465,7 @@ Pay attention to the `memory_limit` parameter in the php.ini of your console PHP
 
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
 
-If you are using **Cloudflare**:
+**If you are using Cloudflare**:
 
 1) DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
 
