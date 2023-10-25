@@ -199,10 +199,6 @@ find /var/www/html -type d -exec chmod 775 {} \;
 
 If you are installing FreeScout in a subdirectory, just make corresponding changes in the web server configuration files and specify proper App URL when installing the app.
 
-If you are using **Cloudflare** DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
-
-If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with strict Content Security Policy used by FreeScout (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
-
 ### 6.1 Nginx
 
 Create a new server config (make sure to replace "example.com" with your actual site name):
@@ -369,12 +365,6 @@ There are two ways to install the app:
 - Use web installer (recommended).
 - Install manually.
 
-After finishing installation **if you are using CloudFlare** add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache):
-```
-APP_CLOUDFLARE_IS_USED=true
-```
-It will allow the application to properly detected visitor's IP address.
-
 ### 8.1 Using web installer
 
 > If you want to use web installer, **DO NOT** create `.env` file manually. If `.env` file exists in the root of your app, web installer won't run. To run web installer, remove `.env` file and `/storage/.installed` (if exists), then remove all files from /bootstrap/cache`.
@@ -474,6 +464,17 @@ In `Settings » Alerts` you can configure receiving alerts by email when some er
 Pay attention to the `memory_limit` parameter in the php.ini of your console PHP. This parameter determines maximum attachment size which FreeScout can retrieve when fetching incoming emails (read more [here](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
 
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
+
+If you are using **Cloudflare**:
+
+1) DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+
+2) If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with strict Content Security Policy used by FreeScout (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
+
+3) Add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) in order to allow the application to properly detected visitor's IP address:
+```
+APP_CLOUDFLARE_IS_USED=true
+```
 
 ## 11. Troubleshooting
 
