@@ -52,15 +52,15 @@ Prerequisites required to run **FreeScout** are listed [here](https://github.com
 
 You will also need a **mailbox email address** which will be used to fetch incoming emails (and optionally to send outgoing emails). This email can be set up anywhere (Gmail, G Suite, Yahoo, Office365, Zoho Mail, etc). This email is supposed to be accessed via FreeScout only, as all incoming emails will be automatically marked as READ and FreeScout will not fetch emails which have been read by people accessing the mailbox. If in your company you already have a mail server allowing SMTP and IMAP connection, just create a new email address (for example, support@company.com) and use it as a support mailbox email.
 
-Make sure to learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails). 
+Make sure to learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails).
+
+After installing FreeScout it's highly recommended to read the [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ) - it contains a lot of useful information.
 
 If you want to connect FreeScout to G Suite or Microsoft Office 365 via OAuth see [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365).
 
 Keep in mind that for the browser **push notifications** to work, **HTTPS** protocol is required.
 
 <img src="https://freescout-helpdesk.github.io/img/screenshots/push.png" width="362" height="82" />
-
-After installing FreeScout it's highly recommended to read the [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ) - it contains a lot of useful information.
 
 ## 2. Installing Package Dependencies
 
