@@ -477,6 +477,8 @@ The following parameters determine maximum attachment size which support agents 
 - php.ini: `post_max_size`
 - nginx config: `client_max_body_size`
 
+In "Manage » Settings" you can adjust "Max. Message Size" (also includes attachments).
+
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
 
 ### 10.3. CloudFlare
