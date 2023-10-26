@@ -13,8 +13,9 @@
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Final Configuration](#10-final-configuration)
-    1. [General](#101-general) 
-    1. [Configuring CloudFlare](#102-configuring-cloudflare) 
+    1. [Alerts](#101-alerts) 
+    1. [Attachments](#102-attachments)
+    1. [CloudFlare](#103-cloudflare)
 1. [Troubleshooting](#11-troubleshooting)
 
 ## Introduction
@@ -459,17 +460,24 @@ Before setting up this cron task make sure to update FreeScout via `tools/update
 
 ## 10. Final Configuration
 
-### 10.1. General
+### 10.1. Alerts
 
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
 
-Pay attention to the `memory_limit` parameter in the php.ini of your console PHP. This parameter determines maximum attachment size which FreeScout can retrieve when fetching incoming emails (read more [here](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
+### 10.2. Attachments
+
+Pay attention to the `memory_limit` parameter in the php.ini of your **console PHP**. This parameter determines maximum attachment size which FreeScout can retrieve when fetching incoming emails (read more [here](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
+
+The following parameters determine maximum attachment size which support agents can upload:
+- php.ini: `upload_max_filesize`
+- php.ini: `post_max_size`
+- nginx config: `client_max_body_size`
 
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
 
-### 10.2. Configuring CloudFlare
+### 10.3. CloudFlare
 
 If you are using [CloudFlare](https://www.cloudflare.com/) (otherwise skip this section):
 
