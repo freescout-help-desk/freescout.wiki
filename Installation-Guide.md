@@ -13,6 +13,8 @@
     1. [Manual installation](#82-manual-installation) 
 1. [Configuring Cron Jobs](#9-configuring-cron-jobs)
 1. [Final Configuration](#10-final-configuration)
+    1. [General](#101-general) 
+    1. [Configuring CloudFlare](#102-configuring-cloudflare) 
 1. [Troubleshooting](#11-troubleshooting)
 
 ## Introduction
@@ -457,6 +459,8 @@ Before setting up this cron task make sure to update FreeScout via `tools/update
 
 ## 10. Final Configuration
 
+### 10.1. General
+
 Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
@@ -465,13 +469,15 @@ Pay attention to the `memory_limit` parameter in the php.ini of your console PHP
 
 If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
 
-**If you are using CloudFlare**:
+### 10.2. Configuring CloudFlare
+
+If you are using [CloudFlare](https://www.cloudflare.com/) (otherwise skip this section):
 
 1) DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
 
 2) If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with strict Content Security Policy used by FreeScout (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
 
-3) Add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) in order to allow the application to properly detected visitor's IP address:
+3) Add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) in order to allow the application to properly detect visitor's IP address:
 ```
 APP_CLOUDFLARE_IS_USED=true
 ```
