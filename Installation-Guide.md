@@ -54,8 +54,6 @@ You will also need a **mailbox email address** which will be used to fetch incom
 
 Make sure to learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails).
 
-After installing FreeScout it's highly recommended to read the [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ) - it contains a lot of useful information.
-
 If you want to connect FreeScout to G Suite or Microsoft Office 365 via OAuth see [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365).
 
 Keep in mind that for the browser **push notifications** to work, **HTTPS** protocol is required.
@@ -461,6 +459,8 @@ This command will check for updates and install them every day at 1am (use [this
 Before setting up this cron task make sure to update FreeScout via `tools/update.sh` script at least once to make sure it actually works.
 
 ## 10. Final Configuration
+
+After finishing configuration steps below it's highly recommended to read the [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ) - it contains a lot of useful information.
 
 ### 10.1. Alerts
 
