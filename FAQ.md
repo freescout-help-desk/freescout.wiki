@@ -304,7 +304,11 @@ Keep in mind that each user has Timezone settings in their profile - it has prec
 
 ![2023-08-19_08-29-25](https://github.com/freescout-helpdesk/freescout/assets/40499291/036772be-4902-408f-898a-92049eaa34da)
 
-2) If there are any problems with background mail queue processing the following alert will be shown in the mailbox to all support agents:
+2) If some message has not been sent after 1 hour of trying the corresponding message will be shown to support agent in the conversation:
+
+![image](https://github.com/freescout-helpdesk/freescout/assets/96336813/5542f813-1c99-467a-8a46-03698cf2d983)
+
+3) If there are any problems with background mail queue processing the following alert will be shown in the mailbox to all support agents:
 
 ![2023-03-09_10-58-23](https://user-images.githubusercontent.com/40499291/223957682-6910be23-880b-42ce-87a9-9a51682542f6.png)
 
