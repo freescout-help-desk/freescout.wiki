@@ -111,6 +111,8 @@ php artisan freescout:after-app-update
 
 For `timestamp` field the following works: `where('field', '!=', null);
 
+When a string containing `\u0000` symbol is saved to DB, PostgreSQL truncates the string starting from this symbol. To avoid this the string need to be sanitized before saving to DB: `\Helper::sqlSatinizeString($string)`;
+
 ## Additional Information
 
 #### Naming conventions
