@@ -44,7 +44,7 @@ This method requires SSH console and GIT.
 1. Go to the root of your FreeScout application.
 2. Run update script:
 ```
-tools/update.sh
+sudo -u www-data /var/www/html/tools/update.sh
 ```
 3. Follow instructions.
 
