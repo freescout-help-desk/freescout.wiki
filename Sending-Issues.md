@@ -25,6 +25,10 @@ So here can be issues of two kinds:
 
 ### Possible Issues
 
+— **System emails and invites to support agents are garbled**
+
+This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3208)
+
 — **Connection to ssl://smtp.gmail.com:465 Timed Out**
 
 Default SMTP timeout is 30 seconds, so try to increase SMTP timeout by adding the following parameter to the .env file and clear cache (make sure you are using FreeScout 1.8.109 or higher):
@@ -32,11 +36,7 @@ Default SMTP timeout is 30 seconds, so try to increase SMTP timeout by adding th
 MAIL_TIMEOUT=120
 ```
 
-## 2) System emails and invites to support agents are garbled
-
-This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3208)
-
-## 3) If emails are sent but not delivered to the recipient
+## 2) If emails are sent but not delivered to the recipient
 
 If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
 
