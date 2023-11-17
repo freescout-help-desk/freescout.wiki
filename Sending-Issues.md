@@ -23,7 +23,7 @@ So here can be issues of two kinds:
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
 4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
-#### Possible Issues
+### Possible Issues
 
 — **Connection to ssl://smtp.gmail.com:465 Timed Out**
 
