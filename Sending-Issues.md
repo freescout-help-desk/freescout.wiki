@@ -33,7 +33,7 @@ This may happen when you are using "PHP's mail() function" or "sendmail" as a se
 
 Default SMTP timeout is 30 seconds, so try to increase SMTP timeout by adding the following parameter to the .env file and clear cache (make sure you are using FreeScout 1.8.109 or higher):
 ```
-MAIL_TIMEOUT=120
+MAIL_SMTP_TIMEOUT=120
 ```
 
 ## 2) If emails are sent but not delivered to the recipient
