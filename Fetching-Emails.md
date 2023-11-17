@@ -1,7 +1,7 @@
 * [Troubleshooting Fetching](#troubleshooting-fetching)
 * [Common Issues](#common-issues)
 * [Mail Services Configuration](#mail-services-configuration)
-* - [Google Workspace (G Suite](#g-suite)
+* - [Google Workspace (G Suite)](#google-workspace-g-suite)
 * - [Gmail](#gmail)
 * - [Microsoft 365 Office Exchange](#microsoft-365-office-exchange)
 * - [Zoho Mail](#zoho-mail)
