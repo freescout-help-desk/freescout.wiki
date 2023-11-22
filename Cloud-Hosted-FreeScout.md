@@ -7,3 +7,5 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * [InterServer](https://www.interserver.net/apps/freescout-hosting.html) ($5.00/mo)
 
 _If you know some web hosting where FreeScout can be installed in one click, please [let us know](https://freescout.net/contact-us/)._
+
+Also FreeScout can be easily installed via [Softaculous](https://www.softaculous.com/apps/customersupport/FreeScout) or Fantastico – many hostings support these auto-installers, just check with your hosting.
