@@ -37,7 +37,7 @@ If updating view web interface fails:
 - Try to update again.
 - If still no luck, switch to another update methods.
 
-**If version number does not change after update switch to another update method or use manual updating method which works always.**
+**If version number does not change after updating it means updating process has not finished properly and there may be all kinds of unexpected problems in the future. In this case switch to another update method or use manual updating method (which works always).**
 
 ## Method 2. Update using console script
 
