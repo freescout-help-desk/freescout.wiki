@@ -31,7 +31,7 @@ Open FreeScout and go to `Manage » System » Status`. In App Version section cl
 
 Updating process may take several minutes, do not close browser window until it finishes or shows an error. Sometimes when updating finishes you may see the "Error occurred" message. It means updating process did not finish properly and you need to update FreeScout [manually](https://github.com/freescout-helpdesk/freescout/wiki/Updating-FreeScout#method-5-update-manually).
 
-Updating via web interface may work or may not. Some releases may be installed fine via web interface and some - not. Today it may work, tomorrow - not. There are many factors involved.
+Updating via web interface may work or may not. Some releases may be installed fine via web interface and some - not. Today updating via the web interface may work, tomorrow - not. There are many factors involved.
 
 If self-updater script fails:
 - Try to update again.
