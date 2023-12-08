@@ -84,7 +84,7 @@ Use this method only if you can not use console or GIT.
 
 ## Troubleshooting
 
-First thing you need to do is to check logs in `/storage/logs`.
+First thing you need to do in case of some problems is to check logs in `/storage/logs`.
 
 **If self-updater script hits your hosting's `PHP memory size` limit or `PHP max execution time**
 
