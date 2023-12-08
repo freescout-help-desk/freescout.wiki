@@ -33,9 +33,11 @@ Updating process may take several minutes, do not close browser window until it 
 
 Updating via web interface may work or may not. Some releases may be installed fine via web interface and some - not. Today updating via the web interface may work, tomorrow - not. There are many factors involved.
 
-If self-updater script fails:
+If updating view web interface fails:
 - Try to update again.
-- If still does not work, switch to another update methods.
+- If still no luck, switch to another update methods.
+
+**If version number does not change after update switch to another update method or use manual updating method which works always.**
 
 ## Method 2. Update using console script
 
