@@ -25,9 +25,11 @@ So here can be issues of two kinds:
 
 ### Possible Issues
 
-— **System emails and invites to support agents are garbled**
+— **System emails, invites to support agents or replies to customers are garbled**
 
 This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3208)
+
+It's also possible when using SMTP as a sending method: https://github.com/freescout-helpdesk/freescout/issues/3600#issuecomment-1850379038
 
 — **Connection to ssl://smtp.gmail.com:465 Timed Out**
 
