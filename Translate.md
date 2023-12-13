@@ -1,3 +1,5 @@
+## Translate core and modules
+
 This instruction allows to translate the core application and Modules.
 
 1. Log in as admin and update application to the latest version in "Manage » System".
@@ -6,7 +8,7 @@ This instruction allows to translate the core application and Modules.
 
 1. Go to "Manage » Translate".
 
-1. Click `Import translations` (_if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`_). If importing process timeouts, you can execute importing using the following console command: `php artisan translations:import`
+1. Click `Import Translations` (_if your FreeScout is in debug mode and importing is not working, disable debugging in `.env` file: `#APP_DEBUG=true`_). If importing process timeouts, you can execute importing using the following console command: `php artisan translations:import`
 
 1. Choose a group in the dropdown to display translations.
 1. Translate texts.
@@ -14,3 +16,12 @@ This instruction allows to translate the core application and Modules.
 1. Now there are two ways to add translations to the FreeScout build:
     - If you are a developer, commit translations and create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction) into **master** branch.
     - Otherwise click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
+
+## Change English texts
+
+1. Go to "Manage » Translations".
+1. Click "Import Translations".
+1. Select "App" in "Choose a group to display translations".
+1. Select English in "Language" dropdown.
+1. Add translations for words/phrases you want to change.
+1. Go back using "Back" button on the page and click "Publish translations".
