@@ -494,6 +494,8 @@ If you are using [CloudFlare](https://www.cloudflare.com/) (otherwise skip this 
 APP_CLOUDFLARE_IS_USED=true
 ```
 
+In order to check CloudFlare logs select your website in CloudFlare and go to "Security » Events" and scroll down to "Activity log".
+
 ## 11. Troubleshooting
 
 Make sure that your system configuration is fine in `Manage » System`
