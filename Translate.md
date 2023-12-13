@@ -1,4 +1,4 @@
-## Translate core and modules
+## Translate core application and modules
 
 This instruction allows to translate the core application and Modules.
 
@@ -24,4 +24,5 @@ This instruction allows to translate the core application and Modules.
 1. Select "App" in "Choose a group to display translations".
 1. Select English in "Language" dropdown.
 1. Add translations for words/phrases you want to change.
-1. Go back using "Back" button on the page and click "Publish translations".
+1. Click "Back" button.
+1. Click "Publish translations".
