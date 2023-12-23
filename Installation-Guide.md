@@ -46,6 +46,8 @@ sudo ./install.sh
 
 * [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
 
+If you want you can [let professionals](https://freescout.net/installation-services/) install FreeScout for you.
+
 ## 1. Prerequisites
 
 Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu LTS and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
