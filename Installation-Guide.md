@@ -35,6 +35,7 @@ wget https://raw.githubusercontent.com/freescout-helpdesk/freescout/dist/tools/i
 chmod u+x install.sh
 sudo ./install.sh
 ```
+
 #### Systems-specific tutorials:
 
 * Windows (there is no any tutorial yet but some people [managed to install](https://github.com/freescout-helpdesk/freescout/issues/709) FreeScout on Windows)
@@ -45,6 +46,8 @@ sudo ./install.sh
 #### Cloud Hosted
 
 * [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
+
+#### Installation Services
 
 If you want you can [let professionals](https://freescout.net/installation-services/) install FreeScout for you.
 
