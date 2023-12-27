@@ -13,7 +13,9 @@ So here can be issues of two kinds:
 1) Emails are not sent or sent with delay.
 2) Emails are sent but not delivered to the recipient.
 
-## 1) If emails are not sent or sent with delay
+## 1. If emails are not sent or sent with delay
+
+### 1.2. Diagnosing the issue
 
 1. Check `Sending Emails` errors in `Manage » Logs`.
 1. Check errors in `Manage » Logs » App Logs`.
@@ -27,7 +29,7 @@ So here can be issues of two kinds:
 3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
 4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
-### Possible Issues
+### 1.2. Possible Issues
 
 — **System emails, invites to support agents or replies to customers are garbled**
 
@@ -46,7 +48,7 @@ MAIL_SMTP_TIMEOUT=120
 
 This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)).
 
-## 2) If emails are sent but not delivered to the recipient
+## 2. If emails are sent but not delivered to the recipient
 
 If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
 
