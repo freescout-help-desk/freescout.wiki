@@ -9,7 +9,6 @@
 * [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)
 * [Cloud Hosted](https://freescout.net/cloud-hosted/)
 * [Choosing a Server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server)
-* [Blacklists Check](https://github.com/freescout-helpdesk/freescout/wiki/Blacklists-Check)
 
 **Configuration**
 * [Sending Emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails)
