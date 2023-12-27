@@ -1,3 +1,7 @@
+[How emails are being sent](#how-emails-are-being-sent)
+  1. [If emails are not sent or sent with delay](#1-if-emails-are-not-sent-or-sent-with-delay)
+  1. [If emails are sent but not delivered to the recipient](#2-if-emails-are-sent-but-not-delivered-to-the-recipient)
+
 ## How emails are being sent
 
 There are two steps:
