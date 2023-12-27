@@ -38,9 +38,9 @@ Default SMTP timeout is 30 seconds, so try to increase SMTP timeout by adding th
 MAIL_SMTP_TIMEOUT=120
 ```
 
-— **[Connection could not be established with host smtp.gmail.com [Connection timed out #110]](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)**
+— **Connection could not be established with host smtp.gmail.com [Connection timed out #110]**
 
-The problem may be in resolving your mail server host into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)).
+This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)).
 
 ## 2) If emails are sent but not delivered to the recipient
 
