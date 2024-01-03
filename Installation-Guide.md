@@ -593,7 +593,7 @@ Make sure you don't run any cron jobs under root user.
 
 ### — Inline images do not display and attachments lead to 404 errors
 
-Check app logs in Manage » Logs and in Manage » System make sure that directories are writable.
+Check app logs in Manage » Logs and in Manage » System make sure that directories are writable (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3649#issuecomment-1875491173))
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
