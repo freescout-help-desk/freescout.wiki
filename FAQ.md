@@ -134,8 +134,6 @@ The original email is being fetched from the mail server. So performance of the 
 
 FreeScout first tries to fetch the email via IMAP and get its body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
 
-The message may not be found via IMAP if you delete emails from the mail server or if you remove some IMAP folder from mailbox's "Fetching Emails" settings.
-
 ### How can I change FreeScout domain?
 
 1) Change APP_URL in `/.env` file and clear cache.
@@ -241,6 +239,8 @@ This error may happen for example when your mail server is not available. Check 
 ### Some emails are empty in FreeScout
 
 In such cases the email can be viewed using "Show Original" button. If "Show Original" shows a warning it means you need to find out why FreeScout can't load original email from your mail server - maybe you've deleted the email from your mail server.
+
+Also you can try to enable the alternative reply separation method - set `APP_ALTERNATIVE_REPLY_SEPARATION=true` parameter in the .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
 
 ### When a customer replies within the cited text FreeScout does not show it.
 
