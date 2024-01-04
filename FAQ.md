@@ -236,7 +236,7 @@ It's by design. `Deleted` folder becomes visible only after opening `Closed` fol
 
 This error may happen for example when your mail server is not available. Check all logs in Manage > Logs.
 
-### Some emails are empty in FreeScout
+### Some emails are empty or truncated in FreeScout
 
 In such cases the email can be viewed using "Show Original" button. If "Show Original" shows a warning it means you need to find out why FreeScout can't load original email from your mail server - maybe you've deleted the email from your mail server.
 
