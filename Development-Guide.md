@@ -106,6 +106,7 @@ php artisan freescout:after-app-update
   * Always add "id" to DB tables as some DBs require a primary key.
   * When using `sync()` function for models make sure you are passing an array to it: `$mailbox->users()->sync($request->users) ?: []);`. Otherwise PostgreSQL will through [an error](https://github.com/freescout-helpdesk/freescout/issues/3315).
   * Datepicker with `enableTime` option enabled may return non-standard value (`2023-12-14T11:25`), standard is `2023-12-14 11:25`. To avoid Carbon "unexpected data found" error `\Helper::sanitizeDatepickerDatetime()` function should be used.
+  * `shell_exect()` should be executed via `\Helper::shellExec()`.
 
 #### PostgreSQL
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-helpdesk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
