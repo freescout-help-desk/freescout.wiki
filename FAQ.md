@@ -228,7 +228,7 @@ The Search by default shows also Deleted conversations - this can be adjusted us
 ### Can't add to CC extra mailbox when replying to an email notification.
 It's a known limitation. See [this](https://github.com/freescout-helpdesk/freescout/issues/2251).
 
-### Trash folder is not visible.
+### Trash (Deleted) folder is not visible.
 
 It's by design. `Deleted` folder becomes visible only after opening `Closed` folder.
 
