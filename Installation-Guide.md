@@ -42,6 +42,7 @@ sudo ./install.sh
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 * [CentOS / Rocky / RHEL](https://techviewleo.com/install-freescout-help-desk-on-centos-rocky-rhel/?expand_article=1)
 * [Laragon](https://github.com/freescout-helpdesk/freescout/issues/2760)
+* [SuSE] - it does not support `php-imap` extension, there is a workaround [here](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
 
 #### Cloud Hosted
 
@@ -617,7 +618,7 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomm
 
 Make sure you have `php-imap` extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
 
-If `php-imap` extension can't be enabled on your server by some reason, see [this hack](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114)
+If `php-imap` extension can't be enabled on your server by some reason, see [this workaround](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
 
 ### — Outgoing emails are corrupt / garbled
 
