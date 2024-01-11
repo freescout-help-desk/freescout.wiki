@@ -42,7 +42,7 @@ sudo ./install.sh
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 * [CentOS / Rocky / RHEL](https://techviewleo.com/install-freescout-help-desk-on-centos-rocky-rhel/?expand_article=1)
 * [Laragon](https://github.com/freescout-helpdesk/freescout/issues/2760)
-* [SuSE] - it does not support `php-imap` extension, there is a workaround [here](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
+* SuSE - it does not support `php-imap` extension but there is a workaround [here](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
 
 #### Cloud Hosted
 
