@@ -615,7 +615,9 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomm
 
 ### — Undefined constant "FT_UID"
 
-Make sure you have php-imap extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
+Make sure you have `php-imap` extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
+
+If `php-imap` extension can't be enabled on your server by some reason, see [this hack](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114)
 
 ### — Outgoing emails are corrupt / garbled
 
