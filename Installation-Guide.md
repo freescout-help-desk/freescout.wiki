@@ -548,6 +548,7 @@ After that clear cache to generate missing files:
 ```
 php artisan freescout:clear-cache
 ```
+If the issue still persists try to manually type https://your-freescout.org/system/tools address and click "Clear Cache".
 
 ### — open_basedir restriction in effect
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
