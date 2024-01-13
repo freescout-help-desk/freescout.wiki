@@ -544,6 +544,11 @@ This issue means that the web server user does (www-data) not have permissions t
 
 Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file ownership and permissions. If you execute some FreeScout console command under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.
 
+After that clear cache to generate missing files:
+```
+php artisan freescout:clear-cache
+```
+
 ### — open_basedir restriction in effect
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
 
