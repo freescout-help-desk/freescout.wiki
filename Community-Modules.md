@@ -15,6 +15,7 @@
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
 * [Shopify Integration](https://scoutify.app)
+* [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
