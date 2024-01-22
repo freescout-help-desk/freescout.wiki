@@ -17,6 +17,8 @@ This instruction allows to translate the core application and Modules.
     - If you are a developer, commit translations and create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction) into **master** branch.
     - Otherwise click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
 
+If after switching to the newly added language you receive `File '/public/js/flatpickr/l10n/xx.js' does not exist` error simply create an empty `/public/js/flatpickr/l10n/xx.js` file as a workaround.
+
 ## Change English texts
 
 1. Go to "Manage » Translations".
