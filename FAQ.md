@@ -120,7 +120,7 @@ No. But you can find someone [here](https://github.com/freescout-helpdesk/freesc
 
 ### Why FreeScout is still using Laravel 5?
 
-See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#laravel-no-upgrade-policy).
+See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy).
 
 ### How can I merge customers?
 
