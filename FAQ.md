@@ -368,7 +368,7 @@ You need to move all the files (along with modules) and the database. After tran
 
 See [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-inline-images-do-not-display-and-attachments-lead-to-404-errors).
 
-### I can't delete logs from Manage > Logs
+### I can't delete logs from Manage » Logs
 
 It means your server is not powerful enough to delete records from your DB, so possible solution is to upgrade your DB server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3715).
 
