@@ -134,6 +134,8 @@ The original email is being fetched from the mail server. So performance of the 
 
 FreeScout first tries to fetch the email via IMAP and get its body. If IMAP connection fails or original email has been deleted from the mail server it will show truncated message stored in the DB.
 
+Original message also can not be obtained if conversation has been moved to another mailbox.
+
 ### How can I change FreeScout domain?
 
 1) Change APP_URL in `/.env` file and clear cache.
