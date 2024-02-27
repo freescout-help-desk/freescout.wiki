@@ -42,6 +42,10 @@ These errors indicate a connection issue between your server and mail server.
 
 Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
+— **imap_open(): Couldn't open stream {mail.myserver.domain:587/imap/tls}. [CLOSED] IMAP connection broken**
+
+Solution is described [here](https://github.com/freescout-helpdesk/freescout/issues/3823#issuecomment-1965724963)
+
 — **'Allowed memory size of NNN bytes exhausted' error when fetching large attachments**
 
 Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have it's own php.ini file.
