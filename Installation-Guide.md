@@ -102,11 +102,11 @@ Make sure that extensions are also enabled in console version by running: `php -
 #### MySQL
 
 ```
-sudo apt install mysql-server libmysqlclient-dev
+sudo apt install mysql-server default-libmysqlclient-dev
 ```
 If you want to use MariaDB (it will automatically remove the mysql-server installation if any):
 ```
-sudo apt install mariadb-server libmysqlclient-dev
+sudo apt install mariadb-server default-libmysqlclient-dev
 ```
 
 #### Git
