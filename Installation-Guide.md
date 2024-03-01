@@ -570,6 +570,9 @@ If using HTTPS make sure it's properly configured: https://github.com/freescout-
 
 The only solution is to disable Rocket Loader in CloudFlare (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
 
+### Sometimes authenticated user logs in under another user
+If you are using NGINX Proxy Manager or any other proxy, disable all kinds of Assets Cache (like in [this issue](https://github.com/freescout-helpdesk/freescout/issues/3837#issuecomment-1971856397)).
+
 ### — Base table or view not found
 
 Something went wrong during DB migration. Try to execute the following console command:
