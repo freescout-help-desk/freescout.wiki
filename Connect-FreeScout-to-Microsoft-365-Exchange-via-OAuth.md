@@ -63,3 +63,7 @@ Try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If
 #### — Error: connection failed; File: /overrides/webklex/php-imap/src/Connection/Protocols/ImapProtocol.php
 
 This may mean that something is wrong in "Fetching Emails" settings - check Server, Port, etc.
+
+#### — Connected, but no IMAP folders found
+
+Sometimes it may be related to technical issues in MS365 or you can try [this solution](https://github.com/freescout-helpdesk/freescout/issues/3847#issuecomment-1984097403).
