@@ -8,7 +8,6 @@
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/code-debug228/hostetskigpt) - Open AI integration.
 * [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
-* [Design Module](https://freescoutgeeks.com/freescout-design-module/)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
