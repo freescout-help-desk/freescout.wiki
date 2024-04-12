@@ -11,6 +11,7 @@
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
+* [WordPress Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
