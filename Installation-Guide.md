@@ -470,7 +470,7 @@ After finishing configuration steps below it's highly recommended to read the [F
 
 ### 10.1. Alerts
 
-Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin and invitation emails to users).
+Got to `Settings » Mail Settings` and configure `System Emails` (alerts to admin, password resets and invitation emails to users).
 
 In `Settings » Alerts` you can configure receiving alerts by email when some errors occur in the app.
 
