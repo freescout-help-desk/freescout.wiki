@@ -16,6 +16,8 @@ Unfortunately not and will not be implemented due to various reasons. Users see 
 
 ### How to remove branding from emails to customers
 
+![2024-05-06_20-14-31](https://github.com/freescout-helpdesk/freescout/assets/40499291/c594449b-08a4-489a-abfe-5fe6cc6e1164)
+
 Uncheck "Spread the Word" in "Manage » Settings".
 
 ### Is there any way to put on my website a contact form submitting tickets to the FreeScout?
