@@ -34,8 +34,8 @@ _Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327
 ***
 
 ```
-Cookie serialization vulnerability
-https://laravel.com/docs/5.6/upgrade#upgrade-5.6.30
+GHSA-6jvx-8ch9-j2jr: Laravel Cookie serialization vulnerability
+https://github.com/advisories/GHSA-6jvx-8ch9-j2jr
 ```
 _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
@@ -44,6 +44,9 @@ _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503
 ```
 CVE-2018-15133: Laravel Framework RCE Vulnerability 
 https://github.com/advisories/GHSA-qvqm-h22r-4cp9
+
+GHSA-qm5c-m76r-2hfr: Laravel RCE vulnerability in "cookie" session driver
+https://github.com/advisories/GHSA-qm5c-m76r-2hfr
 ```
 _Fix: [83636503](https://github.com/freescout-helpdesk/freescout/commit/83636503)_
 
@@ -62,18 +65,6 @@ CVE-2020-24941: Improper Input Validation in Laravel
 https://github.com/advisories/GHSA-w68r-5p45-5rqp  
 ```
 _Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327)_
-
-```
-GHSA-6jvx-8ch9-j2jr: Laravel Cookie serialization vulnerability
-https://github.com/advisories/GHSA-6jvx-8ch9-j2jr
-```
-_Already fixed: [EncryptCookies.php](https://github.com/freescout-helpdesk/freescout/blob/70a7ec54ea87b0c742066ccaff3dafc4e1c91e9c/overrides/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php) -  decryptCookie() & encryptCookie()_
-
-```
-GHSA-qm5c-m76r-2hfr: Laravel RCE vulnerability in "cookie" session driver
-https://github.com/advisories/GHSA-qm5c-m76r-2hfr
-```
-_Already fixed: [Encrypter.php](https://github.com/freescout-helpdesk/freescout/blob/dist/vendor/laravel/framework/src/Illuminate/Encryption/Encrypter.php#L183C23-L183C37) - getJsonPayload()_
 
 ## symfony/http-foundation
 
