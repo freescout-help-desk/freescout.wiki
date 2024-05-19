@@ -10,8 +10,8 @@
 
 # Troubleshooting Fetching
 1. Check **Fetching Emails** errors in "Manage » Logs".
-1. Check **fetch-emails.log** in "Manage » Logs » App Logs". Set `APP_DEBUG=true` in your .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) to see detailed IMAP communication log.
-1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output.
+1. Check **fetch-emails.log** in "Manage » Logs » App Logs".
+1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output (set `APP_DEBUG=true` in your .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) to see full IMAP communication log)
 1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`. Some shared hostings may require to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.2`).
 1. Check `freescout fetch-emails` jobs via `htop` tool and if there are multiple or old processes - kill them via "Kill" menu.
 1. If emails are still not being fetched try to clear cache.
