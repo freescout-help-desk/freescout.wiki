@@ -17,6 +17,7 @@
 1. If emails are still not being fetched try to clear cache.
 1. If your mail server does not like frequent connections try to increase "Fetch Mail Schedule" option in "Manage » Settings » Mail Settings".
 1. Make sure that something does not mark emails as "READ" in your mail server. Background fetching fetches only unread emails ([see this issue](https://github.com/freescout-helpdesk/freescout/issues/3694#issuecomment-1896384591)).
+1. Set `APP_DEBUG=true` in your .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). After run Fetching for example rom "Manage » System » Tools" and you'll see the full IMAP communication log.
 
 # Common Issues
 
