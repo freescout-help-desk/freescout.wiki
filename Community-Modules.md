@@ -7,6 +7,7 @@
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/code-debug228/hostetskigpt) - Open AI integration.
+* [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
