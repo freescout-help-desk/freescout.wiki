@@ -408,8 +408,7 @@ It means you have a lot of conversations and your server is not powerful enough 
 
 See [this](https://github.com/freescout-helpdesk/freescout/issues/3992#issuecomment-2071804123).
 
-
-### Why I'm receiving emails with the following subject: "Your email update couldn't be processed"
+### Why am I receiving "Your email update couldn't be processed" emails?
 
 It means your support agents are trying to reply to the email notification from some random email. They should reply from the email address they have in your FreeScout or you should add extra emails to user's "Alternate Emails" on user's profile page.
 
