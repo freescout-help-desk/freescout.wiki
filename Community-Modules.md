@@ -24,3 +24,4 @@
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
+* [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
