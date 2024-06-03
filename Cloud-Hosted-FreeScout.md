@@ -1,4 +1,4 @@
-FreeScout is not provided as a common Cloud Hosted service. Instead we are offering a list of web hostings where FreeScout can be installed in one click. Also FreeScout can be easily installed via [Softaculous](https://www.softaculous.com/apps/customersupport/FreeScout) or Fantastico (many hostings support these auto-installers – just check them in your hosting).
+FreeScout is not provided as a common Cloud Hosted service. Instead we are offering a list of web hostings where FreeScout can be installed in one click. Also FreeScout can be easily installed via [Softaculous](https://www.softaculous.com/apps/customersupport/FreeScout) or Fantastico (many hostings support these auto-installers – just check them in your hosting panel).
 
 * **[PikaPods](https://www.pikapods.com/pods?run=freescout)** _$1.9/mo_
 * [Bluehost](https://www.bluehost.com/help/article/how-to-access-softaculous) _$2.95/mo_ – via Softaculous
