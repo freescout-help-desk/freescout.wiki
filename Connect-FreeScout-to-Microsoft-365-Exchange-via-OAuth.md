@@ -1,7 +1,7 @@
 _If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Kiosk license - read more [here](https://github.com/freescout-helpdesk/freescout/issues/3919))._
 
 ## Sending Emails
-Usually you can send emails from FreeScout on behalf of your Microsoft Exchange email without any problems. If you haven't been using SMTP, you may need to enable it using [these Microsoft instructions](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). You'll also have to set a password if using a shared mailbox, and you may have to disable security defaults in Azure or it will override SMTP settings. Connection details for FreeScout are provided [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-365-exchange).
+Sending and fetching emails works via the same Microsoft Exchange app - see instructions below (in "Fetching Emails" section) on how to create and configure the app. If you haven't been using SMTP, you may need to enable it using [these Microsoft instructions](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). You'll also have to set a password if using a shared mailbox, and you may have to disable security defaults in Azure or it will override SMTP settings. Connection details for FreeScout are provided [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-365-exchange).
 
 If you are receiving `CN='your.server.com' did not match expected CN='smtp.office365.com'` error - see [this](https://smackdown.blogsblogsblogs.com/2021/08/28/peer-certificate-did-not-match-smtp-office365-com/).
 
@@ -12,7 +12,7 @@ If you are receiving `CN='your.server.com' did not match expected CN='smtp.offic
 The MS365 user you will be using to connect to FreeScout must have a MS365 mailbox and a license allowing to access it (try to open https://outlook.office365.com/mail/). Also make sure to disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2979)).
 
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
-" in Supported account types.Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
+" in Supported account types. Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
 2) In the app settings in "API permissions" click "Add a permission", then click "Microsoft Graph" and choose Delegated permissions: `IMAP.AccessAsUser.All`, `Mail.Read`, `Mail.Read.Shared`, `Mail.ReadBasic`, `Mail.ReadBasic.Shared`, `Mail.ReadWrite`, `Mail.ReadWrite.Shared`, `Mail.Send`, `Mail.Send.Shared`, `offline_access`, `SMTP.Send`, `User.Read`.
 
