@@ -76,10 +76,9 @@ Enable 2-Step Verification, create an App Password and use it in FreeScout ([rea
 #### Microsoft 365 Exchange
 * SMTP Server: smtp.office365.com
 * Port: 587
-* Username: example@gmail.com
 * Encryption: TLS
 
-See [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth) for OAuth.
+Emails in Microsoft Exchange are sent via SMTP oAuth. See [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth) on how to configure sending emails in Microsoft Exchange.
 
 #### Yandex.Connect Mail
 * SMTP Server: smtp.yandex.com
