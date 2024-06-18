@@ -14,7 +14,7 @@ This instruction allows to translate the core application and Modules.
 1. Translate texts.
 1. Click `Publish translations` to apply translations in your app.
 1. Now there are two ways to add translations to the FreeScout build:
-    - If you are a developer, commit translations and create a [pull request](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#step-by-step-instruction) into **master** branch.
+    - If you are a developer, commit translations and create a [pull request](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#step-by-step-instruction) into **master** branch.
     - Otherwise click `Send Translations` to send translations to FreeScout team. If sending does not work, download translations using `Download as ZIP` button and send to support@freescout.net
 
 If after switching to the newly added language you receive "File '/public/js/flatpickr/l10n/xx.js" does not exist` error simply create an empty `/public/js/flatpickr/l10n/xx.js` file as a workaround.
