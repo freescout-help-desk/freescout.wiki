@@ -31,22 +31,22 @@
 #### Interactive installation bash-script (Ubuntu / Debian / etc):
 ```
 sudo apt install wget
-wget https://raw.githubusercontent.com/freescout-helpdesk/freescout/dist/tools/install.sh
+wget https://raw.githubusercontent.com/freescout-help-desk/freescout/dist/tools/install.sh
 chmod u+x install.sh
 sudo ./install.sh
 ```
 
 #### Systems-specific tutorials:
 
-* Windows (there is no any tutorial yet but some people [managed to install](https://github.com/freescout-helpdesk/freescout/issues/709) FreeScout on Windows)
+* Windows (there is no any tutorial yet but some people [managed to install](https://github.com/freescout-help-desk/freescout/issues/709) FreeScout on Windows)
 * [Centmin Mod on CentOS](https://community.centminmod.com/threads/how-to-install-freescout-on-centminmod.16466/)
 * [CentOS / Rocky / RHEL](https://techviewleo.com/install-freescout-help-desk-on-centos-rocky-rhel/?expand_article=1)
-* [Laragon](https://github.com/freescout-helpdesk/freescout/issues/2760)
-* SuSE - it does not support `php-imap` extension but there is a workaround [here](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
+* [Laragon](https://github.com/freescout-help-desk/freescout/issues/2760)
+* SuSE - it does not support `php-imap` extension but there is a workaround [here](https://github.com/freescout-help-desk/freescout/issues/2604#issuecomment-1886662114).
 
 #### Cloud Hosted
 
-* [Cloud Hosted FreeScout](https://github.com/freescout-helpdesk/freescout/wiki/Cloud-Hosted-FreeScout)
+* [Cloud Hosted FreeScout](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout)
 
 #### Installation Services
 
@@ -54,13 +54,13 @@ If you want you can [let professionals](https://freescout.net/installation-servi
 
 ## 1. Prerequisites
 
-Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-helpdesk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu LTS and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server).
+Prerequisites required to run **FreeScout** are listed [here](https://github.com/freescout-help-desk/freescout#requirements). In this tutorial we are going to install FreeScout on Ubuntu LTS and use Nginx/Apache as a web server, but you can use any web server you like (Nginx, Apache, IIS, etc). Before you start installation please make sure to read about [choosing a server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server).
 
 You will also need a **mailbox email address** which will be used to fetch incoming emails (and optionally to send outgoing emails). This email can be set up anywhere (Gmail, G Suite, Yahoo, Office365, Zoho Mail, etc). This email is supposed to be accessed via FreeScout only, as all incoming emails will be automatically marked as READ and FreeScout will not fetch emails which have been read by people accessing the mailbox. If in your company you already have a mail server allowing SMTP and IMAP connection, just create a new email address (for example, support@company.com) and use it as a support mailbox email.
 
-Make sure to learn about [sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails).
+Make sure to learn about [sending emails](https://github.com/freescout-help-desk/freescout/wiki/Sending-Emails).
 
-If you want to connect FreeScout to G Suite or Microsoft Office 365 via OAuth see [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/OAuth-for-Google-and-Office-365).
+If you want to connect FreeScout to G Suite or Microsoft Office 365 via OAuth see [this instruction](https://github.com/freescout-help-desk/freescout/wiki/OAuth-for-Google-and-Office-365).
 
 Keep in mind that for the browser **push notifications** to work, **HTTPS** protocol is required.
 
@@ -167,7 +167,7 @@ Now you need to download the app. There are two ways to do it:
 
 2) Download the app using Git into the current directory (it must be empty):
 ```
-sudo git clone https://github.com/freescout-helpdesk/freescout .
+sudo git clone https://github.com/freescout-help-desk/freescout .
 ```
 This will install the app from `dist` branch with all the composer dependencies included.
 
@@ -197,7 +197,7 @@ sudo chown -R www-data:www-data /var/www/html
 
 Now if you have some SSH user (for example **freescout**) which you are going to use for development, add this user to `www-data` group to allow edit files and folders created by the web server. If you are not going to work with files via SSH/FTP just skip this step.
 
-**`www-data` must be the primary group of the `freescout` user. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue)**
+**`www-data` must be the primary group of the `freescout` user. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#permissions-issue)**
 
 ```
 sudo  usermod -g www-data freescout
@@ -278,7 +278,7 @@ server {
     }
 }
 ```
-_If you want to run FreeScout in a subdirectory (for example `https://example.com/subdirectory`) see recommendations for Nginx config [here](https://github.com/freescout-helpdesk/freescout/issues/2747)._
+_If you want to run FreeScout in a subdirectory (for example `https://example.com/subdirectory`) see recommendations for Nginx config [here](https://github.com/freescout-help-desk/freescout/issues/2747)._
 
 Apply Nginx config:
 ```
@@ -307,7 +307,7 @@ Add to root crontab:
 0 12 * * * /usr/bin/certbot renew --quiet
 ```
 
-If you want to set up the FreeScout behind **Nginx proxy** see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/887).
+If you want to set up the FreeScout behind **Nginx proxy** see [this instruction](https://github.com/freescout-help-desk/freescout/issues/887).
 
 ### 6.2 Apache
 
@@ -436,7 +436,7 @@ On some shared hostings you may need to specify the full path to the PHP executa
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background. **DO NOT ADD `--no-interaction` flag to the command as in this it will not run the background `queue:work` daemon!**
 
-In you are using **Plesk**, see [this instruction](https://github.com/freescout-helpdesk/freescout/issues/942).
+In you are using **Plesk**, see [this instruction](https://github.com/freescout-help-desk/freescout/issues/942).
 
 Run the following command to make sure that console version of PHP which you are using satisfies all the requirements (use the same `php` as in the cron job):
 ```
@@ -447,7 +447,7 @@ php /var/www/html/artisan freescout:check-requirements
 /usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requirements
 ```
 
-**Make sure that the cron job user is not messing up file ownership and permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#permissions-issue). If you execute cron job under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.**
+**Make sure that the cron job user is not messing up file ownership and permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#permissions-issue). If you execute cron job under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.**
 
 If regular cron jobs are not functioning on your hosting cron job can be executed via the URL which can be found in "Manage » System » Cron Commands". But this method is not recommended as some features may not work as expected. Use it at your own risk.
 
@@ -466,7 +466,7 @@ Before setting up this cron task make sure to update FreeScout via `tools/update
 
 ## 10. Final Configuration
 
-After finishing configuration steps below it's highly recommended to read the [FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ) - it contains a lot of useful information.
+After finishing configuration steps below it's highly recommended to read the [FAQ](https://github.com/freescout-help-desk/freescout/wiki/FAQ) - it contains a lot of useful information.
 
 ### 10.1. Alerts
 
@@ -476,7 +476,7 @@ In `Settings » Alerts` you can configure receiving alerts by email when some er
 
 ### 10.2. Attachments
 
-Pay attention to the `memory_limit` parameter in the php.ini of your **console PHP**. This parameter determines maximum attachment size which FreeScout can retrieve when fetching incoming emails (read more [here](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
+Pay attention to the `memory_limit` parameter in the php.ini of your **console PHP**. This parameter determines maximum attachment size which FreeScout can retrieve when fetching incoming emails (read more [here](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#allowed-memory-size-of-nnn-bytes-exhausted-error-when-fetching-large-attachments)).
 
 The following parameters determine maximum attachment size which support agents can upload:
 - php.ini: `upload_max_filesize`
@@ -485,17 +485,17 @@ The following parameters determine maximum attachment size which support agents 
 
 In "Manage » Settings" you can adjust "Max. Message Size" option (it takes into account messages text and attachments).
 
-If you want to store attachments using something like S3 – see [this](https://github.com/freescout-helpdesk/freescout/issues/674#issuecomment-661600148).
+If you want to store attachments using something like S3 – see [this](https://github.com/freescout-help-desk/freescout/issues/674#issuecomment-661600148).
 
 ### 10.3. CloudFlare
 
 If you are using [CloudFlare](https://www.cloudflare.com/) (otherwise skip this section):
 
-1) DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+1) DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-help-desk/freescout/issues/2566#issuecomment-1396125232)).
 
-2) If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with strict Content Security Policy used by FreeScout (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
+2) If you are using **CloudFlare Rocket Loader** you'll need to disable it as it's not compatible with strict Content Security Policy used by FreeScout (see [this](https://github.com/freescout-help-desk/freescout/issues/3452)).
 
-3) Add the following line to the /.env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) in order to allow the application to properly detect visitor's IP address:
+3) Add the following line to the /.env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache) in order to allow the application to properly detect visitor's IP address:
 ```
 APP_CLOUDFLARE_IS_USED=true
 ```
@@ -537,12 +537,12 @@ Symptoms:
 
 Solution:
 
-This issue means that the web server user does (www-data) not have permissions to write in some folder in `storage`. Make sure that web server user (www-data) [has write permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server) in `storage` folder and run again the following commands:
+This issue means that the web server user does (www-data) not have permissions to write in some folder in `storage`. Make sure that web server user (www-data) [has write permissions](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#6-configuring-web-server) in `storage` folder and run again the following commands:
 > ```
 > sudo chown -R www-data:www-data /var/www/html
 > ```
 
-Also make sure that the [cron task user](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file ownership and permissions. If you execute some FreeScout console command under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.
+Also make sure that the [cron task user](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) or some other user is not messing up file ownership and permissions. If you execute some FreeScout console command under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.
 
 After that clear cache to generate missing files:
 ```
@@ -562,13 +562,13 @@ or create symlink manually:
 ```
 ln -s /var/www/html/storage/app/public public/storage
 ```
-Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server))
+Make sure that PHP is able to write to `public/css/builds` and `public/js/builds` (see [Configuring permissions](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#6-configuring-web-server))
 
-If using HTTPS make sure it's properly configured: https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-if-https-is-configured-but-the-app-is-loading-via-http-instead-of-https
+If using HTTPS make sure it's properly configured: https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-if-https-is-configured-but-the-app-is-loading-via-http-instead-of-https
 
 ### — I'm using CloudFlare Rocket Loader and some buttons are not working
 
-The only solution is to disable Rocket Loader in CloudFlare (see [this](https://github.com/freescout-helpdesk/freescout/issues/3452)).
+The only solution is to disable Rocket Loader in CloudFlare (see [this](https://github.com/freescout-help-desk/freescout/issues/3452)).
 
 ### — ERROR: Path cannot be empty at FilesystemAdapter.php
 
@@ -576,7 +576,7 @@ This means that PHP can not create a temporary file. On Windows for example you 
 
 ### — Sometimes authenticated user unexpectedly logs in under another user
 
-If you are using NGINX Proxy Manager or any other proxy, disable all kinds of Assets Cache (like in [this issue](https://github.com/freescout-helpdesk/freescout/issues/3837#issuecomment-1971856397)).
+If you are using NGINX Proxy Manager or any other proxy, disable all kinds of Assets Cache (like in [this issue](https://github.com/freescout-help-desk/freescout/issues/3837#issuecomment-1971856397)).
 
 ### — Base table or view not found
 
@@ -608,13 +608,13 @@ Make sure you don't run any cron jobs under root user.
 
 ### — Inline images do not display and attachments lead to 404 errors
 
-Check app logs in Manage » Logs and in Manage » System make sure that directories are writable (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3649#issuecomment-1875491173)).
+Check app logs in Manage » Logs and in Manage » System make sure that directories are writable (see [this issue](https://github.com/freescout-help-desk/freescout/issues/3649#issuecomment-1875491173)).
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
 ### — Error when uploading attachments: "client intended to send too large body"
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomment-1420030559).
+See [this](https://github.com/freescout-help-desk/freescout/issues/2109#issuecomment-1420030559).
 
 ### — FreeScout displays incorrect time
 
@@ -632,23 +632,23 @@ See [this](https://github.com/freescout-helpdesk/freescout/issues/2109#issuecomm
 
 Make sure you have `php-imap` extension enabled in web and console PHP: https://github.com/Webklex/laravel-imap/issues/30#issuecomment-348748107
 
-If `php-imap` extension can't be enabled on your server by some reason, see [this workaround](https://github.com/freescout-helpdesk/freescout/issues/2604#issuecomment-1886662114).
+If `php-imap` extension can't be enabled on your server by some reason, see [this workaround](https://github.com/freescout-help-desk/freescout/issues/2604#issuecomment-1886662114).
 
 ### — Outgoing emails are corrupt / garbled
 
-If you are using PHP's mail() function to send outgoing emails keep in mind that there is a bug in some PHP versions causing outgoing emails to be broken (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1670)). Just upgrade or downgrade your PHP version
+If you are using PHP's mail() function to send outgoing emails keep in mind that there is a bug in some PHP versions causing outgoing emails to be broken (see [this issue](https://github.com/freescout-help-desk/freescout/issues/1670)). Just upgrade or downgrade your PHP version
 
 ### — Emails are not sent and there are many queued jobs in System Status
 
-Make sure your [background jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running properly.
+Make sure your [background jobs](https://github.com/freescout-help-desk/freescout/wiki/Background-Jobs) are running properly.
 
 ### — Emails are not delivered
 
-See [this](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues).
+See [this](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues).
 
 ### — Emails are not fetched
 
-See [this](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
+See [this](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues).
 
 ### — queue:work is not running
 
@@ -656,7 +656,7 @@ Check running processes using `htop` or `ps aux` console command and see what ki
 
 ### — FreeScout sends multiple duplicate emails to customers
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
+See [this](https://github.com/freescout-help-desk/freescout/issues/870#issuecomment-786477909).
 
 ### — Auto replies are not being sent
 
@@ -664,11 +664,11 @@ Make sure that it's not connected to the [Office Hours](https://freescout.net/mo
 
 ### — FreeScout sends multiple replies to customers
 
-Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-helpdesk/freescout/issues/2428) or [this](https://github.com/freescout-helpdesk/freescout/issues/2422).
+Make sure that in your mailbox Fetching Settings you have correct folder in "IMAP Folder To Save Outgoing Replies". See [this](https://github.com/freescout-help-desk/freescout/issues/2428) or [this](https://github.com/freescout-help-desk/freescout/issues/2422).
 
 ### — General error: 2006 MySQL server has gone away
 
-If you are using Cloudflare DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-helpdesk/freescout/issues/2566#issuecomment-1396125232)).
+If you are using Cloudflare DO NOT ENABLE _"Security » WAF » Managed Rules » Cloudflare OWASP Core Ruleset"_ option as it will cause all kinds of unpredictable issues (see [this](https://github.com/freescout-help-desk/freescout/issues/2566#issuecomment-1396125232)).
 
 ### — Composer does not work
 
@@ -685,11 +685,11 @@ Running scheduled command: '/usr/bin/php' 'artisan' queue:work --queue='emails,d
 Content-type: text/html; charset=UTF-8
 ```
 
-See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2196#issuecomment-1243644580).
+See the solution [here](https://github.com/freescout-help-desk/freescout/issues/2196#issuecomment-1243644580).
 
 ### "More than 'max_user_connections' active connections" error
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/2906#issuecomment-1506636726).
+See [this](https://github.com/freescout-help-desk/freescout/issues/2906#issuecomment-1506636726).
 
 ### When I reply to a message via FreeScout it shows back up as an unread conversation
 
@@ -697,7 +697,7 @@ Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folde
 
 ### Emails are send as a plain text instead of HTML
 
-Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3024)).
+Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-help-desk/freescout/issues/3024)).
 
 ### 'Allowed memory size of NNN bytes exhausted' error when fetching large attachments
 
@@ -705,7 +705,7 @@ Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have
 
 ### Some modal windows are not loading
 
-Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-helpdesk/freescout/issues/1596)).
+Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-help-desk/freescout/issues/1596)).
 
 ### Android app shows a http access Error: err_cleartext_not_permitted
 
@@ -713,11 +713,11 @@ Configure HTTPS protocol in your FreeScout instance.
 
 ### Sometimes customer replies are connected to the wrong conversation in FreeScout
 
-Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
+Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
 
 ### Attachments are showing "Access Denied" message
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/3431#issuecomment-1749636284).
+See [this](https://github.com/freescout-help-desk/freescout/issues/3431#issuecomment-1749636284).
 
 
-_Also see [FreeScout FAQ](https://github.com/freescout-helpdesk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
+_Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
