@@ -1,4 +1,4 @@
-_This guide is for developers only. If you just want to install FreeScout, please follow [Installation Guide](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide)._
+_This guide is for developers only. If you just want to install FreeScout, please follow [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)._
 
 * [Architecture & Philosophy](#architecture--philosophy)
 * [Contributing](#contributing)
@@ -9,7 +9,7 @@ _This guide is for developers only. If you just want to install FreeScout, pleas
 
 ## Architecture & Philosophy
 
-The main idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Before adding features to the core we are making sure that they are really needed by analysing [GitHub Forum](https://github.com/freescout-helpdesk/freescout/issues), [feature requests](https://freescout.net/request-feature/) and emails to the support. We don't include in the core features required for example by 1% of users, such functionality can be implemented as custom modules.
+The main idea is to keep FreeScout core **neat and clean** and not to turn application into a monster by stuffing with all kinds of functionality, which some users may never need. Before adding features to the core we are making sure that they are really needed by analysing [GitHub Forum](https://github.com/freescout-help-desk/freescout/issues), [feature requests](https://freescout.net/request-feature/) and emails to the support. We don't include in the core features required for example by 1% of users, such functionality can be implemented as custom modules.
 
 FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which allows to keep the dist as small as possible and install & update the app on shared hostings. FreeScout core is always **lightweight, free and open source**. Modules can be free or paid.
 
@@ -17,13 +17,13 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 To think that updating Laravel to the latest version makes your application much better and secure is a BIG illusion - every framework update brings new bugs, new security issues, tons of useless never-ending work and extra megabytes of code making dist of the app bigger and heavier. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding `vendor`  files. This way FreeScout always stays secure, stable and lightweight.
 
-Audit tools may show some vulnerabilities in dependencies, but it does not mean they exist in the app and can be exploited. If some issues are discovered - we are fixing them right away [by overriding](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Dependencies-Security) individual package files (see `/overrides` folder). Since the beginning of FreeScout in 2018 we have not heard of a single hacked FreeScout instance.
+Audit tools may show some vulnerabilities in dependencies, but it does not mean they exist in the app and can be exploited. If some issues are discovered - we are fixing them right away [by overriding](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Dependencies-Security) individual package files (see `/overrides` folder). Since the beginning of FreeScout in 2018 we have not heard of a single hacked FreeScout instance.
 
 #### New Features
 
 New features are not added to the core just in case or when just someone just wants to have them. There is a [system](https://freescout.net/request-feature/) for tracking and analyzing feature requests. 
 
-Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#actions-and-filters). See [an example](https://github.com/freescout-helpdesk/freescout/pull/960) of how contribution should not be done.
+Keep in mind, that not all your feature requests, ideas and pull requests will be accepted. Stay humble and remember that any aspect of the application can be adjusted using [custom modules](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development) and [filters & actions](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#actions-and-filters). See [an example](https://github.com/freescout-help-desk/freescout/pull/960) of how contribution should not be done.
 
 #### Behavior
 
@@ -31,7 +31,7 @@ Don't forget that you are not a project manager. Try to be polite, friendly and 
 
 `"I've bought a lot of modules (or I've spent $$$ on modules), now all my needs have to be fulfilled"` - this kind of attitude is a mistake which may lead to being banned.
 
-Here is the [FreeScout Development Process](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Development-Process) described in details.
+Here is the [FreeScout Development Process](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Development-Process) described in details.
 
 ## GitHub Workflow
 
@@ -46,7 +46,7 @@ When running composer commands always add `--ignore-platform-reqs` flag.
 ## Step-by-Step Instruction
 
 1. **Create an issue to get an approval on implementing this or that feature or comment on the existing issue to let others know that you are working on it.**
-2. [Install](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
+2. [Install](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide) the application and switch into **master** branch.
 3. Run `composer install --ignore-platform-reqs`
 4. Run the following command to populate test data into your database: `php artisan db:seed`
 5. Enable debugging via `.env` file:
@@ -68,11 +68,11 @@ php artisan freescout:after-app-update
 ## Development Guidelines
 
   * Node.js, VueJS are not used at all.
-  * See tasks in [Todo List](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted).
-  * **Before** implementing some functionality please create an [issue](https://github.com/freescout-helpdesk/freescout/issues) to discuss it.
+  * See tasks in [Todo List](https://github.com/freescout-help-desk/freescout/labels/help%20wanted).
+  * **Before** implementing some functionality please create an [issue](https://github.com/freescout-help-desk/freescout/issues) to discuss it.
   * Do not use any HelpScout's files (images, icons, fonts, etc) or code (HTML, CSS, JS, etc) or texts from the help pages. Write and create everything by yourself or use free libraries, etc.
   * FreeScout API must be completely equal to [HelpScout's API](https://developer.helpscout.com/mailbox-api/overview/authentication/)
-  * All strings must be translatable (except system emails/alerts and `Manage » Translate` page). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-helpdesk/freescout/wiki/Translate) tool.
+  * All strings must be translatable (except system emails/alerts and `Manage » Translate` page). Do not edit manually files in `/resources/lang/`, use [Translate](https://github.com/freescout-help-desk/freescout/wiki/Translate) tool.
   * Design must be mobile friendly.
   * Always use `User::dateFormat($date, $format)` function to display dates to take user's timezone and time format into account.
   * Use only [Bootstrap Icons](https://glyphicons.bootstrapcheatsheets.com/).
@@ -104,14 +104,14 @@ php artisan freescout:after-app-update
   * When running `\Artisan::call()` not in the console make sure to pass `'--force' => true` to avoid [this](https://divinglaravel.com/the-problem-behind-undefined-constant-stdin-when-running-laravel-artisan-command-programmatically) issue.
   * When using `curl` or `GuzzleHttp` ALWAYS use `\Helper::setCurlDefaultOptions()` or `\Helper::setGuzzleDefaultOptions()` functions.
   * Always add "id" to DB tables as some DBs require a primary key.
-  * When using `sync()` function for models make sure you are passing an array to it: `$mailbox->users()->sync($request->users) ?: []);`. Otherwise PostgreSQL will through [an error](https://github.com/freescout-helpdesk/freescout/issues/3315).
+  * When using `sync()` function for models make sure you are passing an array to it: `$mailbox->users()->sync($request->users) ?: []);`. Otherwise PostgreSQL will through [an error](https://github.com/freescout-help-desk/freescout/issues/3315).
   * Datepicker with `enableTime` option enabled may return non-standard value (`2023-12-14T11:25`), standard is `2023-12-14 11:25`. To avoid Carbon "unexpected data found" error `\Helper::sanitizeDatepickerDatetime()` function should be used.
   * `shell_exect()` should be executed via `\Helper::shellExec()`.
 
 #### PostgreSQL
-* `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-helpdesk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
+* `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-help-desk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
 * `where()` conditions are always case-sensitive in PostgreSQL and case-insensitive in MySQL;
-* When a string containing `\u0000` symbol is saved to DB, PostgreSQL truncates the string starting from this symbol ([#3485](https://github.com/freescout-helpdesk/freescout/issues/3485#issuecomment-1790377596)). To avoid this the string need to be sanitized before saving to DB: `\Helper::sqlSatinizeString($string)`;
+* When a string containing `\u0000` symbol is saved to DB, PostgreSQL truncates the string starting from this symbol ([#3485](https://github.com/freescout-help-desk/freescout/issues/3485#issuecomment-1790377596)). To avoid this the string need to be sanitized before saving to DB: `\Helper::sqlSatinizeString($string)`;
 
 ## Additional Information
 
@@ -219,11 +219,11 @@ Modified version of https://github.com/leemason/polycast is used to pass notific
 
 #### Actions and Filters
 
-Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)). See how to use actions & filters in the [Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
+Actions and filters are hooks which allow to extend application functionality. Actions and filters system is implemented via Eventy (documentation is available [here](https://github.com/tormjens/eventy)). See how to use actions & filters in the [Modules Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development).
 
-**Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Aaction%22))
+**Actions** are pieces of code you want to execute at certain points in your code. Actions never return anything but merely serve as the option to hook in to your existing code without having to mess things up. ([Examples](https://github.com/freescout-help-desk/freescout/search?q=%22Eventy%3A%3Aaction%22))
 
-**Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too. ([Examples](https://github.com/freescout-helpdesk/freescout/search?q=%22Eventy%3A%3Afilter%22))
+**Filters** are made to modify entities. They always return some kind of value. By default they return their first parameter and you should too. ([Examples](https://github.com/freescout-help-desk/freescout/search?q=%22Eventy%3A%3Afilter%22))
 
 #### Folders
 
