@@ -34,6 +34,12 @@ Mail service may have limitations on number of connections per minute. So if you
 
 This error may be seen from time to time when using Microsoft Office 365 (see [this discussion](https://github.com/freescout-help-desk/freescout/issues/2757#issuecomment-1439949811)).
 
+— **connection setup failed: Authentication failed**
+
+Check your IMAP login and password.
+
+Sometimes Microsoft Exchange IMAP connection may simply stop working showing this error (like in this case](https://github.com/freescout-help-desk/freescout/issues/4079#issuecomment-2175796754)). In this case try to delete that account in your mail server and re-add it to FreeScout.
+
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. No such host as imap.gmail.com**
