@@ -1,10 +1,10 @@
-> _Also see [Modules FAQ](https://freescout.net/modules-faq/), FreeScout [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#11-troubleshooting), [Sending Issues](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Issues) and [Fetching Issues](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues)_.
+> _Also see [Modules FAQ](https://freescout.net/modules-faq/), FreeScout [Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#11-troubleshooting), [Sending Issues](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues) and [Fetching Issues](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues)_.
 
 ### Are there any limitations on the number of agents or tickets?
 No. There are no any limitations.
 
 ### Is there any migration tool which can be used to migrate to FreeScout from another help desk?
-No for now. Migration will be possible after FreeScout API will be implemented ([#148](https://github.com/freescout-helpdesk/freescout/issues/148)).
+No for now. Migration will be possible after FreeScout API will be implemented ([#148](https://github.com/freescout-help-desk/freescout/issues/148)).
 
 ### How do customers create their own conversations?
 
@@ -16,7 +16,7 @@ Unfortunately not and will not be implemented due to various reasons. Users see 
 
 ### How to remove branding from emails to customers
 
-![2024-05-06_20-14-31](https://github.com/freescout-helpdesk/freescout/assets/40499291/c594449b-08a4-489a-abfe-5fe6cc6e1164)
+![2024-05-06_20-14-31](https://github.com/freescout-help-desk/freescout/assets/40499291/c594449b-08a4-489a-abfe-5fe6cc6e1164)
 
 Uncheck "Spread the Word" in "Manage » Settings".
 
@@ -41,7 +41,7 @@ Yes, you need to configure Notifications for the user:
 
 ### FreeScout sends multiple duplicate emails to customers
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/870#issuecomment-786477909).
+See [this](https://github.com/freescout-help-desk/freescout/issues/870#issuecomment-786477909).
 
 ### Is it possible to configure SLA rules?
 
@@ -53,7 +53,7 @@ Go to "Manage » System » Tools" and fetch all undread emails.
 
 ### I'm trying to fetch large amount of email but getting 504 Gateway Time-out
 
-If you are running the fetch command from "Manage » System » Tools" your web server won't allow it to run for a long time. Instead use the following [console command](https://github.com/freescout-helpdesk/freescout/wiki/Console-Commands#fetch-emails).
+If you are running the fetch command from "Manage » System » Tools" your web server won't allow it to run for a long time. Instead use the following [console command](https://github.com/freescout-help-desk/freescout/wiki/Console-Commands#fetch-emails).
 
 ### Is it possible to set priorities for tickets?
 
@@ -65,7 +65,7 @@ Use [Workflows](https://freescout.net/module/workflows/) module.
 
 ### When viewing a ticket in FreeScout, the original formatting and styles are removed
 
-Some styles are removed not to break FreeScout layout (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1719)). There is no workaround for this for now. You can view original email like this:
+Some styles are removed not to break FreeScout layout (see [this issue](https://github.com/freescout-help-desk/freescout/issues/1719)). There is no workaround for this for now. You can view original email like this:
 
 ![2020-10-28_16-45-10](https://user-images.githubusercontent.com/40499291/97444267-00ad7800-193d-11eb-9069-0d14f0444320.png)
 
@@ -101,7 +101,7 @@ In FreeScout departments are implemented as mailboxes.
 
 ### How to backup and restore the FreeScout?
 
-https://github.com/freescout-helpdesk/freescout/wiki/Backup
+https://github.com/freescout-help-desk/freescout/wiki/Backup
 
 ### Does FreeScout make any external or third party API calls?
 
@@ -109,7 +109,7 @@ When you activate some [official module](https://freescout.net/modules/), applic
 
 ### Where can we see FreeScout's roadmap?
 
-* [Todo-list](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted)
+* [Todo-list](https://github.com/freescout-help-desk/freescout/labels/help%20wanted)
 * [Wish-list](https://freescout.net/request-feature/)
 
 ### Who is behind the project? Is there a list of developers working on the FreeScout?
@@ -118,11 +118,11 @@ The team is international and consist of volunteers. Team members prefer to work
 
 ### Do you have developers for custom development, managing and helping out?
 
-No. But you can find someone [here](https://github.com/freescout-helpdesk/freescout/wiki/Hire-Developer).
+No. But you can find someone [here](https://github.com/freescout-help-desk/freescout/wiki/Hire-Developer).
 
 ### Why FreeScout is still using Laravel 5?
 
-See [this](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy).
+See [this](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy).
 
 ### How can I merge customers?
 
@@ -142,7 +142,7 @@ Original message also can not be obtained if conversation has been moved to anot
 
 1) Change APP_URL in `/.env` file and clear cache.
 
-2) [Reactivate](https://github.com/freescout-helpdesk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
+2) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
 
 ### Is email deleted from my mail server when I delete in FreeScout?
 
@@ -192,11 +192,11 @@ Admins have access to all mailboxes and receive notifications from all mailboxes
 
 When support agent is replying his/her icon is highlighted with the red border:
 
-![2023-11-15_09-16-39](https://github.com/freescout-helpdesk/freescout/assets/40499291/7be36eee-f465-4a05-9c8c-7b2cf0a7c45d)
+![2023-11-15_09-16-39](https://github.com/freescout-help-desk/freescout/assets/40499291/7be36eee-f465-4a05-9c8c-7b2cf0a7c45d)
 
 ### How can I restrict some user to see only tickets assigned to him/her?
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/701#issuecomment-1685250202)
+See [this](https://github.com/freescout-help-desk/freescout/issues/701#issuecomment-1685250202)
 
 ### How can attachments be stored in Amazon AWS S3?
 
@@ -204,7 +204,7 @@ See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/files
 
 ### FreeScout attachments are available via direct link
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/308#issuecomment-582722689).
+See [this](https://github.com/freescout-help-desk/freescout/issues/308#issuecomment-582722689).
 
 ### Auto replies are not being sent
 
@@ -230,7 +230,7 @@ It can be done via [Workflows Module](https://freescout.net/module/workflows/).
 The Search by default shows also Deleted conversations - this can be adjusted using "State" filter in the Search.
 
 ### Can't add to CC extra mailbox when replying to an email notification.
-It's a known limitation. See [this](https://github.com/freescout-helpdesk/freescout/issues/2251).
+It's a known limitation. See [this](https://github.com/freescout-help-desk/freescout/issues/2251).
 
 ### Trash (Deleted) folder is not visible.
 
@@ -244,7 +244,7 @@ This error may happen for example when your mail server is not available. Check 
 
 In such cases the email can be viewed using "Show Original" button. If "Show Original" shows a warning it means you need to find out why FreeScout can't load original email from your mail server - maybe you've deleted the email from your mail server.
 
-Also you can try to enable the alternative reply separation method - set `APP_ALTERNATIVE_REPLY_SEPARATION=true` parameter in the .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+Also you can try to enable the alternative reply separation method - set `APP_ALTERNATIVE_REPLY_SEPARATION=true` parameter in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache).
 
 ### When a customer replies within the cited text FreeScout does not show it.
 
@@ -252,7 +252,7 @@ It is a known thing. The only solution for now is to use "Show Original" button 
 
 Also feel free to enable the following option in Mailbox settings:
 
-![2023-08-04_08-28-29](https://github.com/freescout-helpdesk/freescout/assets/40499291/d572ab2e-6d90-400a-ba5c-c54906f485c6)
+![2023-08-04_08-28-29](https://github.com/freescout-help-desk/freescout/assets/40499291/d572ab2e-6d90-400a-ba5c-c54906f485c6)
 
 ### How can I prefill To and Subject fields when creating a conversation?
 
@@ -272,7 +272,7 @@ You can use [Workflows Module](https://freescout.net/module/workflows/) to set u
 
 ### When CCed customer replies, conversation's customer changes to this customer.
 
-It's by design (see [#1504](https://github.com/freescout-helpdesk/freescout/issues/1504)).
+It's by design (see [#1504](https://github.com/freescout-help-desk/freescout/issues/1504)).
 
 ### Is it possible to fetch emails more often than every minute?
 
@@ -288,7 +288,7 @@ When deleting an email from some customer if there is a conversation with 'custo
 
 ### How to configure filesystem with Digital Ocean spaces or S3?
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/2173).
+See [this](https://github.com/freescout-help-desk/freescout/issues/2173).
 
 ### Why do some attachments get underscores added to file extensions?
 
@@ -310,11 +310,11 @@ Keep in mind that each user has Timezone settings in their profile - it has prec
 
 1) In FreeScout admin is responsible for monitoring email sending issues. Admin should enable Logs Monitoring in "Manage » Settings » Alerts" to be notified by email on Send Errors.
 
-![2023-08-19_08-29-25](https://github.com/freescout-helpdesk/freescout/assets/40499291/036772be-4902-408f-898a-92049eaa34da)
+![2023-08-19_08-29-25](https://github.com/freescout-help-desk/freescout/assets/40499291/036772be-4902-408f-898a-92049eaa34da)
 
 2) If some message has not been sent after 1 hour of trying the corresponding message will be shown to support agent in the conversation:
 
-![image](https://github.com/freescout-helpdesk/freescout/assets/96336813/5542f813-1c99-467a-8a46-03698cf2d983)
+![image](https://github.com/freescout-help-desk/freescout/assets/96336813/5542f813-1c99-467a-8a46-03698cf2d983)
 
 3) If there are any problems with background mail queue processing the following alert will be shown in the mailbox to all support agents:
 
@@ -326,11 +326,11 @@ FreeScout is trying to resend emails for a week re-trying every hour. You can ma
 
 Go to "Manage » Settings"
 
-![2023-06-21_09-15-11](https://github.com/freescout-helpdesk/freescout/assets/40499291/0498c3b6-26e0-4f23-b4e0-877c8a819efc)
+![2023-06-21_09-15-11](https://github.com/freescout-help-desk/freescout/assets/40499291/0498c3b6-26e0-4f23-b4e0-877c8a819efc)
 
 ### How can I support this project?
 
-If you want to support the project simply star this repo or see other options [here](https://github.com/freescout-helpdesk/freescout/issues/288). We don't need donations.
+If you want to support the project simply star this repo or see other options [here](https://github.com/freescout-help-desk/freescout/issues/288). We don't need donations.
 
 ### How to stop or pause email fetching for a mailbox?
 
@@ -342,7 +342,7 @@ See [this](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/
 
 ### How can we import old emails from mail server and keep their original dates?
 
-Set `APP_USE_MAIL_DATE_ON_FETCHING=true` parameter in the .env file and clear cache. After that import your old emails, remove this parameter from the .env file and clear cache again. Use this parameter ONLY TO FETCH OLD EMAILS, do not keep it ON all the time as it may cause problems with new incoming emails dates - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3380).
+Set `APP_USE_MAIL_DATE_ON_FETCHING=true` parameter in the .env file and clear cache. After that import your old emails, remove this parameter from the .env file and clear cache again. Use this parameter ONLY TO FETCH OLD EMAILS, do not keep it ON all the time as it may cause problems with new incoming emails dates - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3380).
 
 ### What libraries does FreeScout use to connect via IMAP?
 
@@ -354,7 +354,7 @@ FreeScout currently uses two libraries:
 
 ### GitHub API error: 403 rate limit exceeded
 
-If when checking new updates you are receiving `GET https://api.github.com/repos/freescout-helpdesk/freescout/tags resulted in a 403 rate limit exceeded` error: if you are using a shared hosting the only solution in this case is to move to a dedicated IP as apparently someone else on this IP is making requests to https://api.github.com.
+If when checking new updates you are receiving `GET https://api.github.com/repos/freescout-help-desk/freescout/tags resulted in a 403 rate limit exceeded` error: if you are using a shared hosting the only solution in this case is to move to a dedicated IP as apparently someone else on this IP is making requests to https://api.github.com.
 
 ### I'm receiving "...sameorigin..." error in the browser when embedding FreeScout via iframe on another website
 
@@ -362,27 +362,27 @@ By default FreeScout sets `X-Frame-Options` header to `SAMEORIGIN`. In order to 
 
 ### How can I change some texts in the English version of the FreeScout?
 
-See [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/Translate#change-english-texts).
+See [this instruction](https://github.com/freescout-help-desk/freescout/wiki/Translate#change-english-texts).
 
 ### What is the proper way to move FreeScout to another server?
 
-You need to move all the files (along with modules) and the database. After transfer make sure to update .env file with the new info and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). If FreeScout's domain has changed [move modules licenses](https://freescout.net/modules-faq/#deactivate-license) to the new domain. 
+You need to move all the files (along with modules) and the database. After transfer make sure to update .env file with the new info and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). If FreeScout's domain has changed [move modules licenses](https://freescout.net/modules-faq/#deactivate-license) to the new domain. 
 
 ### Inline images do not display in incoming emails or attachments lead to 404 error
 
-See [Troubleshooting](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-inline-images-do-not-display-and-attachments-lead-to-404-errors).
+See [Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-inline-images-do-not-display-and-attachments-lead-to-404-errors).
 
 ### I can't delete logs from Manage » Logs
 
-It means your server is not powerful enough to delete records from your DB, so possible solution is to upgrade your DB server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3715).
+It means your server is not powerful enough to delete records from your DB, so possible solution is to upgrade your DB server. See [this issue](https://github.com/freescout-help-desk/freescout/issues/3715).
 
 ### FreeScout repeatedly sends multiple emails to customers
 
-If you are using AWS, see the solution [here](https://github.com/freescout-helpdesk/freescout/issues/3632#issuecomment-1916214425)
+If you are using AWS, see the solution [here](https://github.com/freescout-help-desk/freescout/issues/3632#issuecomment-1916214425)
 
 ### I want to set up DKIM for outgoing emails
 
-DKIM is configured on your SMTP mail server (see [this](https://github.com/freescout-helpdesk/freescout/issues/3419)).
+DKIM is configured on your SMTP mail server (see [this](https://github.com/freescout-help-desk/freescout/issues/3419)).
 
 ### Clients do not see images sent by support agents
 
@@ -390,7 +390,7 @@ Make sure that your FreeScout is available from the Internet and not protected u
 
 ### Sometimes authenticated user unexpectedly logs in under another user
 
-If you are using NGINX Proxy Manager or any other proxy, disable all kinds of Assets Cache (like in [this issue](https://github.com/freescout-helpdesk/freescout/issues/3837#issuecomment-1971856397)).
+If you are using NGINX Proxy Manager or any other proxy, disable all kinds of Assets Cache (like in [this issue](https://github.com/freescout-help-desk/freescout/issues/3837#issuecomment-1971856397)).
 
 ### FreeScout allows support agents and customers to upload PHP and ZIP files. Is it a security threat?
 
@@ -406,7 +406,7 @@ It means you have a lot of conversations and your server is not powerful enough 
 
 ### How can I integrate FreeScout with Google Groups?
 
-See [this](https://github.com/freescout-helpdesk/freescout/issues/3992#issuecomment-2071804123).
+See [this](https://github.com/freescout-help-desk/freescout/issues/3992#issuecomment-2071804123).
 
 ### Why am I receiving "Your email update couldn't be processed" emails?
 
@@ -414,7 +414,7 @@ It means your support agents are trying to reply to the email notification from 
 
 ### As number of conversations in my FreeScout grew to few hundred thousands how can I increase FreeScout performance?
 
-This [this discussion](https://github.com/freescout-helpdesk/freescout/issues/4069).
+This [this discussion](https://github.com/freescout-help-desk/freescout/issues/4069).
 
 ### Why FreeScout is called free helpdesk when there are non-free modules?
 We've created FreeScout back in 2018 for our own usage and generously [shared it with the world](https://freescout.medium.com/phasing-out-help-scouts-free-plan-pushes-the-development-of-a-free-self-hosted-alternative-d1b3d007b8a6) using Freemium model (which means free core and non-free extensions). That time there were no modules, just free bare core application. This was already enough for us and many others to switch from Zendesk / Help Scout and provide professional customer support without having to pay any monthly fee to anyone. Then over the years we've developed many awesome extensions...
