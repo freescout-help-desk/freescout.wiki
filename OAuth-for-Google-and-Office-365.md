@@ -1,15 +1,15 @@
 ### Microsoft Exchange 365
 
-* [Connect FreeScout to Microsoft Office 365 via OAuth](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-oAuth)
+* [Connect FreeScout to Microsoft Office 365 via OAuth](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-oAuth)
 
-* [Sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)
+* [Sending emails](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails#microsoft-office-365-exchange)
 
-* [Fetching emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#microsoft-365-office-exchange)
+* [Fetching emails](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#microsoft-365-office-exchange)
 
 ### Google G Suite
 
-* [Connect FreeScout to G Suite via OAuth](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
+* [Connect FreeScout to G Suite via OAuth](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 
-* [Sending emails](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#gmail)
+* [Sending emails](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails#gmail)
 
-* [Fetching emails](https://github.com/freescout-helpdesk/freescout/wiki/Fetching-Emails#g-suite)
+* [Fetching emails](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#g-suite)
