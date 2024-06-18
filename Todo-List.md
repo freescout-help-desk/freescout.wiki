@@ -1,1 +1,1 @@
-[List](https://github.com/freescout-helpdesk/freescout/labels/help%20wanted) of tasks which need to be implemented in FreeScout. Before you start development please read [Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Development-Guide).
+[List](https://github.com/freescout-help-desk/freescout/labels/help%20wanted) of tasks which need to be implemented in FreeScout. Before you start development please read [Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide).
