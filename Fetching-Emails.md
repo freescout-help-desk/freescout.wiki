@@ -38,7 +38,7 @@ This error may be seen from time to time when using Microsoft Office 365 (see [t
 
 Check your IMAP login and password.
 
-Sometimes Microsoft Exchange IMAP connection may simply stop working showing this error (like in this case](https://github.com/freescout-help-desk/freescout/issues/4079#issuecomment-2175796754)). In this case try to delete that account in your mail server and re-add it to FreeScout.
+Also sometimes Microsoft Exchange IMAP connection may simply stop working throwing this error (like in [this issue](https://github.com/freescout-help-desk/freescout/issues/4079#issuecomment-2175796754)). In this case try to delete that account in your mail server and re-add it to FreeScout.
 
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
 
