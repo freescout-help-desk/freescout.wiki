@@ -63,7 +63,7 @@ Encryption: SSL
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)).
+Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)).
 
 #### G Suite
 * SMTP Server: smtp.gmail.com
@@ -71,14 +71,14 @@ Enable 2-Step Verification, create an App Password and use it in FreeScout ([rea
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
+Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
 
 #### Microsoft 365 Exchange
 * SMTP Server: smtp.office365.com
 * Port: 587
 * Encryption: TLS
 
-Emails in Microsoft Exchange are sent via SMTP oAuth (see [this instruction](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth)).
+Emails in Microsoft Exchange are sent via SMTP oAuth (see [this instruction](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth)).
 
 #### Yandex.Connect Mail
 * SMTP Server: smtp.yandex.com
