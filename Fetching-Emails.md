@@ -6,7 +6,7 @@
 * - [Microsoft 365 Office Exchange](#microsoft-365-office-exchange)
 * - [Zoho Mail](#zoho-mail)
 
-> Make sure that you don't have any routings or autoresponders configured in the email account which you connect to FreeScout. As it may cause infinite email loops like in [this case](https://github.com/freescout-helpdesk/freescout/issues/1697#issuecomment-1031719221).
+> Make sure that you don't have any routings or autoresponders configured in the email account which you connect to FreeScout. As it may cause infinite email loops like in [this case](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221).
 
 # Troubleshooting Fetching
 1. Check **Fetching Emails** errors in "Manage » Logs".
@@ -14,25 +14,25 @@
 1. Try to disable "Validate Certificate" option in Fetching settings.
 1. If your mail server requires "TLS" Encryption try "STARTTLS" and vice versa.
 1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output. You can also set "Debug" checkbox to see full IMAP communication log.
-1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`. Some shared hostings may require to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.2`).
+1. Make sure that `schedule:run` cron job is [configured](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#10-configuring-cron-jobs) are running in `System » Status`. Some shared hostings may require to specify full path to the PHP executable (for example, `/usr/local/bin/php-7.2`).
 1. Check `freescout fetch-emails` jobs via `htop` tool and if there are multiple or old processes - kill them via "Kill" menu.
 1. If emails are still not being fetched try to clear cache.
 1. If your mail server does not like frequent connections try to increase "Fetch Mail Schedule" option in "Manage » Settings » Mail Settings".
-1. Make sure that something does not mark emails as "READ" in your mail server. Background fetching fetches only unread emails ([see this issue](https://github.com/freescout-helpdesk/freescout/issues/3694#issuecomment-1896384591)).
+1. Make sure that something does not mark emails as "READ" in your mail server. Background fetching fetches only unread emails ([see this issue](https://github.com/freescout-help-desk/freescout/issues/3694#issuecomment-1896384591)).
 
 # Common Issues
 
 — **imap_open(): Couldn't open stream {example.org:143/imap/novalidate-cert}. TLS/SSL failure for example.org: SSL negotiation failed**
 
-Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716).
+Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-help-desk/freescout/issues/2591#issuecomment-1434150716).
 
-If you are using Microsoft Exchange on premises, make sure that `ImapProxy` and `PopProxy` components are active in your Microsoft Exchange (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2848)).
+If you are using Microsoft Exchange on premises, make sure that `ImapProxy` and `PopProxy` components are active in your Microsoft Exchange (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2848)).
 
 — **connection setup failed**
 
 Mail service may have limitations on number of connections per minute. So if you have a lot mailboxes from time to time your mail service may block IMAP connection. You can adjust Fetching interval in "Manage » Mail Settings".
 
-This error may be seen from time to time when using Microsoft Office 365 (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
+This error may be seen from time to time when using Microsoft Office 365 (see [this discussion](https://github.com/freescout-help-desk/freescout/issues/2757#issuecomment-1439949811)).
 
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
 
@@ -42,11 +42,11 @@ These errors indicate a connection issue between your server and mail server.
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
 
-Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
+Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
 — **imap_open(): Couldn't open stream {mail.myserver.domain:587/imap/tls}. [CLOSED] IMAP connection broken**
 
-Solution is described [here](https://github.com/freescout-helpdesk/freescout/issues/3823#issuecomment-1965724963)
+Solution is described [here](https://github.com/freescout-help-desk/freescout/issues/3823#issuecomment-1965724963)
 
 — **'Allowed memory size of NNN bytes exhausted' error when fetching large attachments**
 
@@ -54,11 +54,11 @@ Increase `memory_limit` value in php.ini. Keep in mind that console PHP may have
 
 — **IMAP connection broken (server response)**
 
-See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/2591#issuecomment-1434150716) and discussion [here](https://github.com/freescout-helpdesk/freescout/issues/3345).
+See the solution [here](https://github.com/freescout-help-desk/freescout/issues/2591#issuecomment-1434150716) and discussion [here](https://github.com/freescout-help-desk/freescout/issues/3345).
 
 — **Error: Unexpected characters at end of address**
 
-See the solution [here](https://github.com/freescout-helpdesk/freescout/issues/1999#issuecomment-1774142197).
+See the solution [here](https://github.com/freescout-help-desk/freescout/issues/1999#issuecomment-1774142197).
 
 # Mail Services Configuration
 
@@ -69,15 +69,15 @@ Syncing via oAuth is not possible.
 * Server: imap.gmail.com
 * Port: 993
 * Username: your-email@gmail.com
-* Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)
+* Password: [App-Specific Password](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 * Encryption: SSL
 
 1. As G Suite admin in "Apps -> G Suite -> Settings for Gmail -> [End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en)" make sure that **POP and IMAP access** is enabled.
-2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-G-Suite-to-FreeScout)). According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
+2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)). According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
 3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
 4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
 
-New GSuite accounts may receive the following error: **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-helpdesk/freescout/issues/2594) issue). Just wait for a day and it will disappear.
+New GSuite accounts may receive the following error: **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-help-desk/freescout/issues/2594) issue). Just wait for a day and it will disappear.
 
 ## Gmail
 Syncing via oAuth is not possible.
@@ -85,10 +85,10 @@ Syncing via oAuth is not possible.
 * Server: imap.gmail.com
 * Port: 993
 * Username: your-email@gmail.com
-* Password: [App-Specific Password](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)
+* Password: [App-Specific Password](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)
 * Encryption: SSL
 
-1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
+1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
 2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
 ### Possible Issues
@@ -107,7 +107,7 @@ This happens due to some issues on your hosting provider, just disable `Validate
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. Retrying PLAIN authentication after [AUTHENTICATIONFAILED]**
 
-Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
+Sometimes Google Workspace can ban your server's IP address - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google Workspace support.
 
 ## Microsoft 365 Office Exchange
 * Protocol: IMAP
@@ -115,7 +115,7 @@ Sometimes Google Workspace can ban your server's IP address - see [this issue](h
 * Port: 993
 * Encryption: SSL
 
-Follow [this](https://github.com/freescout-helpdesk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth) instruction for OAuth.
+Follow [this](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Microsoft-365-Exchange-via-OAuth) instruction for OAuth.
 
 ## Zoho Mail
-Fetching from Zoho Mail via POP3 does not work (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/1560#issuecomment-981961294)). Switch Zoho settings to allow IMAP connections, then set up FreeScout to retrieve via IMAP.
+Fetching from Zoho Mail via POP3 does not work (see [this issue](https://github.com/freescout-help-desk/freescout/issues/1560#issuecomment-981961294)). Switch Zoho settings to allow IMAP connections, then set up FreeScout to retrieve via IMAP.
