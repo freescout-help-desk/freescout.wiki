@@ -26,16 +26,16 @@ So here can be issues of two kinds:
     * Sendmail: `/var/log/mail.log`
     * SMTP: see your SMTP server logs
     * Email Service Provider: see your Email Service Provider's logs
-3. Make sure that [Background Jobs](https://github.com/freescout-helpdesk/freescout/wiki/Background-Jobs) are running.
-4. Try to [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+3. Make sure that [Background Jobs](https://github.com/freescout-help-desk/freescout/wiki/Background-Jobs) are running.
+4. Try to [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache).
 
 ### 1.2. Possible Issues
 
 — **System emails, invites to support agents or replies to customers are garbled**
 
-This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-helpdesk/freescout/issues/3208).
+This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-help-desk/freescout/issues/3208).
 
-It's also possible when using SMTP as a sending method - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3600#issuecomment-1850379038).
+It's also possible when using SMTP as a sending method - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3600#issuecomment-1850379038).
 
 — **Connection to ssl://smtp.gmail.com:465 Timed Out**
 
@@ -68,4 +68,4 @@ Submit the following [form](https://support.microsoft.com/en-us/getsupport?oaspw
 
 > 550 Ip frequency limited [Blocked IP 123.45.67.890]. http://service.mail.qq.com/cgi-bin/help?subtype=1&&id=20022&&no=1000725
 
-Chinese QQ mail usually does not accept emails from servers located far away from China. Submitting this [form](http://mail.qq.com/cgi-bin/help_feedback_rcverr) usually does not help. Possible solution is to get a [server in Singapore](https://github.com/freescout-helpdesk/freescout/wiki/Choosing-a-Server) or use one of the [email delivery services](https://github.com/freescout-helpdesk/freescout/wiki/Sending-Emails#email-delivery-services) to send outgoing emails.
+Chinese QQ mail usually does not accept emails from servers located far away from China. Submitting this [form](http://mail.qq.com/cgi-bin/help_feedback_rcverr) usually does not help. Possible solution is to get a [server in Singapore](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server) or use one of the [email delivery services](https://github.com/freescout-help-desk/freescout/wiki/Sending-Emails#email-delivery-services) to send outgoing emails.
