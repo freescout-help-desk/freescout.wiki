@@ -14,7 +14,7 @@ Official modules are developed and maintained by FreeScout Team. Third party mod
 ## 1. Modules
 
 * [Official Modules](https://freescout.net/modules/)
-* [Community Modules](https://github.com/freescout-helpdesk/freescout/wiki/Community-Modules)
+* [Community Modules](https://github.com/freescout-help-desk/freescout/wiki/Community-Modules)
 
 ## 2. Installing Official Modules
 
@@ -36,7 +36,7 @@ To install a module:
 
 ## 3. Installing Custom Modules
 
-Instruction on developing custom modules can be found [here](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development).
+Instruction on developing custom modules can be found [here](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development).
 
 If you want to install a custom module:
 
@@ -58,17 +58,17 @@ If you want to install a custom module:
 
 1. Check application logs in "Manage » System » Logs".
 2. Try to run "Migrate DB" in "Manage » System » Tools" or run console command: `php artisan migrate`.
-3. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache) (use method 4) if others do not work).
-4. Rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). Try to reinstall the module.
+3. [Clear app cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache) (use method 4) if others do not work).
+4. Rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Try to reinstall the module.
 5. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container. Re-install the module.
 
 #### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
 #### — Error occurred creating [...] symlink: symlink(): No such file or directory
 
-In `/public/modules` folder during installation each module creates a symlink. DO NOT create manually folders instead of symlinks in this directory - it will lead to unexpected problems (like [this one](https://github.com/freescout-helpdesk/freescout/issues/1134)).
+In `/public/modules` folder during installation each module creates a symlink. DO NOT create manually folders instead of symlinks in this directory - it will lead to unexpected problems (like [this one](https://github.com/freescout-help-desk/freescout/issues/1134)).
 
-Make sure that you don't have a [Permissions issue](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue).
+Make sure that you don't have a [Permissions issue](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-permissions-issue).
 
 #### — "Error occurred downloading/activating the module".
 
@@ -80,13 +80,13 @@ Make sure that you don't have a [Permissions issue](https://github.com/freescout
 
 4) Make sure that /Modules folder is writable by the web server user.
 
-5) Make sure file [permissions are correct](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue)
+5) Make sure file [permissions are correct](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-permissions-issue)
 
 6) Try to install/activate the module again.
 
 #### — "open_basedir restriction in effect" error when trying to update FreeScout or activate some module
 
-See [this issue](https://github.com/freescout-helpdesk/freescout/issues/1606) and try this [solution](https://stackoverflow.com/a/34980645).
+See [this issue](https://github.com/freescout-help-desk/freescout/issues/1606) and try this [solution](https://stackoverflow.com/a/34980645).
 
 #### — Base table or view not found
 
@@ -98,7 +98,7 @@ By some reason DB table migration did not work during module activation on your 
 
 #### — "Failed to create folder" error when updating/installing a module
 
-It means you have an [issue with permissions](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#-permissions-issue) in Modules folder ([example](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1429158732)). Or there is [some issue](https://github.com/freescout-helpdesk/freescout/issues/2709#issuecomment-1431254355) with module's `Public` folder.
+It means you have an [issue with permissions](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-permissions-issue) in Modules folder ([example](https://github.com/freescout-help-desk/freescout/issues/2709#issuecomment-1429158732)). Or there is [some issue](https://github.com/freescout-help-desk/freescout/issues/2709#issuecomment-1431254355) with module's `Public` folder.
 
 #### — License for the module has been activated but the module has not been downloaded into /www/html/Modules/
 
@@ -106,14 +106,14 @@ Try to deactivate the license for the module and activate again, it will start d
 
 #### — I'm activating (deactivating) a module but it stays inactive (active).
 
-It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache ([read more](https://github.com/freescout-helpdesk/freescout/wiki/Installation-Guide#6-configuring-web-server)). Run the following command to make www-data user an owner of all the FreeScout files:
+It means that in `/storage/framework/cache/data/` there are files created by a user different from www-data, and www-data user can not completely clear the cache ([read more](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#6-configuring-web-server)). Run the following command to make www-data user an owner of all the FreeScout files:
 ```
 sudo chown -R www-data:www-data /var/www/html
 ```
 
 #### — After updating to the new version the module does not work properly
 
-Modules require a symlink in `/public/modules/`. If somehow instead of a symlink you've manually created a folder there, this will cause problems ([example](https://github.com/freescout-helpdesk/freescout/issues/1134)).
+Modules require a symlink in `/public/modules/`. If somehow instead of a symlink you've manually created a folder there, this will cause problems ([example](https://github.com/freescout-help-desk/freescout/issues/1134)).
 
 To fix this do the following (during this process no data is lost):
 
@@ -147,7 +147,7 @@ See instruction [here](https://freescout.net/modules-faq/#translate-modules).
 
 ## 7. Developing Modules
 
-[FreeScout Modules Development Guide](https://github.com/freescout-helpdesk/freescout/wiki/Modules-Development)
+[FreeScout Modules Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development)
 
 ## 7. FAQ
 
