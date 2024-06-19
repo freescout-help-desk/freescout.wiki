@@ -107,6 +107,7 @@ php artisan freescout:after-app-update
   * When using `sync()` function for models make sure you are passing an array to it: `$mailbox->users()->sync($request->users) ?: []);`. Otherwise PostgreSQL will through [an error](https://github.com/freescout-help-desk/freescout/issues/3315).
   * Datepicker with `enableTime` option enabled may return non-standard value (`2023-12-14T11:25`), standard is `2023-12-14 11:25`. To avoid Carbon "unexpected data found" error `\Helper::sanitizeDatepickerDatetime()` function should be used.
   * `shell_exect()` should be executed via `\Helper::shellExec()`.
+  * In commands executed by cron better to avoid `$this->confirm()` as in some cases it may get stuck if vendor/symfony/console/Application.php does not determine that the command is executed by cton.
 
 #### PostgreSQL
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-help-desk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
