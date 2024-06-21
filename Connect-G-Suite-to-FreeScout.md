@@ -30,4 +30,4 @@ According to G Suite support App Passwords will work forever - this authenticati
 
 #### If your FreeScout can't connect via IMAP anymore: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}
 
-Sometimes Google can ban your server's IP address - see [this issue](https://github.com/freescout-helpdesk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
+Sometimes Google can ban your server's IP address - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
