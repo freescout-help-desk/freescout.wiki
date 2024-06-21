@@ -1,17 +1,17 @@
-_If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Kiosk license - read more [here](https://github.com/freescout-helpdesk/freescout/issues/3919))._
+_If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Kiosk license - read more [here](https://github.com/freescout-help-desk/freescout/issues/3919))._
 
 ## Sending Emails
 Sending and fetching emails works via the same Microsoft Exchange app (you don't need to create two different Microsoft Exchange apps). Instructions on how to create and configure the app are provided below in "Fetching Emails" section.
 
-If you haven't been using SMTP, you may need to enable it using [these Microsoft instructions](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). You'll also have to set a password if using a shared mailbox, and you may have to disable security defaults in Azure or it will override SMTP settings. Connection details for FreeScout are provided [here](https://github.com/freescout-helpdesk/freescout/wiki/Sending-emails#microsoft-365-exchange).
+If you haven't been using SMTP, you may need to enable it using [these Microsoft instructions](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission). You'll also have to set a password if using a shared mailbox, and you may have to disable security defaults in Azure or it will override SMTP settings. Connection details for FreeScout are provided [here](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails#microsoft-365-exchange).
 
 If you are receiving `CN='your.server.com' did not match expected CN='smtp.office365.com'` error - see [this](https://smackdown.blogsblogsblogs.com/2021/08/28/peer-certificate-did-not-match-smtp-office365-com/).
 
 ## Fetching Emails
 
-> Keep in mind that sometimes MS365 mail is experiencing some [technical issues](https://github.com/freescout-helpdesk/freescout/issues/2264#issuecomment-1255149413) which may result in errors like `connection setup failed` or `Connected, but no IMAP folders found`.
+> Keep in mind that sometimes MS365 mail is experiencing some [technical issues](https://github.com/freescout-help-desk/freescout/issues/2264#issuecomment-1255149413) which may result in errors like `connection setup failed` or `Connected, but no IMAP folders found`.
 
-The MS365 user you will be using to connect to FreeScout must have a MS365 mailbox and a license allowing to access it (try to open https://outlook.office365.com/mail/). Also make sure to disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2979)).
+The MS365 user you will be using to connect to FreeScout must have a MS365 mailbox and a license allowing to access it (try to open https://outlook.office365.com/mail/). Also make sure to disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2979)).
 
 1) Register an app in "Azure Active Directory » App registrations » New Registration". Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)
 " in Supported account types. Set **Web** as Redirect URI and enter URL: https://yourdomain.com/mailbox/oauth _(make sure to change the domain to yours_). Also you can read more on creating Microsoft Exchange apps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
@@ -38,13 +38,13 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 7) Click "Connect" next to "Microsoft Exchange" and authenticate Microsoft Exchange under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username and Password).
 
-**Make sure to authenticate in Microsoft Exchange under mailbox user!!! Otherwise you will be getting "Connected, but no IMAP folders found" error (like in [this case](https://github.com/freescout-helpdesk/freescout/issues/2264))**
+**Make sure to authenticate in Microsoft Exchange under mailbox user!!! Otherwise you will be getting "Connected, but no IMAP folders found" error (like in [this case](https://github.com/freescout-help-desk/freescout/issues/2264))**
 
 ![2022-03-09_17-05-51](https://user-images.githubusercontent.com/40499291/157457902-158b6ef5-ead8-409d-ae35-88d920dff5c0.png)
 
 ### Troubleshooting OAuth Emails Fetching
 
-If you need to debug the process of fetching emails via IMAP & OAuth, add `APP_DEBUG=true` to the .env file and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache). After that run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
+If you need to debug the process of fetching emails via IMAP & OAuth, add `APP_DEBUG=true` to the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). After that run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
 ```
 php artisan freescout:fetch-emails
 ```
@@ -54,13 +54,13 @@ openssl s_client -crlf -connect outlook.office365.com:993
 ```
 
 #### — Emails are fetched from MS365 mailbox without attachments.
-Disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-helpdesk/freescout/issues/2979)).
+Disable [Dynamic attachment scanning](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/safe-attachments-about?view=o365-worldwide) in MS365 (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2979)).
 
 #### — If you see "Error: connection setup failed" in logs from time to time
 
 Check "Manage » Logs » Fetch Errors". If you see something like _"Error occurred refreshing oAuth Access Token: The redirect URI 'http://example.org/mailbox/oauth' specified in the request does not match the redirect URIs configured for the application"_ it means you need to add 'http://example.org/mailbox/oauth' to the App settings in Azure.
 
-Try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If it does not help - just ignore it (see [this discussion](https://github.com/freescout-helpdesk/freescout/issues/2757#issuecomment-1439949811)).
+Try to increase "Fetching Interval" in "Manage » Settings » Mail Settings". If it does not help - just ignore it (see [this discussion](https://github.com/freescout-help-desk/freescout/issues/2757#issuecomment-1439949811)).
 
 #### — Error: connection failed; File: /overrides/webklex/php-imap/src/Connection/Protocols/ImapProtocol.php
 
@@ -68,4 +68,4 @@ This may mean that something is wrong in "Fetching Emails" settings - check Serv
 
 #### — Connected, but no IMAP folders found
 
-Sometimes it may be related to technical issues in MS365 or you can try [this solution](https://github.com/freescout-helpdesk/freescout/issues/3847#issuecomment-1984097403).
+Sometimes it may be related to technical issues in MS365 or you can try [this solution](https://github.com/freescout-help-desk/freescout/issues/3847#issuecomment-1984097403).
