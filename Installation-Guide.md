@@ -719,5 +719,8 @@ Such issue existed in old versions of FreeScout when customer using FreeScout wa
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/3431#issuecomment-1749636284).
 
+### FreeScout sends same emails in a loop
+
+Make sure that you don't have any routings or autoresponders configured in the email account which you connect to FreeScout. As it may cause infinite email loops like in [this case](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221).
 
 _Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
