@@ -48,6 +48,10 @@ MAIL_SMTP_TIMEOUT=120
 
 This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)).
 
+— **FreeScout sends emails infinitely in a loop**
+
+Make sure that you don't have any forwardings, routings or autoresponders configured in the email account which you connect to FreeScout (same applies to support agent emails). As it may cause infinite email loops like in [this](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221) or [this case](https://github.com/freescout-help-desk/freescout/issues/4143#issuecomment-2252093100).
+
 ## 2. If emails are sent but not delivered to the recipient
 
 If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
