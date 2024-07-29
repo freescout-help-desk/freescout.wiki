@@ -612,6 +612,12 @@ Check app logs in Manage » Logs and in Manage » System make sure that director
 
 If you are using Nginx, make sure it has correct [config](#61-nginx).
 
+### — Images are not visible in emails sent to customers
+
+1. Make sure your FreeScout is not protected with Basic HTTP Authentication.
+
+2. Open source code of such email (or download it as EML) and check what does the link to the image look like.
+
 ### — Error when uploading attachments: "client intended to send too large body"
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/2109#issuecomment-1420030559).
