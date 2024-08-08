@@ -18,6 +18,7 @@ So here can be issues of two kinds:
 ### 1.2. Diagnosing the issue
 
 1. Check `Sending Emails` errors in `Manage » Logs`.
+1. Go to Mailbox "Sending Emails" section, try to send test email and you will get full SMTP log.
 1. Check errors in `Manage » Logs » App Logs`.
 1. Check `Outgoing Emails` under three dots in conversation threads.
 1. Make sure that you have all the required PHP extensions enabled in `Manage » System » PHP` and run `php -m` in console to check if those extensions are also enabled in console version of PHP.
