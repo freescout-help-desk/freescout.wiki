@@ -13,7 +13,7 @@ Here are "Sending Emails" connection details:
 * Protocol: SMTP
 * Server: smtp.office365.com
 * Port: 587
-* Encryption: TLS (+StartTLS)
+* Encryption: TLS
 
 ## Fetching Emails
 
