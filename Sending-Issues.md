@@ -47,7 +47,7 @@ MAIL_SMTP_TIMEOUT=120
 
 — **Connection could not be established with host smtp.gmail.com [Connection timed out #110]**
 
-This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)).
+This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/questions/25517281/swiftmailer-connection-could-not-be-established-with-host-smtp-gmail-com-conne)). Also make sure that your hosting provider [has not blocked SMTP ports](https://github.com/freescout-help-desk/freescout/issues/4199#issuecomment-2322612989).
 
 — **FreeScout sends emails infinitely in a loop**
 
