@@ -40,6 +40,10 @@ Check your IMAP login and password.
 
 Also sometimes Microsoft Exchange IMAP connection may simply stop working throwing this error (like in [this issue](https://github.com/freescout-help-desk/freescout/issues/4079#issuecomment-2175796754)). In this case try to delete that account in your mail server and re-add it to FreeScout.
 
+— **connection failed - stream_socket_client(): Unable to connect to ssl://imap.gmail.com:993 (Connection timed out)**
+
+This error may happen if your server can not resolve your mail server host name into IP address (see [this](https://stackoverflow.com/a/28014425)). Also make sure that your hosting provider has not [blocked IMAP/POP3 ports](https://github.com/freescout-help-desk/freescout/issues/4199#issuecomment-2322612989).
+
 — **imap_open(): Couldn't open stream {mydomain.com:993/imap/ssl}. Can not authenticate to IMAP server: [CLOSED] IMAP connection broken (authenticate)**
 
 — **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}. No such host as imap.gmail.com**
