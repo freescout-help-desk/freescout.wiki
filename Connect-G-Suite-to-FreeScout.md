@@ -2,7 +2,7 @@
 
 In order to use G Suite email with FreeScout you need to create an App Password for the G Suite user.
 
-According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
+According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future. App Passwords do not belong to "Less Secure Apps" and are not related to them.
 
 ### 1. Allow G Suite users to turn on 2-step verification
 
