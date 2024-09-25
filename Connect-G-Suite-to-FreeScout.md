@@ -20,7 +20,7 @@ Follow [this instruction](https://support.google.com/accounts/answer/185839). Yo
 
 Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=en).
 
-Click "2-Step Verification" and there at the bottom you'll see App Passwords section.
+Go to your account's Security, click "2-Step Verification" and there at the bottom you'll see App Passwords section.
 
 ![2024-09-25_16-31-50](https://github.com/user-attachments/assets/e37d7a4a-86db-4a5b-b22d-98e33f87eb8e)
 
