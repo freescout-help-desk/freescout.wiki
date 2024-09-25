@@ -20,7 +20,9 @@ Follow [this instruction](https://support.google.com/accounts/answer/185839). Yo
 
 Follow [this instruction](https://support.google.com/accounts/answer/185833?hl=en).
 
-![2020-05-21_10-20-45](https://user-images.githubusercontent.com/40499291/82523736-c9949880-9b4c-11ea-9def-0aa7a9fe240f.png)
+Click "2-Step Verification" and there at the bottom you'll see App Passwords section.
+
+![2024-09-25_16-31-50](https://github.com/user-attachments/assets/e37d7a4a-86db-4a5b-b22d-98e33f87eb8e)
 
 
 Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings.
