@@ -170,6 +170,10 @@ No. FreeScout shows number of active conversations only.
 ### How can I move a conversation to some mailbox to which I don't have access?
 Select "Move" in the conversation's actions dropdown and enter those mailbox's email address.
 
+### "Move to Mailbox" does not trigger notifications for support agents
+
+It's by design. The "Move" feature does not trigger notifications when moving conversations manually or via Workflows.
+
 ### I want to have separate Contacts and Tags for each mailbox
 There is no plans to make Contacts or Tags separate for mailboxes. The only solution we can suggestion is to set up separate FreeScout instances.
 
