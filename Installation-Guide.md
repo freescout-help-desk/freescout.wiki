@@ -730,3 +730,7 @@ See [this](https://github.com/freescout-help-desk/freescout/issues/3431#issuecom
 Make sure that you don't have any forwardings, routings or autoresponders configured in the email account which you connect to FreeScout (same applies to support agent emails). As it may cause infinite email loops like in [this](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221) or [this case](https://github.com/freescout-help-desk/freescout/issues/4143#issuecomment-2252093100).
 
 _Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
+
+### Emails from some customers are not joined into conversations
+
+FreeScout checks `References` header and special marker in the body of the email (https://github.com/freescout-help-desk/freescout/blob/dist/app/Console/Commands/FetchEmails.php#L455C13-L455C26) to join incoming emails into conversations.
