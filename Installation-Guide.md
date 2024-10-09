@@ -733,4 +733,4 @@ _Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/
 
 ### Emails from some customers are not joined into conversations
 
-FreeScout checks `References` header and special marker in the body of the email (https://github.com/freescout-help-desk/freescout/blob/dist/app/Console/Commands/FetchEmails.php#L455C13-L455C26) to join incoming emails into conversations.
+FreeScout checks `References` header and special marker in the body of the email to join incoming emails into conversations (see [this issue](https://github.com/freescout-help-desk/freescout/issues/4277)).
