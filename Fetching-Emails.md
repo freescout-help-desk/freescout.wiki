@@ -1,6 +1,6 @@
 * [Troubleshooting Fetching](#troubleshooting-fetching)
 * [Common Issues](#common-issues)
-* [Mail Services Configuration](#mail-services-configuration)
+* [Mail Providers Configuration](#mail-providers-configuration)
 * - [Google Workspace (G Suite)](#google-workspace-g-suite)
 * - [Gmail](#gmail)
 * - [Microsoft 365 Office Exchange](#microsoft-365-office-exchange)
@@ -70,7 +70,7 @@ See the solution [here](https://github.com/freescout-help-desk/freescout/issues/
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/1999#issuecomment-1774142197).
 
-# Mail Services Configuration
+# Mail Providers Configuration
 
 ## Google Workspace (G Suite)
 Syncing via oAuth is not possible.
