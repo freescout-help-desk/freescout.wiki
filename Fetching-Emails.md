@@ -1,5 +1,6 @@
 * [Troubleshooting Fetching](#troubleshooting-fetching)
 * [Common Issues](#common-issues)
+* [Checking EML file](#checking-eml-file)
 * [Mail Providers Configuration](#mail-providers-configuration)
 * - [Google Workspace (G Suite)](#google-workspace-g-suite)
 * - [Gmail](#gmail)
@@ -69,6 +70,12 @@ See the solution [here](https://github.com/freescout-help-desk/freescout/issues/
 — **Error: Unexpected characters at end of address**
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/1999#issuecomment-1774142197).
+
+# Checking EML file
+
+If you have EML file of an email and would like to check how FreeScout would parse it do the following:
+1. Put the file into /storage/logs/email.eml
+2. Run `php artisan freescout:parse-eml` console command and check the output.
 
 # Mail Providers Configuration
 
