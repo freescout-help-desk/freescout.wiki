@@ -5,6 +5,7 @@
 ## Community Modules
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
+* [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts #123 conversations body into clickable links.
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/code-debug228/hostetskigpt) - Open AI integration.
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
