@@ -1,0 +1,2 @@
+* [Fixing git deployment process](https://github.com/freescout-help-desk/freescout/issues/4174#issuecomment-2460691208)
+* [Setting up cron jobs](https://github.com/freescout-help-desk/freescout/issues/942)
