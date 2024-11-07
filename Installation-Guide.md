@@ -43,6 +43,7 @@ sudo ./install.sh
 * [CentOS / Rocky / RHEL](https://techviewleo.com/install-freescout-help-desk-on-centos-rocky-rhel/?expand_article=1)
 * [Laragon](https://github.com/freescout-help-desk/freescout/issues/2760)
 * SuSE - it does not support `php-imap` extension but there is a workaround [here](https://github.com/freescout-help-desk/freescout/issues/2604#issuecomment-1886662114).
+* [Plesk](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-on-Plesk) - tips for installing FreeScout on Plesk.
 
 #### Cloud Hosted
 
