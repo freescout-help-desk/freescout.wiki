@@ -144,7 +144,9 @@ Original message also can not be obtained if conversation has been moved to anot
 
 1) Change APP_URL in `/.env` file and clear cache.
 
-2) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
+2) Delete all `.js` files form `/public/js/builds/` folder.
+
+3) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
 
 ### Is email deleted from my mail server when I delete in FreeScout?
 
