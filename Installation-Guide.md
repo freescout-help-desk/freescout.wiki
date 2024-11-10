@@ -718,6 +718,12 @@ Make sure that your server does not set `X-Frame-Options` header or sets `X-Fram
 
 Configure HTTPS protocol in your FreeScout instance.
 
+### FreeScout shows "Lost internet connection" error and there is a CORS error in the browser console
+
+![2024-11-10_09-20-41](https://github.com/user-attachments/assets/cea2b435-e7ae-46b0-a285-4ed291672a0f)
+
+It means one of two things: either you have incorrect "APP_URL" in the .env file or you have not deleted `.js` files after [changing your FreeScout domain](https://github.com/freescout-help-desk/freescout/wiki/FAQ#how-can-i-change-freescout-domain).
+
 ### Sometimes customer replies are connected to the wrong conversation in FreeScout
 
 Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
