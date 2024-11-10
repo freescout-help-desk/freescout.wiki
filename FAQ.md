@@ -146,7 +146,9 @@ Original message also can not be obtained if conversation has been moved to anot
 
 2) Delete all `.js` files form `/public/js/builds/` folder.
 
-3) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
+3) Make sure that `/public/storage` symlink leads to the proper location.
+
+4) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
 
 ### Is email deleted from my mail server when I delete in FreeScout?
 
