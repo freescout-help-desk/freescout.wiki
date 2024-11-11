@@ -1,4 +1,4 @@
-**FreeScout** can be ran on any hosting which allows to use PHP and MySQL 5 / MariaDB 5 / PostgreSQL, even on a shared hosting (for example [SmartApe](https://2ly.link/20rhd)). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run **FreeScout**. There are also [Cloud Solutions](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout) available. There is no any minimal or recommended system requirements (CPU / RAM).
+**FreeScout** can be ran on any hosting which allows to use PHP and MySQL 5 / MariaDB 5 / PostgreSQL, even on a shared hosting (for example **[SmartApe](https://2ly.link/20rhd)**). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run FreeScout. There are also [Cloud Solutions](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout) available. There is no any minimal or recommended system requirements (CPU / RAM).
 
 ### Cron Jobs
 
