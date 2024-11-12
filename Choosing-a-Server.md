@@ -1,14 +1,25 @@
+## Recommended Hosting
+
+Shared:
+* [SmartApe](https://2ly.link/20rhd) _$1.48/mo_
+
+VPS:
+* [SmartApe](https://2ly.link/20rhd) _$2.45/mo_
+* [DigitalOcean](https://m.do.co/c/d094555af590) _$4/mo_
+
+## General Info
+
 **FreeScout** can be ran on any hosting which allows to use PHP and MySQL 5 / MariaDB 5 / PostgreSQL, even on a shared hosting (for example **[SmartApe](https://2ly.link/20rhd)**). Cheapest **$5/mo** server at [DigitalOcean](https://m.do.co/c/d094555af590) or [Amazon EC2](https://aws.amazon.com/ec2/pricing/on-demand/) (t2.nano) will be enough to run FreeScout. There are also [Cloud Solutions](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout) available. There is no any minimal or recommended system requirements (CPU / RAM).
 
-### Cron Jobs
+## Cron Jobs
 
 Your server must allow to configure a [cron job](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#9-configuring-cron-jobs) to run a command every minute.
 
-### Ports
+## Ports
 
 If you are planning to send emails via SMTP, keep in mind that some shared hostings may restrict outgoing connection to SMTP ports (25, 587, 2525, etc) - so check this with your hosting before your start. If ports are closed check with the hosting if one of them can be opened. But usually hostings keep open at elast 2525 port, so you should be able to connect to some [Email Delivery Services](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails#email-delivery-services).
 
-### Sending Emails
+## Sending Emails
 
 If you want to send emails using PHP's mail() function, keep in mind that shared hostings may have an outgoing mail quota limits (for example [DreamHost](https://mbsy.co/mVSLc) allows 200 recipients per hour). 
 
