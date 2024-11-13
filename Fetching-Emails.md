@@ -61,7 +61,7 @@ Solution is described [here](https://github.com/freescout-help-desk/freescout/is
 
 — **'Allowed memory size of NNN bytes exhausted' error when fetching emails**
 
-This may happen when among fetched emails there is or there are emails with a large attachment(s). Increase `memory_limit` value in php.ini (keep in mind that console PHP may have it's own php.ini file).
+This may happen when among fetched emails there is or there are emails with large attachment(s). Increase `memory_limit` value in php.ini (keep in mind that the console PHP may have it's own php.ini file).
 
 Also adjusting the `APP_FETCHING_BUNCH_SIZE` parameter in the .env file may help (like in [this case](https://github.com/freescout-help-desk/freescout/issues/4343)). Don't forget to [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache) after changing it.
 
