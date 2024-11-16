@@ -1,10 +1,10 @@
 ## Recommended Hosting
 
-Shared:
+**Shared**
 * [SmartApe](https://2ly.link/20rhd) _$1.48/mo_
 * [DreamHost](https://www.dreamhost.com/) _$2.95/mo_
 
-VPS:
+**VPS**
 * [SmartApe](https://2ly.link/20rhd) _$2.45/mo_
 * [DigitalOcean](https://m.do.co/c/d094555af590) _$4/mo_
 
