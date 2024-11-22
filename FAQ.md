@@ -351,14 +351,6 @@ See [this](https://feedback.userreport.com/25a3cb5f-e4bd-4470-b6f3-79fcfaa8e90f/
 
 Set `APP_USE_MAIL_DATE_ON_FETCHING=true` parameter in the .env file and clear cache. After that import your old emails, remove this parameter from the .env file and clear cache again. Use this parameter ONLY TO FETCH OLD EMAILS, do not keep it ON all the time as it may cause problems with new incoming emails dates - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3380).
 
-### What libraries does FreeScout use to connect via IMAP?
-
-FreeScout currently uses two libraries:
-* `Webklex/laravel-imap` (uses native PHP `imap` extension)
-* `Webklex/php-imap` (implements IMAP protocol on its own)
-
-`Webklex/php-imap` is used in two cases: if your mailbox uses modern Microsoft OAuth IMAP authentication or if you manually set `APP_NEW_FETCHING_LIBRARY=true` parameter in .env file. In all other cases `Webklex/laravel-imap` is used. In the future when `Webklex/php-imap` will be mature enough FreeScout will switch to it completely.
-
 ### GitHub API error: 403 rate limit exceeded
 
 If when checking new updates you are receiving `GET https://api.github.com/repos/freescout-help-desk/freescout/tags resulted in a 403 rate limit exceeded` error: if you are using a shared hosting the only solution in this case is to move to a dedicated IP as apparently someone else on this IP is making requests to https://api.github.com.
