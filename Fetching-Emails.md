@@ -73,6 +73,10 @@ See the solution [here](https://github.com/freescout-help-desk/freescout/issues/
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/1999#issuecomment-1774142197).
 
+— **Error: internal error: Bad token (expecting date specification)**
+
+See [this](https://github.com/freescout-help-desk/freescout/issues/4175#issuecomment-2293605167).
+
 # Checking EML file
 
 If you have EML file of an email and would like to check how FreeScout would parse it do the following:
