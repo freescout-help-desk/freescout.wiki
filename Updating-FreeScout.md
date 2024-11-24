@@ -88,6 +88,10 @@ Use this method only if you can not use console or GIT.
 
 First thing you need to do in case of some problems is to check logs in `/storage/logs`.
 
+** Application does not work after updating **
+
+Try to clear cache via the option 4: https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache
+
 **If self-updater script hits your hosting's `PHP memory size` limit or `PHP max execution time**
 
 - Try to update again.
