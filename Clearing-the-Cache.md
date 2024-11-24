@@ -11,7 +11,7 @@ php artisan freescout:clear-cache
 
 4) Remove cache files manually or use the following commands:
 ```
-rm -f /path/to/freescout/storage/bootstrap/cache/config.php
+rm -f /path/to/freescout/bootstrap/cache/config.php
 rm -rf /path/to/freescout/storage/framework/cache/data/*
 rm -f /path/to/freescout/storage/framework/views/*
 rm -f /path/to/freescout/storage/framework/sessions/*
