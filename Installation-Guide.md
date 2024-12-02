@@ -694,52 +694,52 @@ Content-type: text/html; charset=UTF-8
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/2196#issuecomment-1243644580).
 
-### "More than 'max_user_connections' active connections" error
+### — "More than 'max_user_connections' active connections" error
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/2906#issuecomment-1506636726).
 
-### When I reply to a message via FreeScout it shows back up as an unread conversation
+### — When I reply to a message via FreeScout it shows back up as an unread conversation
 
 Make sure you don't have same folder specified in "IMAP Folders" and "IMAP Folder To Save Outgoing Replies" in your mailbox fetching settings.
 
-### Emails are send as a plain text instead of HTML
+### — Emails are send as a plain text instead of HTML
 
 Try to use some other than `PHP's mail function` sending method (See [this issue](https://github.com/freescout-help-desk/freescout/issues/3024)).
 
-### 'Allowed memory size of NNN bytes exhausted' error when fetching emails
+### — 'Allowed memory size of NNN bytes exhausted' error when fetching emails
 
 This may happen when among fetched emails there is or there are emails with large attachment(s). Increase `memory_limit` value in php.ini (keep in mind that the console PHP may have it's own php.ini file).
 
 Also adjusting the `APP_FETCHING_BUNCH_SIZE` parameter in the .env file may help (like in [this case](https://github.com/freescout-help-desk/freescout/issues/4343)). Don't forget to [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache) after changing it.
 
-### Some modal windows are not loading
+### — Some modal windows are not loading
 
 Make sure that your server does not set `X-Frame-Options` header or sets `X-Frame-Options` to `SAMEORIGIN` (see [this](https://github.com/freescout-help-desk/freescout/issues/1596)).
 
-### Android app shows a http access Error: err_cleartext_not_permitted
+### — Android app shows a http access Error: err_cleartext_not_permitted
 
 Configure HTTPS protocol in your FreeScout instance.
 
-### FreeScout shows "Lost internet connection" error and there is a CORS error in the browser console
+### — FreeScout shows "Lost internet connection" error and there is a CORS error in the browser console
 
 ![2024-11-10_09-20-41](https://github.com/user-attachments/assets/cea2b435-e7ae-46b0-a285-4ed291672a0f)
 
 It means one of two things: either you have incorrect "APP_URL" in the .env file or you have not deleted `.js` files after [changing your FreeScout domain](https://github.com/freescout-help-desk/freescout/wiki/FAQ#how-can-i-change-freescout-domain).
 
-### Sometimes customer replies are connected to the wrong conversation in FreeScout
+### — Sometimes customer replies are connected to the wrong conversation in FreeScout
 
 Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
 
-### Attachments are showing "Access Denied" message
+### — Attachments are showing "Access Denied" message
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/3431#issuecomment-1749636284).
 
-### FreeScout sends emails infinitely in a loop
+### — FreeScout sends emails infinitely in a loop
 
 Make sure that you don't have any forwardings, routings or autoresponders configured in the email account which you connect to FreeScout (same applies to support agent emails). As it may cause infinite email loops like in [this](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221) or [this case](https://github.com/freescout-help-desk/freescout/issues/4143#issuecomment-2252093100).
 
 _Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/FAQ), [Sending Issues](https://github.com/freescout-help-desk/freescout/wiki/Sending-Issues), [Fetching Issues](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#troubleshooting-fetching-issues) and [Modules Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#4-troubleshooting)_
 
-### Emails from some customers are not joined into conversations
+### — Emails from some customers are not joined into conversations
 
 FreeScout checks `References` header and special marker in the body of the email to join incoming emails into conversations (see [this issue](https://github.com/freescout-help-desk/freescout/issues/4277)).
