@@ -367,7 +367,7 @@ See [this instruction](https://github.com/freescout-help-desk/freescout/wiki/Tra
 
 You need to move all the files (along with modules) and the database. After transfer make sure to update .env file with the new info and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). If FreeScout's domain has changed [move modules licenses](https://freescout.net/modules-faq/#deactivate-license) to the new domain. 
 
-### Inline images do not display in incoming emails or attachments lead to 404 error
+### Inline images do not display or attachments lead to 404 error
 
 See [Troubleshooting](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-inline-images-do-not-display-and-attachments-lead-to-404-errors).
 
