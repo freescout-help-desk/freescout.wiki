@@ -116,4 +116,4 @@ Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-
 
 **All incoming & outgoing connection's passwords are lost after update**
 
-Never change the `APP_KEY` parameter in the .env file (see [this]https://github.com/freescout-help-desk/freescout/issues/4395)).
+Never change the `APP_KEY` parameter in the .env file (see [this](https://github.com/freescout-help-desk/freescout/issues/4395)).
