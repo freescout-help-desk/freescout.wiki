@@ -114,6 +114,6 @@ Check permissions section in "Manage > System > Status" and see https://github.c
 
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
 
-** All incoming & outgoing connection's passwords are lost after update **
+**All incoming & outgoing connection's passwords are lost after update**
 
-Make sure to never change the `APP_KEY` parameter in the .env file (see [this]https://github.com/freescout-help-desk/freescout/issues/4395)).
+Never change the `APP_KEY` parameter in the .env file (see [this]https://github.com/freescout-help-desk/freescout/issues/4395)).
