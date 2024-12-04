@@ -14,6 +14,8 @@
 
 **If after updating you receive some new errors re-update using manual updating method.**
 
+**DO NOT change during the update the `APP_KEY` parameter in the .env file as it's used to encrypt/decrypt passwords.**
+
 ## After Updating
 
 Go to Manage > System and make sure that "queue:work" is running and there are no duplicates (it may take a few minutes for it to start).
@@ -111,3 +113,7 @@ Check permissions section in "Manage > System > Status" and see https://github.c
 **open_basedir restriction in effect**
 
 Try [this](https://stackoverflow.com/questions/1846882/open-basedir-restriction-in-effect-file-is-not-within-the-allowed-paths/34980645#34980645).
+
+** All incoming & outgoing connection's passwords are lost after update **
+
+Make sure to never change the `APP_KEY` parameter in the .env file (see [this]https://github.com/freescout-help-desk/freescout/issues/4395)).
