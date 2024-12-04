@@ -8,13 +8,13 @@
 
 ***
 
-**Before updating the app make sure to backup application files and database.**
+* **Before updating the app make sure to backup application files and database.**
 
-**If some updating method does not work or results in an error, simply use the next one or use manual updating which works always.**
+* **If some updating method does not work or results in an error, simply use the next one or use manual updating which works always.**
 
-**If after updating you receive some new errors re-update using manual updating method.**
+* **If after updating you receive some new errors re-update using manual updating method.**
 
-**DO NOT change during the update the `APP_KEY` parameter in the .env file as it's used to encrypt/decrypt passwords.**
+* **DO NOT change during the update the `APP_KEY` parameter in the .env file as it's used to encrypt/decrypt passwords.**
 
 ## After Updating
 
