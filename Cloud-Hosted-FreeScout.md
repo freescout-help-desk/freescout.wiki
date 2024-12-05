@@ -8,4 +8,6 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * [A2 HOSTING](https://www.a2hosting.com/freescout-hosting) _$6.99/mo_
 * [InterServer](https://www.interserver.net/apps/freescout-hosting.html) _$5.00/mo_
 
+_Also see the list of recommended [hosting services](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)._
+
 _If you know some web hosting where FreeScout can be installed in one click, please [let us know](https://freescout.net/contact-us/)._
