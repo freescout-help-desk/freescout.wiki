@@ -1,4 +1,4 @@
-## Recommended Hosting
+## Recommended Hosting Services
 
 **One-Click Installs**
 * [One-Click Installs](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout)
