@@ -7,7 +7,6 @@
 * [DreamHost](https://www.dreamhost.com/) _$2.95/mo_
 
 **VPS**
-* [SmartApe](https://2ly.link/20rhd) _$2.45/mo_
 * [DigitalOcean](https://m.do.co/c/d094555af590) _$4/mo_
 
 ## General Info
