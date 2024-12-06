@@ -30,7 +30,7 @@
 * [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Zapier](https://freescout.net/zapier/)
 * [Make](https://freescout.net/integromat/) (Integromat)
-* [iOS Menu Bar App](https://github.com/jonalaniz/scouter)
+* [MacOS Menu Bar App](https://github.com/jonalaniz/scouter)
 
 **Development**
 * [Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide)
