@@ -150,6 +150,8 @@ Original message also can not be obtained if conversation has been moved to anot
 
 4) [Reactivate](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Modules#is-it-possible-to-transferdisable-the-module-licenses-from-the-old-domain-and-reactivate-them-on-the-new-domain) modules' licenses on a new domain.
 
+_URLs of the embedded images in conversations will stay the same, there is no any automatic way to change them._
+
 ### Is email deleted from my mail server when I delete in FreeScout?
 
 No. It's done by design.
