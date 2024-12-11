@@ -3,7 +3,7 @@
 **One-Click Installs**
 * [One-Click Installs](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout)
 
-**Shared**
+**Shared Hosting**
 * [DreamHost](https://www.dreamhost.com/) _$2.95/mo_
 
 **VPS**
