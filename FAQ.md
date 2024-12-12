@@ -245,6 +245,10 @@ It's a known limitation. See [this](https://github.com/freescout-help-desk/frees
 
 It's by design. `Deleted` folder becomes visible only after opening `Closed` folder.
 
+### How can I create a ticket without sending an email to the customer?
+
+See [this](https://github.com/freescout-help-desk/freescout/issues/4403#issuecomment-2538263663).
+
 ### App\Jobs\TriggerAction has been attempted too many times or run too long
 
 This error may happen for example when your mail server is not available. Check all logs in Manage > Logs.
