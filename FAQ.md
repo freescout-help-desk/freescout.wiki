@@ -209,7 +209,7 @@ See [this](https://github.com/freescout-help-desk/freescout/issues/701#issuecomm
 
 ### How can attachments be stored in Amazon AWS S3?
 
-See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/filesystem)
+See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/filesystem) and [info here](https://github.com/freescout-help-desk/freescout/issues/4439#issuecomment-2558904199).
 
 ### FreeScout attachments are available via direct link
 
