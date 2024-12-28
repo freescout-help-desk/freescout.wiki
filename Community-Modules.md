@@ -6,7 +6,7 @@
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
-* [Automatically Change Cusotmer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
+* [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/code-debug228/hostetskigpt) - Open AI integration. See also [this discussion](https://github.com/freescout-help-desk/freescout/issues/4440).
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
