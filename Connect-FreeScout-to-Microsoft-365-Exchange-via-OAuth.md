@@ -1,4 +1,4 @@
-_If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Kiosk license - read more [here](https://github.com/freescout-help-desk/freescout/issues/3919))._
+_If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Plan 1 license - read more [here](https://github.com/freescout-help-desk/freescout/issues/3919))._
 
 ## Sending Emails
 Sending and fetching emails works via the same Microsoft Exchange app (you don't need to create two different Microsoft Exchange apps). Instructions on how to create and configure the app are provided below in "Fetching Emails" section.
