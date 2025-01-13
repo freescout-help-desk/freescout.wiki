@@ -77,3 +77,7 @@ This may mean that something is wrong in "Fetching Emails" settings - check Serv
 #### — Connected, but no IMAP folders found
 
 Sometimes it may be related to technical issues in MS365 or you can try [this solution](https://github.com/freescout-help-desk/freescout/issues/3847#issuecomment-1984097403).
+
+#### —  Error occurred refreshing oAuth Access Token
+
+Go to your Azure AD portal (Entra ID), open Applications > App Registration, open the FreeScout app, then click on "Certificates and secrets" and create a new secret. Copy the Value ID. Then enter that as the password in the Fetch Emails section of the mailbox in FreeScout.
