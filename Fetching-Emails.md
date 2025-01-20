@@ -83,7 +83,7 @@ If you have EML file of an email and would like to check how FreeScout would par
 1. Put the file into /storage/logs/email.eml
 2. Run the following console command and check the output:
 ```
-php artisan freescout:parse-eml --mailbox=YOUR-MAILBOX-ID
+php artisan freescout:parse-eml
 ```
 
 # Mail Providers Configuration
