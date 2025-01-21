@@ -54,6 +54,8 @@ If you want to install a custom module:
 
 3) Check errors in [browser console](https://screenful.com/how-to-open-the-browser-console). If there are some JavaScript errors - uninstall and install problematic module again.
 
+4) Manually remove all files from `/bootstrap/cache` folder.
+
 #### — FreeScout or module is not working after installing a module
 
 1. Check application logs in "Manage » System » Logs".
@@ -61,8 +63,7 @@ If you want to install a custom module:
 3. [Clear app cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache) (use method 4) if others do not work).
 4. Try to remove and install the module again.
 5. Rename the module (`/Modules/Test` into `/Modules/Test2` for example), open https://your-freescout.com/modules/list two times, now the module will be deactivated. Rename module back and try to activate. [Clear app cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Try to reinstall the module.
-6. Manually remove all files from `/bootstrap/cache` folder.
-7. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container. Re-install the module.
+6. If the application is not functioning at all, remove the module from /Modules folder. Edit the `modules` table in DB and remove the module from there.  If you are using a docker - recreate the docker container. Re-install the module.
 
 #### — 'File /modules/modulename/js/laroute.js does not exist' or 'File /modules/modulename/css/module.css does not exist'
 
