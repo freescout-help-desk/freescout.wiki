@@ -20,6 +20,7 @@
 1. If emails are still not being fetched try to clear cache.
 1. If your mail server does not like frequent connections try to increase "Fetch Mail Schedule" option in "Manage » Settings » Mail Settings".
 1. Make sure that something does not mark emails as "READ" in your mail server. Background fetching fetches only unread emails ([see this issue](https://github.com/freescout-help-desk/freescout/issues/3694#issuecomment-1896384591)).
+1. If you've accidentally changed `APP_KEY` in the .env file you'll need to re-enter and re-save all passwords, including passwords for Mailbox IMAP/POP3.
 
 # Common Issues
 
