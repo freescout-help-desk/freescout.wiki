@@ -12,6 +12,7 @@
 # Troubleshooting Fetching
 1. Check **Fetching Emails** errors in "Manage » Logs".
 1. Check **fetch-emails.log** in "Manage » Logs » App Logs".
+1. Check errors in **laravel** logs in "Manage » Logs » App Logs".
 1. Try to disable "Validate Certificate" option in Fetching settings.
 1. If your mail server requires "TLS" Encryption try "TLS (+StartTLS)" and vice versa.
 1. Go to "Manage » System » Tools", click "Fetch Emails" and check the output. You can also set "Debug" checkbox to see full IMAP communication log.
