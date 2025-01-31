@@ -89,6 +89,7 @@ Use this method only if you can not use console or GIT.
 ## Troubleshooting
 
 First thing you need to do in case of some problems is to check logs in `/storage/logs`.
+If the error still persists just to update again.
 
 **Application does not work after updating**
 
