@@ -79,6 +79,10 @@ See the solution [here](https://github.com/freescout-help-desk/freescout/issues/
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/4175#issuecomment-2293605167).
 
+— **stream_socket_client(): php_network_getaddresses: getaddrinfo failed: Temporary failure in name resolution**
+
+Try [this](https://stackoverflow.com/a/6275627).
+
 # Checking EML file
 
 If you have EML file of an email and would like to check how FreeScout would parse it do the following:
