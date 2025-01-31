@@ -71,11 +71,11 @@ Also adjusting the `APP_FETCHING_BUNCH_SIZE` parameter in the .env file may help
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/2591#issuecomment-1434150716) and discussion [here](https://github.com/freescout-help-desk/freescout/issues/3345).
 
-— **Error: Unexpected characters at end of address**
+— **Unexpected characters at end of address**
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/1999#issuecomment-1774142197).
 
-— **Error: internal error: Bad token (expecting date specification)**
+— **internal error: Bad token (expecting date specification)**
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/4175#issuecomment-2293605167).
 
