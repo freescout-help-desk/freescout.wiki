@@ -95,6 +95,10 @@ If the error still persists just to update again.
 
 Try to clear cache via the option 4: https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache
 
+**'Class "NNN\Providers\NnnServiceProvider" not found' after update**
+
+See [this](https://github.com/freescout-help-desk/freescout/issues/4366#issuecomment-2495993397).
+
 **If self-updater script hits your hosting's `PHP memory size` limit or `PHP max execution time**
 
 - Try to update again.
