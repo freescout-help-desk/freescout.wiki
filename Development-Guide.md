@@ -113,6 +113,7 @@ php artisan freescout:after-app-update
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-help-desk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
 * `where()` conditions are always case-sensitive in PostgreSQL and case-insensitive in MySQL;
 * When a string containing `\u0000` symbol is saved to DB, PostgreSQL truncates the string starting from this symbol ([#3485](https://github.com/freescout-help-desk/freescout/issues/3485#issuecomment-1790377596)). To avoid this the string need to be sanitized before saving to DB: `\Helper::sqlSatinizeString($string)`;
+* All fields should have a name: `\DB::raw("GROUP_CONCAT(emails.email SEPARATOR ', ') as emails")`
 
 ## Additional Information
 
