@@ -32,7 +32,7 @@ So here can be issues of two kinds:
 
 ### 1.2. Possible Issues
 
-— **System emails, invites to support agents or replies to customers are garbled**
+— **System emails, invites to support agents or replies to customers are garbled or sent as HTML code**
 
 This may happen when you are using "PHP's mail() function" or "sendmail" as a sending method in "Manage » Settings » Mail Settings". In this case change sending method to your SMTP server. See [this issue](https://github.com/freescout-help-desk/freescout/issues/3208).
 
