@@ -234,6 +234,10 @@ It means that the external system sends an auto-reply but does not add a special
 
 It can be done via [Workflows Module](https://freescout.net/module/workflows/).
 
+### Incoming auto replies are changing ticket status to Pending.
+
+It's [by design](https://github.com/freescout-help-desk/freescout/issues/4598#issuecomment-2679162829).
+
 ### The Search shows more conversations than I see in the mailbox
 
 The Search by default shows also Deleted conversations - this can be adjusted using "State" filter in the Search.
