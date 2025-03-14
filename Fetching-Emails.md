@@ -94,6 +94,8 @@ php artisan freescout:parse-eml
 
 # Mail Providers Configuration
 
+You can connect FreeScout to any mail provider. Below you can find instructions for some popular mail providers.
+
 ## Google Workspace (G Suite)
 Syncing via oAuth is not possible.
 
