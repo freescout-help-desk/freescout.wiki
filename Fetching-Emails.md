@@ -1,7 +1,7 @@
 * [Troubleshooting Fetching](#troubleshooting-fetching)
 * [Common Issues](#common-issues)
 * [Checking EML file](#checking-eml-file)
-* [Mail Providers Configuration](#mail-providers-configuration)
+* [Popular Mail Providers Configuration](#popular-mail-providers-configuration)
 * - [Google Workspace (G Suite)](#google-workspace-g-suite)
 * - [Gmail](#gmail)
 * - [Microsoft 365 Office Exchange](#microsoft-365-office-exchange)
@@ -92,7 +92,7 @@ If you have EML file of an email and would like to check how FreeScout would par
 php artisan freescout:parse-eml
 ```
 
-# Mail Providers Configuration
+# Popular Mail Providers Configuration
 
 You can connect FreeScout to any mail provider. Below you can find instructions for some popular mail providers.
 
