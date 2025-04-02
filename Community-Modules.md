@@ -17,7 +17,7 @@
 * [Freemius Integration](https://github.com/Creative-Motion-Development/freemius-module)
 * [WordPress Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
-* [Knowledge Base API](https://github.com/jtorvald/freescout-knowledge-api)
+* [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
