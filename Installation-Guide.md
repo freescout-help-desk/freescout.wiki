@@ -743,3 +743,13 @@ _Also see [FreeScout FAQ](https://github.com/freescout-help-desk/freescout/wiki/
 ### — Emails from some customers are not joined into conversations
 
 FreeScout checks `References` header and special marker in the body of the email to join incoming emails into conversations (see [this issue](https://github.com/freescout-help-desk/freescout/issues/4277)).
+
+### — Database size on the disk suddenly became too big
+
+Run the following queries:
+```
+DELETE FROM activity_logs;
+OPTIMIZE TABLE activity_logs;
+
+OPTIMIZE TABLE polycast_events;
+```
