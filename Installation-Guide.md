@@ -753,3 +753,12 @@ OPTIMIZE TABLE activity_logs;
 
 OPTIMIZE TABLE polycast_events;
 ```
+
+### — External script or widget does not work when embedded into some FreeScout page due to Content Security Policy (CSP) errors
+
+Open browser console and check Content Security Policy errors. Add the following parameter to the .env file listing all the domains (separating them with the space) mentioned in those errors:
+```
+APP_CSP_SCRIPT_SRC="external-domain.org some-other-domain.org"
+```
+
+After that clear cache.
