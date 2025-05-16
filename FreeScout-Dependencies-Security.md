@@ -7,6 +7,12 @@ Below is the list of known security issues in dependencies along with the inform
 ## laravel/framework
 
 ```
+Laravel environment manipulation via query string
+https://github.com/advisories/GHSA-gv7v-rgg6-548h
+```
+_Fix: [f411f8c](https://github.com/freescout-help-desk/freescout/commit/f411f8cf5a5f60b4dad71900560072ac62997a66)_
+
+```
 RCE vulnerability in "cookie" session driver
 https://blog.laravel.com/laravel-cookie-security-releases
 ```
