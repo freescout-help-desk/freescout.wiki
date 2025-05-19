@@ -762,3 +762,7 @@ APP_CSP_SCRIPT_SRC="external-domain.org some-other-domain.org"
 ```
 
 After that clear cache.
+
+### — Receiving "The page has expired due to inactivity" upon login
+
+Probably you are using HTTP protocol for your FreeScout instance and most likely you have `SESSION_SECURE_COOKIE=true` in your .env file. Just remove this parameter and clear cache.
