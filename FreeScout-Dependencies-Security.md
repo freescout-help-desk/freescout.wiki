@@ -112,7 +112,7 @@ _Fix: [6bb91df7](https://github.com/freescout-helpdesk/freescout/commit/6bb91df7
 Stored XSS in Laravel Translation Manager
 https://github.com/barryvdh/laravel-translation-manager/security/advisories/GHSA-j226-63j7-qrqh
 ```
-_Fix: [61335476](https://github.com/freescout-help-desk/freescout/commit/570e3b9932b1fc1a0fc9158f99c2f3d5044cc576)_
+_Fix: [570e3b9](https://github.com/freescout-help-desk/freescout/commit/570e3b9)_
 
 ```
 Possibility for Denial of Service by overwriting PHP files with language export
