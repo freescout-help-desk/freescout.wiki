@@ -53,6 +53,8 @@ This error may happen if your server can not resolve your mail server host name 
 
 Make sure that you don't have any forwardings, routings or autoresponders configured in the email account which you connect to FreeScout (same applies to support agent emails). As it may cause infinite email loops like in [this](https://github.com/freescout-help-desk/freescout/issues/1697#issuecomment-1031719221) or [this case](https://github.com/freescout-help-desk/freescout/issues/4143#issuecomment-2252093100).
 
+The issue also may happen due to misspelled recipient's address - in [such cases](https://github.com/freescout-help-desk/freescout/issues/870#issuecomment-786477909) try to find the exact error message under "Outgoing Emails" (in the dropdown) or in "Manage » Logs » Send Errors".
+
 ## 2. If emails are sent but not delivered to the recipient
 
 If you are using your own mail server, sometimes email service providers (especially Yahoo and Hotmail/Outlook/Live) may start to reject emails sent by your mailing server. Here is the list of common issues and solutions.
