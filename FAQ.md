@@ -269,7 +269,7 @@ Also feel free to enable the following option in Mailbox settings:
 
 ### How can I prefill To and Subject fields when creating a conversation?
 
-You can do it via GET parameters: `/mailbox/1/new-ticket?to=test@example.org&subject=Test`
+You can do it via GET parameters: `/mailbox/1/new-ticket?to=test1@example.org,test2@example.org&subject=Test`
 
 ### How to convert phone conversation into email conversation?
 
