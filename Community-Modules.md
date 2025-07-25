@@ -15,6 +15,7 @@
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
 * [Freemius Integration](https://github.com/presswizards/Freemius)
+* [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
 * [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
