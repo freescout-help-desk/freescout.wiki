@@ -23,6 +23,7 @@
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
+* [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
