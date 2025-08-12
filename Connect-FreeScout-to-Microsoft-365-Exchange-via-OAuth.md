@@ -1,5 +1,7 @@
 _If you need to connect a shared Microsoft 365 mailbox to FreeScout you need to apply a Business Basic license to the shared Microsoft 365 mailbox (or Microsoft Exchange Online Plan 1 license - read more [here](https://github.com/freescout-help-desk/freescout/issues/3919))._
 
+_Make sure that your FreeScout uses HTTPS protocol, otherwise you'll be unable to connect it to Microsoft Office 365 as it requires HTTPS Redirect URI. You can change protocol in your FreeScout via `APP_URL` parameter in the .env file and after that configure HTTPS on your server (see [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#6-configuring-web-server))._
+
 ## Sending Emails
 Sending and fetching emails works via the same Microsoft Exchange app (you don't need to create two different Microsoft Exchange apps). Instructions on how to create and configure the app are provided below in "Fetching Emails" section.
 
