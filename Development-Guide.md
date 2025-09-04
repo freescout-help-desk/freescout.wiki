@@ -109,7 +109,7 @@ php artisan freescout:after-app-update
   * In commands executed by cron better to avoid `$this->confirm()` as in some cases it may get stuck if vendor/symfony/console/Application.php does not determine that the command is executed by cton.
 
 #### PostgreSQL
-* To avoid `column "..." must appear in the GROUP BY clause` error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
+* To avoid "_column "..." must appear in the GROUP BY clause_" error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-help-desk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
 * `where()` conditions are always case-sensitive in PostgreSQL and case-insensitive in MySQL;
 * When a string containing `\u0000` symbol is saved to DB, PostgreSQL truncates the string starting from this symbol ([#3485](https://github.com/freescout-help-desk/freescout/issues/3485#issuecomment-1790377596)). To avoid this the string need to be sanitized before saving to DB: `\Helper::sqlSatinizeString($string)`;
