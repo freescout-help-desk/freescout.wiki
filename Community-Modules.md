@@ -28,7 +28,8 @@
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
-* [Shopify Integration](https://scoutify.app)
+* [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify)
+* [Shopify Integration](https://scoutify.app) (Paid)
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
