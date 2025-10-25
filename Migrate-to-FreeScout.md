@@ -1,3 +1,5 @@
+> If you need to migrate from Help Scout you can use [Help Scout to FreeScout Migration Module](https://github.com/freescout-help-desk/freescout/wiki/Community-Modules).
+
 You can migrate to FreeScout basically from any helpdesk using [Help Desk Migration Service](https://help-desk-migration.com/freescout/).
 
 To migrate you will need to install the **latest version** of the [API & Webhooks Module](https://freescout.net/module/api-webhooks) (**make sure to install the latest version, otherwise migration may not work properly**).
