@@ -20,6 +20,7 @@
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
 * [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
+* [Help Scout to FreeScout Migration Tool]https://github.com/Joelhaggar/helpscout_to_freescout_migration
 * [WordPress Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
