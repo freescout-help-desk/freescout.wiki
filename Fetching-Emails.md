@@ -83,6 +83,10 @@ See [this](https://github.com/freescout-help-desk/freescout/issues/4175#issuecom
 
 Try [this](https://stackoverflow.com/a/6275627).
 
+— **Emails are not being fetched or fetched with delay when using POP3**
+
+Try to add `APP_USE_NEW_POP3_LIB=true` to the .env file and clear cache. Read more in [this issuethis](https://github.com/freescout-help-desk/freescout/issues/5048).
+
 # Checking EML file
 
 If you have EML file of an email and would like to check how FreeScout would parse it do the following:
