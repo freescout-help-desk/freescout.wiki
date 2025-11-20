@@ -14,6 +14,7 @@
 * [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
+* [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
 * [Freemius Integration](https://github.com/presswizards/Freemius)
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
