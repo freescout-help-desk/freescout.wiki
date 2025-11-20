@@ -5,6 +5,7 @@
 ## Community Modules
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
+* [AI Assistant](https://github.com/nielspeen/AiAssistant) - summarizes conversations with more that N messages and translates threads.
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
