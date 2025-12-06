@@ -52,9 +52,10 @@ The MS365 user you will be using to connect to FreeScout must have a MS365 mailb
 
 ![2022-03-09_17-05-51](https://user-images.githubusercontent.com/40499291/157457902-158b6ef5-ead8-409d-ae35-88d920dff5c0.png)
 
-### Email Adress in Username Field
+### Email Address in Username Field
 
-If needed you can specify email address in Username fields for Fetching and Sending like this:
+If needed you can specify email address in the Username fields for Fetching and Sending like this:
+
 `test@example.org:123-456-789` (where `123-456-789` - oAuth Client ID)
 
 <img width="399" height="51" alt="Image" src="https://github.com/user-attachments/assets/c2af4e3e-6ff4-4632-a9c4-e331d99ebcf0" />
