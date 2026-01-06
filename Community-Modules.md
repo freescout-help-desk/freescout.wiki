@@ -29,6 +29,7 @@
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
+* [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
 * [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify)
