@@ -17,6 +17,8 @@ Here are "Sending Emails" connection details:
 * Port: 587
 * Encryption: TLS
 
+<img width="477" height="372" alt="Image" src="https://github.com/user-attachments/assets/be2c933a-bd5f-4406-9f1f-67d2c3f2d1f9" />
+
 ## Fetching Emails
 
 > Keep in mind that sometimes MS365 mail is experiencing some [technical issues](https://github.com/freescout-help-desk/freescout/issues/2264#issuecomment-1255149413) which may result in errors like `connection setup failed` or `Connected, but no IMAP folders found`.
