@@ -23,7 +23,6 @@
 * [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
-* [WordPress Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
@@ -33,7 +32,7 @@
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
 * [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify)
-* [Shopify Integration](https://scoutify.app) (Paid)
+* [Shopify Integration](https://scoutify.app)
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
