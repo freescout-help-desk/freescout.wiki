@@ -37,6 +37,7 @@
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
+* [Ticket Aging Colors](https://github.com/AdamCoffeeOverflow/freescout-ticket-aging-colors)
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
