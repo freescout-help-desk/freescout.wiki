@@ -25,6 +25,7 @@
 * [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
+* [Incoming Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
