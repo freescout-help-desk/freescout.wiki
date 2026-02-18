@@ -9,6 +9,7 @@
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
+* [Automatic Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Block Attachments Downloading](https://github.com/rabsym/freescout-attachment-security)
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/presswizards/FreeScoutGPT) - Open AI integration.
@@ -25,7 +26,6 @@
 * [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
-* [Incoming Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
