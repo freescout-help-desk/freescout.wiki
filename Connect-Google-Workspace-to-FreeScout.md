@@ -37,10 +37,12 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
     - Click "Update", then "Save".
 
 6. Add Test Users.
+
 Your app is the "Testing" publishing status, it allows up to 100 users to authenticate in it (which is enough).
     - Go the "Audience" in the left menu and click **Add users** under "Test users" section and add email of your Google Workspace user.
 
 7. Enable the Gmail API.
+
 To use OAuth with IMAP, the Gmail API must be enabled for your project.
 
     - Go to the Welcome page of Google Cloud: https://console.cloud.google.com/welcome
