@@ -36,7 +36,11 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
     - In the "Manually add scopes" field at the bottom enter **https://mail.google.com/** and click "Add to table". This scope is required for full IMAP, POP, and SMTP access to a user's mailbox.
     - Click "Update", then "Save".
 
-5. In "Fetching Emails" section in FreeScout enter connection details and save settings:
+6. Add Test Users.
+Your app is the "Testing" publishing status, it allows up to 100 users to authenticate in it (which is enough).
+    - Go the "Audience" in the left menu and click **Add users** under "Test users" section and add email of your Google Workspace user.
+
+7. In "Fetching Emails" section in FreeScout enter connection details and save settings:
 * **Protocol**: IMAP
 * **Server**: imap.gmail.com
 * **Port**: 993
