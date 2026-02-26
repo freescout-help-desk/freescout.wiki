@@ -36,15 +36,11 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
     - In the "Manually add scopes" field at the bottom enter **https://mail.google.com/** and click "Add to table". This scope is required for full IMAP, POP, and SMTP access to a user's mailbox.
     - Click "Update", then "Save".
 
-6. Add Test Users.
+6. Add Test Users (your app is the "Testing" publishing status, it allows up to 100 users to authenticate in it - which is enough).
 
-Your app is the "Testing" publishing status, it allows up to 100 users to authenticate in it (which is enough).
     - Go the "Audience" in the left menu and click **Add users** under "Test users" section and add email of your Google Workspace user.
 
-7. Enable the Gmail API.
-
-To use OAuth with IMAP, the Gmail API must be enabled for your project.
-
+7. Enable the Gmail API (to use OAuth with IMAP, the Gmail API must be enabled for your project).
     - Go to the Welcome page of Google Cloud: https://console.cloud.google.com/welcome
     - Go to **APIs & Services > Library**.
     - Search for "**Gmail API**" and select it.
