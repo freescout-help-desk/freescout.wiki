@@ -22,7 +22,7 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 
     - In your new project, navigate to **APIs & Services > OAuth consent screen** using the left-hand menu.
     - Click **Get started** button, enter App Information and click Next button: <img width="539" height="202" alt="2" src="https://github.com/user-attachments/assets/05a5a0dd-40d3-4e42-9b43-c15b098fb280" />
-    - Select "**External**" on the "Audience" step.
+    - Select "**Internal**" on the "Audience" step.
     - Enter email address on "Contact Information" step and finish the process.
 
 4. Configure OAuth client in Google Workspace.
@@ -36,17 +36,13 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
     - In the "Manually add scopes" field at the bottom enter **https://mail.google.com/** and click "Add to table". This scope is required for full IMAP, POP, and SMTP access to a user's mailbox.
     - Click "Update", then "Save".
 
-6. Add Test Users (your app is the "Testing" publishing status, it allows up to 100 users to authenticate in it - which is enough).
-
-    - Go the "Audience" in the left menu and click **Add users** under "Test users" section and add email of your Google Workspace user.
-
-7. Enable the Gmail API (to use OAuth with IMAP, the Gmail API must be enabled for your project).
+6. Enable the Gmail API (to use OAuth with IMAP, the Gmail API must be enabled for your project).
     - Go to the Welcome page of Google Cloud: https://console.cloud.google.com/welcome
     - Go to **APIs & Services > Library**.
     - Search for "**Gmail API**" and select it.
     - Click the Enable button.
 
-8. In "Fetching Emails" section in FreeScout enter connection details and save settings:
+7. In "Fetching Emails" section in FreeScout enter connection details and save settings:
 * **Protocol**: IMAP
 * **Server**: imap.gmail.com
 * **Port**: 993
