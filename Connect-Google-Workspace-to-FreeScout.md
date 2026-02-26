@@ -51,3 +51,22 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 * **Server**: imap.gmail.com
 * **Port**: 993
 * **Encryption**: SSL
+
+### Email Address in Username Field
+
+If needed you can specify email address in the Username fields for Fetching and Sending like this:
+
+`test@example.org:123-456-789` (where `123-456-789` - OAuth Client ID)
+
+<img width="399" height="51" alt="Image" src="https://github.com/user-attachments/assets/c2af4e3e-6ff4-4632-a9c4-e331d99ebcf0" />
+
+## Troubleshooting OAuth Emails Fetching
+
+If you need to debug the process of fetching emails via IMAP & OAuth, add `APP_DEBUG=true` to the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). After that run the following console command which will show the process of interaction between FreeScout and MS365 IMAP server:
+```
+php artisan freescout:fetch-emails
+```
+After that you can also connect via console directly to the Google Workspace IMAP server and pass obtained from `php artisan freescout:fetch-emails` instructions:
+```
+openssl s_client -crlf -connect imap.gmail.com:993
+```
