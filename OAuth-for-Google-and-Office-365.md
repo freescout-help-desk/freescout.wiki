@@ -6,7 +6,7 @@
 
 * [Fetching emails](https://github.com/freescout-help-desk/freescout/wiki/Fetching-Emails#microsoft-365-office-exchange)
 
-### Google G Suite
+### Google Workspace (G Suite)
 
 * [Connect FreeScout to G Suite via OAuth](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)
 
