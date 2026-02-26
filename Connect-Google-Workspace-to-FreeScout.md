@@ -5,3 +5,9 @@
 2) On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
 
 _Note: If you don't want to enable IMAP for everyone for security reasons, you can utilize Organizational Units (OU) to apply different policy settings to different groups of users. For example, you can create an OU called **IMAP Users**, place users there, then select this OU on the left side of the configuration page to override the global policy_
+
+3) In "Fetching Emails" section in FreeScout enter connection details and save settings:
+* **Protocol**: IMAP
+* **Server**: imap.gmail.com
+* **Port**: 993
+* **Encryption**: SSL
