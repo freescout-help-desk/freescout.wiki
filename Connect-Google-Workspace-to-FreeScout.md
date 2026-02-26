@@ -1,16 +1,18 @@
 ## Fetching Emails
 
-1) Create a Project.
+1) Create a Project in Google Cloud Console.
 
-1.1) Go to the [Google Cloud Console](https://console.cloud.google.com/).
+    - Go to the [Google Cloud Console](https://console.cloud.google.com/).
 
-1.2) Sign in with the Google Workspace account that will own the project.
+    - Sign in with the Google Workspace account that will own the project.
 
-3) Click "Select a project" button at the top of the page and select "New Project" . Give it a name and click "Create".
+    - Click "Select a project" button at the top of the page and select "New Project" . Give it a name and click "Create". <img width="537" height="248" alt="1" src="https://github.com/user-attachments/assets/fb8f80f9-13a9-4027-8660-9ea8b6538336" />
 
-<img width="537" height="248" alt="1" src="https://github.com/user-attachments/assets/fb8f80f9-13a9-4027-8660-9ea8b6538336" />
+    - Again click "Select a project" button at the top of the page, select the Organization (if not selected) and select newly created project.
 
-4) Again click "Select a project" button at the top of the page, select the Organization (if not selected) and select newly created project.
+2. Configure the OAuth Consent Screen.
+
+    - In your new project, navigate to **APIs & Services > OAuth consent screen** using the left-hand menu .
 
 1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
 
