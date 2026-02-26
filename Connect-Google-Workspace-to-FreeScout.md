@@ -25,6 +25,11 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
     - Select "**External**" on the "Audience" step.
     - Enter email address on "Contact Information" step and finish the process.
 
+4. Add Required Scopes
+    - Go the "Data Access" in the left menu and click **Add or remove scopes**
+    - In the "Manually add scopes" field at the bottom enter **https://mail.google.com/** and click "Add to table". This scope is required for full IMAP, POP, and SMTP access to a user's mailbox.
+    - Click "Update", then "Save".
+
 4. Configure OAuth client in Google Workspace.
 
     - Click **Create OAuth client** button and enter the following data: <img width="555" height="292" alt="3" src="https://github.com/user-attachments/assets/82e67e2a-910b-4483-b1f3-aadad797594e" />
