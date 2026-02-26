@@ -8,6 +8,8 @@
 
 <img width="537" height="248" alt="1" src="https://github.com/user-attachments/assets/fb8f80f9-13a9-4027-8660-9ea8b6538336" />
 
+4) Again click "Select a project" button at the top of the page, select the Organization (if not selected) and select newly created project.
+
 1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
 
 2) On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
