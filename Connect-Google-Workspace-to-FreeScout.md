@@ -52,7 +52,7 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 * **Port**: 993
 * **Encryption**: SSL
 
-### Email Address in Username Field
+## Email Address in Username Field
 
 If needed you can specify email address in the Username fields for Fetching and Sending like this:
 
