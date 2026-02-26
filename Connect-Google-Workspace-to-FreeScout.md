@@ -1,6 +1,12 @@
 ## Fetching Emails
 
-1) Create a Project in Google Cloud Console.
+1. Enable IMAP in Google Workspace.
+
+    - Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
+    - On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
+_Note: If you don't want to enable IMAP for everyone for security reasons, you can utilize Organizational Units (OU) to apply different policy settings to different groups of users. For example, you can create an OU called **IMAP Users**, place users there, then select this OU on the left side of the configuration page to override the global policy_
+
+2. Create a Project in Google Cloud Console.
 
     - Go to the [Google Cloud Console](https://console.cloud.google.com/).
 
@@ -10,23 +16,21 @@
 
     - Again click "Select a project" button at the top of the page, select the Organization (if not selected) and select newly created project.
 
-2. Configure the OAuth Consent Screen.
+3. Configure the OAuth Consent Screen.
 
     - In your new project, navigate to **APIs & Services > OAuth consent screen** using the left-hand menu.
     - Click **Get started** button, enter App Information and click Next button: <img width="539" height="202" alt="2" src="https://github.com/user-attachments/assets/05a5a0dd-40d3-4e42-9b43-c15b098fb280" />
     - Select "**External**" on the "Audience" step.
     - Enter email address on "Contact Information" step and finish the process.
+
+4. Configure OAuth client in Google Workspace.
+
     - Click **Create OAuth client** button and enter the following data: <img width="555" height="292" alt="3" src="https://github.com/user-attachments/assets/82e67e2a-910b-4483-b1f3-aadad797594e" />
-    - 
+    - In Authorized redirect URIs click "ADD URI"
+    - In the "OAuth client created" window copy "**Client ID**" and paste in FreeScout into **Username** field in "Fetching Emails" for the mailbox. Copy "**Client secret**" and paste into the **Password** field in FreeScout.
+<img width="484" height="454" alt="4" src="https://github.com/user-attachments/assets/9a319ef0-80c6-4005-a31d-a75beec903dd" />
 
-
-1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
-
-2) On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
-
-_Note: If you don't want to enable IMAP for everyone for security reasons, you can utilize Organizational Units (OU) to apply different policy settings to different groups of users. For example, you can create an OU called **IMAP Users**, place users there, then select this OU on the left side of the configuration page to override the global policy_
-
-3) In "Fetching Emails" section in FreeScout enter connection details and save settings:
+5. In "Fetching Emails" section in FreeScout enter connection details and save settings:
 * **Protocol**: IMAP
 * **Server**: imap.gmail.com
 * **Port**: 993
