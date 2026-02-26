@@ -12,7 +12,11 @@
 
 2. Configure the OAuth Consent Screen.
 
-    - In your new project, navigate to **APIs & Services > OAuth consent screen** using the left-hand menu .
+    - In your new project, navigate to **APIs & Services > OAuth consent screen** using the left-hand menu.
+    - Click **Get started** button, enter App Information and click Next button: <img width="539" height="202" alt="2" src="https://github.com/user-attachments/assets/05a5a0dd-40d3-4e42-9b43-c15b098fb280" />
+    - Select "**External**" on the "Audience" step.
+    - Enter email address on "Contact Information" step and finish the process.
+
 
 1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
 
