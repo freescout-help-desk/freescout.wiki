@@ -16,6 +16,8 @@
     - Click **Get started** button, enter App Information and click Next button: <img width="539" height="202" alt="2" src="https://github.com/user-attachments/assets/05a5a0dd-40d3-4e42-9b43-c15b098fb280" />
     - Select "**External**" on the "Audience" step.
     - Enter email address on "Contact Information" step and finish the process.
+    - Click **Create OAuth client** button and enter the following data: <img width="555" height="292" alt="3" src="https://github.com/user-attachments/assets/82e67e2a-910b-4483-b1f3-aadad797594e" />
+    - 
 
 
 1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
