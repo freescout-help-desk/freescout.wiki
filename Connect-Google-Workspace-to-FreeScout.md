@@ -1,5 +1,11 @@
 ## Fetching Emails
 
+1) Go to the [Google Cloud Console](https://console.cloud.google.com/).
+
+2) Sign in with the Google Workspace account that will own the project.
+
+3) Click "Select a project" button at the top of the page and select "New Project" . Give it a name and click "Create".
+
 1) Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
 
 2) On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
