@@ -48,7 +48,7 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 * **Port**: 993
 * **Encryption**: SSL
 
-8. Click "Connect" next to "Google Workspace" in FreeScout and authenticate under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username and Password). **Make sure to authenticate in Google Workspace under mailbox user! Otherwise you will be getting an error**
+8. Click "Connect" next to "Google Workspace" in FreeScout and authenticate under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username and Password). **Make sure to authenticate in Google Workspace under mailbox user! Otherwise you will be getting "status 400" error**
 
 <img width="424" height="324" alt="5" src="https://github.com/user-attachments/assets/ba0b3b40-c753-462b-8c0d-ad703f50c9c0" />
 
