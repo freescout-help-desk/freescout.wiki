@@ -1,0 +1,1 @@
+1. Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
