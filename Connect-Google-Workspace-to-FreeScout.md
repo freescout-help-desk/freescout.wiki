@@ -1,8 +1,10 @@
 ## Fetching Emails
 
-1) Go to the [Google Cloud Console](https://console.cloud.google.com/).
+1) Create a Project.
 
-2) Sign in with the Google Workspace account that will own the project.
+1.1) Go to the [Google Cloud Console](https://console.cloud.google.com/).
+
+1.2) Sign in with the Google Workspace account that will own the project.
 
 3) Click "Select a project" button at the top of the page and select "New Project" . Give it a name and click "Create".
 
