@@ -26,7 +26,7 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 4. Configure OAuth client in Google Workspace.
 
     - Click **Create OAuth client** button and enter the following data: <img width="555" height="292" alt="3" src="https://github.com/user-attachments/assets/82e67e2a-910b-4483-b1f3-aadad797594e" />
-    - In Authorized redirect URIs click "ADD URI"
+    - In Authorized redirect URIs click "ADD URI" and enter https://yourdomain.com/mailbox/oauth (_make sure to change the domain to yours_).
     - In the "OAuth client created" window copy "**Client ID**" and paste in FreeScout into **Username** field in "Fetching Emails" for the mailbox. Copy "**Client secret**" and paste into the **Password** field in FreeScout. <img width="484" height="454" alt="4" src="https://github.com/user-attachments/assets/9a319ef0-80c6-4005-a31d-a75beec903dd" />
 
 5. In "Fetching Emails" section in FreeScout enter connection details and save settings:
