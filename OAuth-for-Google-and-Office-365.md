@@ -8,7 +8,7 @@
 
 ### Google Workspace (G Suite)
 
-* [Connect FreeScout to G Suite via OAuth](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)
+* [Connect FreeScout to Google Workspace via OAuth](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Google-Workspace)
 
 * [Sending emails](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails#gmail)
 
