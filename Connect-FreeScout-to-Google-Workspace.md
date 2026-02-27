@@ -63,7 +63,7 @@ Client Secret can be also found in the newly created OAuth Client in "Client sec
 * **Port**: 993
 * **Encryption**: SSL
 
-8. Click "Connect" next to "Google Workspace" in FreeScout and authenticate under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username and Password). **Make sure to authenticate in Google Workspace under mailbox user! Otherwise you will be getting "status 400" error**
+8. Click "Connect" next to "Google Workspace" in FreeScout and authenticate under the user corresponding to the email address your are using for the mailbox in FreeScout ("Connect" button appears only after you enter Username and Password). **Make sure to authenticate in Google Workspace under mailbox user! Otherwise you will be getting "Invalid credentials (Failure) / status:400" error**
 
 <img width="424" height="324" alt="5" src="https://github.com/user-attachments/assets/ba0b3b40-c753-462b-8c0d-ad703f50c9c0" />
 
@@ -85,6 +85,10 @@ After that you can also connect via console directly to the Google Workspace IMA
 ```
 openssl s_client -crlf -connect imap.gmail.com:993
 ```
+
+#### Invalid credentials (Failure)
+
+It means you've connected to Google Workspace OAuth via Google Workspace user whose email is different from mailbox's email address.
 
 #### If your FreeScout can't connect via IMAP anymore: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}
 
