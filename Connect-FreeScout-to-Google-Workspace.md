@@ -82,3 +82,7 @@ After that you can also connect via console directly to the Google Workspace IMA
 ```
 openssl s_client -crlf -connect imap.gmail.com:993
 ```
+
+#### If your FreeScout can't connect via IMAP anymore: imap_open(): Couldn't open stream {imap.gmail.com:993/imap/novalidate-cert/ssl}
+
+Sometimes Google can ban your server's IP address - see [this issue](https://github.com/freescout-help-desk/freescout/issues/3272#issuecomment-1680285260). In this case contact Google support.
