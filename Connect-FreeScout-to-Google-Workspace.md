@@ -1,5 +1,17 @@
 _Make sure that your FreeScout uses HTTPS protocol, otherwise you may be unable to connect it to Google Workspace as it requires **Authorized redirect URI**. You can change protocol in your FreeScout via `APP_URL` parameter in the .env file and after that configure HTTPS on your server (see [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#6-configuring-web-server))._
 
+## Sending Emails
+
+Sending and fetching emails works via the same Google Cloud Console OAuth client (you don't need to create two different OAuth clients). Instructions on how to create and configure the OAuth client are provided below in "Fetching Emails" section.
+
+_Keep in mind that invitations to users are sent not on behalf of some mailbox but using global "System Emails" settings under "Manage > Mail Settings". And System Emails can't be sent via OAuth - use some SMTP server with login/password authentication._
+
+Here are "Sending Emails" connection details:
+* Protocol: SMTP
+* Server: smtp.gmail.com
+* Port: 465
+* Encryption: SSL
+
 ## Fetching Emails
 
 1. Enable IMAP in Google Workspace.
