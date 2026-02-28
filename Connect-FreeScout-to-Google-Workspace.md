@@ -16,7 +16,8 @@ Here are "Sending Emails" connection details:
 
 1. Enable IMAP in Google Workspace.
 
-    - Login to [Google Admin Console](https://admin.google.com/), and navigate to **Apps > Google Workspace > Gmail**.
+    - Login to [Google Admin Console](https://admin.google.com/) under any of your Google Workspace administrators.
+    - Navigate to **Apps > Google Workspace > Gmail**.
     - On the **End User Access** page, ensure that the option **Enable IMAP access for all users** is set to **On**. If it is set to **Off**, you can select the **Edit** button on the right side and change the value.
 _Note: If you don't want to enable IMAP for everyone for security reasons, you can utilize Organizational Units (OU) to apply different policy settings to different groups of users. For example, you can create an OU called **IMAP Users**, place users there, then select this OU on the left side of the configuration page to override the global policy_
 
@@ -52,7 +53,7 @@ Client Secret can be also found in the newly created OAuth Client in "Client sec
     - Click "Update", then "Save".
 
 6. Enable the Gmail API (to use OAuth with IMAP, the Gmail API must be enabled for your project).
-    - Go to the Welcome page of Google Cloud: https://console.cloud.google.com/welcome
+    - Go to the Welcome page of Google Cloud (https://console.cloud.google.com/welcome) and make sure you are logged in as Google Workspace administrator.
     - Go to **APIs & Services > Library**.
     - Search for "**Gmail API**" and select it.
     - Click the Enable button.
