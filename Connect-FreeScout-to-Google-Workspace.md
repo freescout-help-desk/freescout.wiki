@@ -25,7 +25,7 @@ _Note: If you don't want to enable IMAP for everyone for security reasons, you c
 
     - Go to the [Google Cloud Console](https://console.cloud.google.com/).
 
-    - Sign in with the Google Workspace account that will own the project.
+    - Sign in with the Google Workspace account that will own the project. It can be any of your Google Workspace administrators.
 
     - Click "Select a project" button at the top of the page and select "New Project" . Give it a name and click "Create". <img width="537" height="248" alt="1" src="https://github.com/user-attachments/assets/fb8f80f9-13a9-4027-8660-9ea8b6538336" />
 
