@@ -4,7 +4,9 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
+
 ***
+
 
 > **CVE-2026-25129: Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows**
 >
