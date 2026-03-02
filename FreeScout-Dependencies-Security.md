@@ -9,8 +9,8 @@ Below is the list of known security issues in dependencies along with the inform
 > **Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/93
-
-_Fix: [4b67a88](https://github.com/freescout-help-desk/freescout/commit/4b67a88227bb61248efcae9e89dfca28d32229b3)_
+> 
+> _Fix: [4b67a88](https://github.com/freescout-help-desk/freescout/commit/4b67a88227bb61248efcae9e89dfca28d32229b3)_
 
 _Before November 20225:_
 ***
