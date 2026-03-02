@@ -5,6 +5,11 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> **Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows**
+>
+> https://github.com/freescout-help-desk/freescout/security/dependabot/95
+> 
+> _Fix: [2919365](https://github.com/freescout-help-desk/freescout/commit/2919365ca0ba194b5dc470e57646705a0899b80b)_
 
 > **PHPUnit Vulnerable to Unsafe Deserialization in PHPT Code Coverage Handling**
 >
