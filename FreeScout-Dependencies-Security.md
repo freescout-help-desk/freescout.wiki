@@ -4,7 +4,18 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
-## laravel/framework
+***
+
+> **Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass**
+>
+> https://github.com/freescout-help-desk/freescout/security/dependabot/93
+
+_Fix: [4b67a88](https://github.com/freescout-help-desk/freescout/commit/4b67a88227bb61248efcae9e89dfca28d32229b3)_
+
+_Before November 20225:_
+***
+
+#### laravel/framework
 
 ```
 Laravel environment manipulation via query string
@@ -72,7 +83,7 @@ https://github.com/advisories/GHSA-w68r-5p45-5rqp
 ```
 _Fix: [21d86327](https://github.com/freescout-helpdesk/freescout/commit/21d86327)_
 
-## symfony/http-foundation
+#### symfony/http-foundation
 
 ```
 CVE-2019-10913: Reject invalid HTTP method overrides
@@ -89,7 +100,7 @@ https://symfony.com/cve-2019-18888
 ```
 _Fix: [c6b50b2c](https://github.com/freescout-helpdesk/freescout/commit/c6b50b2c)_
 
-## symfony/http-kernel
+#### symfony/http-kernel
 
 ```
 CVE-2022-24894: CVE-2022-24894: Prevent storing cookie headers in HttpCache
@@ -106,7 +117,7 @@ https://symfony.com/cve-2019-18887
 ```
 _Fix: [6bb91df7](https://github.com/freescout-helpdesk/freescout/commit/6bb91df7)_
 
-## barryvdh/laravel-translation-manager
+#### barryvdh/laravel-translation-manager
 
 ```
 Stored XSS in Laravel Translation Manager
@@ -120,7 +131,7 @@ https://github.com/advisories/GHSA-w68r-5p45-5rqp
 ```
 _Fix: [61335476](https://github.com/freescout-helpdesk/freescout/commit/61335476)_
 
-## webklex/laravel-imap
+#### webklex/laravel-imap
 
 ```
 CVE-2023-35169: php-imap vulnerable to RCE through a directory traversal vulnerability
@@ -128,7 +139,7 @@ https://github.com/advisories/GHSA-47p7-xfcc-4pv9
 ```
 _Fix: [d62bf49e](https://github.com/freescout-helpdesk/freescout/commit/d62bf49e)_
 
-## webklex/php-imap
+#### webklex/php-imap
 
 ```
 CVE-2023-35169: php-imap vulnerable to RCE through a directory traversal vulnerability
