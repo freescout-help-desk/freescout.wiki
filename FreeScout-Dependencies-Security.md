@@ -6,11 +6,18 @@ Below is the list of known security issues in dependencies along with the inform
 
 ***
 
+> **PHPUnit Vulnerable to Unsafe Deserialization in PHPT Code Coverage Handling**
+>
+> https://github.com/freescout-help-desk/freescout/security/dependabot/94
+> 
+> _Fix: [c862181](https://github.com/freescout-help-desk/freescout/commit/c8621813b8ee179c184023067de1f9653e02c2e9)_
+
 > **Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/93
 > 
 > _Fix: [4b67a88](https://github.com/freescout-help-desk/freescout/commit/4b67a88227bb61248efcae9e89dfca28d32229b3)_
+
 
 _Before November 20225:_
 ***
