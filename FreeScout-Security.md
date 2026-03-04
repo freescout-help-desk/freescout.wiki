@@ -16,6 +16,6 @@ https://freescout.net/security/vulnerabilities/
 
 ## Report a Security Vulnerability
 
-Report a security vulnerability in the core application: https://github.com/freescout-help-desk/freescout/security
+Report a security vulnerability in the core application: https://github.com/freescout-help-desk/freescout/security/advisories
 
 Report a security vulnerability in a module: https://freescout.net/contact-us/
