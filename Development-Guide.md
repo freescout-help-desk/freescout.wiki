@@ -35,6 +35,8 @@ Here is the [FreeScout Development Process](https://github.com/freescout-help-de
 
 ## GitHub Workflow
 
+If you don't want to deal with GitHub pull requests you can simply share your update as a **[patch](https://stackoverflow.com/questions/5159185/how-to-create-a-git-patch-from-the-uncommitted-changes-in-the-current-working-di)**.
+
 1. **dist** branch is set as a default branch that people see when they visit project's Github page and download a ready to go build (`/vendor` directory is committed in this branch).
 2. Contributors are using **master** branch, where `/vendor` directory is added to .gitignore
 3. Composer lock file is committed, so dependencies can be quickly installed with `composer install --ignore-platform-reqs`.
