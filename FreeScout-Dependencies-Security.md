@@ -8,7 +8,7 @@ Below is the list of known security issues in dependencies along with the inform
 ***
 
 
-> **CVE-2026-25129: Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows**
+> **CVE-2026-25129: PsySH has Local Privilege Escalation via CWD .psysh.php auto-load**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/96
 > 
