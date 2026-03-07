@@ -12,9 +12,9 @@ Customers create conversations by sending emails to the mailbox's email address 
 
 ### Is it possible to have separate contacts/customers per mailbox?
 
-Support agents in FreeScout can see and modify all customers in the system.
+Customers in FreeScout are not divided by mailboxes. and support agents can see and modify all customers in the system.
 
-There is a workaround allowing to hide from non-admins customers from non-visible mailboxes. Set `APP_LIMIT_USER_CUSTOMER_VISIBILITY=true` in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Keep in mind that on pages where customers are being searched or listed this option may reduce the performance if you have quite a lot of conversations.
+There is a way to hide from non-admins customers from non-visible mailboxes. Set `APP_LIMIT_USER_CUSTOMER_VISIBILITY=true` in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Keep in mind that on pages where customers are being searched or listed this option may reduce the performance if you have quite a lot of conversations.
 
 ### How to remove branding from emails to customers
 
