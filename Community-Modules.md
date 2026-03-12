@@ -38,6 +38,7 @@
 * [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify)
 * [Shopify Integration](https://scoutify.app)
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
+* [Smart Search UI](https://github.com/AdamCoffeeOverflow/freescout-Adam-Smart-SearchUI)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
 * [Ticket Aging Colors](https://github.com/AdamCoffeeOverflow/freescout-ticket-aging-colors)
