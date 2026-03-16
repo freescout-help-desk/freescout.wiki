@@ -403,6 +403,10 @@ If you are using NGINX Proxy Manager or any other proxy, disable all kinds of As
 
 No as FreeScout does not allow to execute those files.
 
+### How can I hide admins from mailbox's Assignee dropdown list?
+
+Got to mailbox's "Permissions" and set "Hide from Assign list" checkbox for admins.
+
 ### The Search times out or takes too much time
 
 It means you have a lot of conversations and your server is not powerful enough to search through them:
