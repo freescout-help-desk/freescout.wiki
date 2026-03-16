@@ -419,6 +419,10 @@ See [this](https://github.com/freescout-help-desk/freescout/issues/3992#issuecom
 
 It means your support agents are trying to reply to the email notification from some random email. They should reply from the email address they have in your FreeScout or you should add extra emails to user's "Alternate Emails" on user's profile page.
 
+### How can I hide admins from mailbox Assignee dropdown?
+
+Got to mailbox Permissions and set "Hide from Assign list" checkbox for admins.
+
 ### As number of conversations in my FreeScout grew to few hundred thousands how can I increase FreeScout performance?
 
 This [this discussion](https://github.com/freescout-help-desk/freescout/issues/4069).
