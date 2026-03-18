@@ -12,7 +12,7 @@ And [here](https://github.com/freescout-help-desk/freescout/wiki/Development-Gui
 
 ## Security Advisories Log
 
-https://freescout.net/security-compliance/advisories/
+https://freescout.net/security/advisories/
 
 ## Report a Security Vulnerability
 
