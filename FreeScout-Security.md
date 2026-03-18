@@ -10,9 +10,9 @@ Dependencies Security: https://github.com/freescout-help-desk/freescout/wiki/Fre
 
 And [here](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy) you can read how FreeScout Team ensures application dependencies security.
 
-## Security Vulnerabilities Log
+## Security Advisories Log
 
-https://freescout.net/security/vulnerabilities/
+https://freescout.net/security-compliance/advisories/
 
 ## Report a Security Vulnerability
 
