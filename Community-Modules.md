@@ -45,3 +45,4 @@
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
+* [WooCommerce My Account](https://github.com/OneTwo3D/freescout-woocommerce-myaccount) - A WordPress plugin that lets WooCommerce customers read and reply to FreeScout support tickets and browse the knowledge base directly from the My Account.
