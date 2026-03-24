@@ -240,6 +240,10 @@ It can be done via [Workflows Module](https://freescout.net/module/workflows/).
 
 The Search by default shows also Deleted conversations - this can be adjusted using "State" filter in the Search.
 
+### How can I search conversations by number?
+
+Prepend conversation number with `#` when searching, for example: `#12345`.
+
 ### Can't add to CC extra mailbox when replying to an email notification.
 It's a known limitation. See [this](https://github.com/freescout-help-desk/freescout/issues/2251).
 
