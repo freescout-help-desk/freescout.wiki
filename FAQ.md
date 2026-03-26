@@ -215,7 +215,7 @@ See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/files
 
 ### FreeScout attachments are available via direct link
 
-See [this](https://github.com/freescout-help-desk/freescout/issues/308#issuecomment-582722689).
+Attachments **have** to be publicly accessible. If we make attachments non-publicly accessible, your customers will be unable to download your attachments or view embedded images in received emails.
 
 ### Auto replies are not being sent
 
