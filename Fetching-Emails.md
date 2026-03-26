@@ -26,6 +26,10 @@
 
 # Common Issues
 
+— **Error: connection setup failed: Authentication failed**
+
+It means something is not OK with verifying peer during while connecting to the mail server. Try to set `APP_CURL_SSL_VERIFYPEER=false` in the .env file and clear cache. Please note that this reduces security, so proceed at your own risk.
+
 — **imap_open(): Couldn't open stream {example.org:143/imap/novalidate-cert}. TLS/SSL failure for example.org: SSL negotiation failed**
 
 Try to change TLS to SSL or vice versa (https://stackoverflow.com/a/72376387). Also see the solution [here](https://github.com/freescout-help-desk/freescout/issues/2591#issuecomment-1434150716).
