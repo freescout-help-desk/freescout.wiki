@@ -109,6 +109,7 @@ php artisan freescout:after-app-update
   * Datepicker with `enableTime` option enabled may return non-standard value (`2023-12-14T11:25`), standard is `2023-12-14 11:25`. To avoid Carbon "unexpected data found" error `\Helper::sanitizeDatepickerDatetime()` function should be used.
   * `shell_exect()` should be executed via `\Helper::shellExec()`.
   * In commands executed by cron better to avoid `$this->confirm()` as in some cases it may get stuck if vendor/symfony/console/Application.php does not determine that the command is executed by cton.
+  * When printing raw text in templates via `{!! $text !!}` use `safe_raw_html()` and `__safe_raw_html()` to strip unsafe tags: `{!! safe_raw_html($text) !!}`.
 
 #### PostgreSQL
 * To avoid "_column "..." must appear in the GROUP BY clause_" error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
