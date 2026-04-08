@@ -698,6 +698,12 @@ Content-type: text/html; charset=UTF-8
 
 See the solution [here](https://github.com/freescout-help-desk/freescout/issues/2196#issuecomment-1243644580).
 
+### — Error 500 when accessing files in /storage/uploads/
+
+The following message will be present in the server log: `/public/storage/.htaccess: Invalid command '<FilesMatch', perhaps misspelled or defined by a module not included in the server configuration`.
+
+It means you are using Apache and `mod_headers` is not enabled - enable it in your Apache.
+
 ### — "More than 'max_user_connections' active connections" error
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/2906#issuecomment-1506636726).
