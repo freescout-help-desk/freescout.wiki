@@ -16,6 +16,8 @@ Customers in FreeScout are not divided by mailboxes and support agents can see a
 
 And there is a way to hide from non-admins customers from non-visible mailboxes. Set `APP_LIMIT_USER_CUSTOMER_VISIBILITY=true` in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Keep in mind that on pages where customers are being searched or listed this option may reduce the performance if you have quite a lot of conversations.
 
+Customers are not duplicated and not stored on a per-mailbox basis, instead there is *one table* containing *all* customers. And if some support agent wants to send a message to the invisible yet customer, the conversation is being created and that customer becomes visible to the support agent.
+
 ### How to remove branding from emails to customers
 
 ![2024-05-06_20-14-31](https://github.com/freescout-help-desk/freescout/assets/40499291/c594449b-08a4-489a-abfe-5fe6cc6e1164)
