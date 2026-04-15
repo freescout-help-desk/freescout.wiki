@@ -778,3 +778,7 @@ After that clear cache.
 ### — Receiving "The page has expired due to inactivity" upon login
 
 Probably you are using HTTP protocol for your FreeScout instance and most likely you have `SESSION_SECURE_COOKIE=true` in your .env file. Just remove this parameter and clear cache.
+
+### —  Untrusted Host "xxx.xxx.xxx.xxx"
+
+Add the following to your .env file and clear cache: `TRUSTED_HOSTS ='^(127.0.0.1|localhost|xxx.xxx.xxx.xxx)$'`
