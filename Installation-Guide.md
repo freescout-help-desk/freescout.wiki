@@ -781,4 +781,4 @@ Probably you are using HTTP protocol for your FreeScout instance and most likely
 
 ### —  Untrusted Host "xxx.xxx.xxx.xxx"
 
-Add the following to your .env file and clear cache: `TRUSTED_HOSTS ='^(127.0.0.1|localhost|xxx.xxx.xxx.xxx)$'`
+Add the following to your .env file and clear cache: `APP_TRUSTED_HOSTS='127.0.0.1,localhost,xxx.xxx.xxx.xxx)$'`
