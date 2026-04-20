@@ -8,25 +8,25 @@ Below is the list of known security issues in dependencies along with the inform
 ***
 
 
-> **CVE-2026-25129: PsySH has Local Privilege Escalation via CWD .psysh.php auto-load**
+> **[psy/psysh] CVE-2026-25129: PsySH has Local Privilege Escalation via CWD .psysh.php auto-load**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/96
 > 
 > _Fix: [e76b683](https://github.com/freescout-help-desk/freescout/commit/e76b683d8516fde524dfe22e1cb4e466a73108cd)_
 
-> **CVE-2026-24739: Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows**
+> **[symfony/process] CVE-2026-24739: Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/95
 > 
 > _Fix: [2919365](https://github.com/freescout-help-desk/freescout/commit/2919365ca0ba194b5dc470e57646705a0899b80b)_
 
-> **CVE-2026-24765: PHPUnit Vulnerable to Unsafe Deserialization in PHPT Code Coverage Handling**
+> **[phpunit/phpunit] CVE-2026-24765: PHPUnit Vulnerable to Unsafe Deserialization in PHPT Code Coverage Handling**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/94
 > 
 > _Fix: [c862181](https://github.com/freescout-help-desk/freescout/commit/c8621813b8ee179c184023067de1f9653e02c2e9)_
 
-> **CVE-2025-64500: Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass**
+> **[symfony/http-foundation] CVE-2025-64500: Symfony's incorrect parsing of PATH_INFO can lead to limited authorization bypass**
 >
 > https://github.com/freescout-help-desk/freescout/security/dependabot/93
 > 
