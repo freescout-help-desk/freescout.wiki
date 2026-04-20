@@ -7,6 +7,11 @@ Below is the list of known security issues in dependencies along with the inform
 
 ***
 
+> **[phpunit/phpunit] GHSA-qrr6-mg7r-m243: PHPUnit has Argument injection via newline in PHP INI values that are forwarded to child processes **
+>
+> https://github.com/advisories/GHSA-qrr6-mg7r-m243
+> 
+> _Fix: [25edceb](https://github.com/freescout-help-desk/freescout/commit/25edcebd770aa92285c7689736138fcc31a6f355)_
 
 > **[psy/psysh] CVE-2026-25129: PsySH has Local Privilege Escalation via CWD .psysh.php auto-load**
 >
