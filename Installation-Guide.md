@@ -779,6 +779,10 @@ After that clear cache.
 
 Probably you are using HTTP protocol for your FreeScout instance and most likely you have `SESSION_SECURE_COOKIE=true` in your .env file. Just remove this parameter and clear cache.
 
-### —  Untrusted Host "xxx.xxx.xxx.xxx"
+### — Untrusted Host "xxx.xxx.xxx.xxx"
 
-Add the following to your .env file and clear cache: `APP_TRUSTED_HOSTS='127.0.0.1,localhost,xxx.xxx.xxx.xxx)$'`
+Add the following to your .env file and clear cache: `APP_TRUSTED_HOSTS='127.0.0.1,localhost,xxx.xxx.xxx.xxx'`
+
+### — Domain or IP address is not allowed
+
+IF you are using Docker you may need to add CIDR to the `APP_REMOTE_HOST_WHITE_LIST`. See [this issue](https://github.com/freescout-help-desk/freescout/issues/5363#issuecomment-4297322622).
