@@ -785,4 +785,10 @@ Add the following to your .env file and clear cache: `APP_TRUSTED_HOSTS='127.0.0
 
 ### — Domain or IP address is not allowed
 
-IF you are using Docker you may need to add CIDR to the `APP_REMOTE_HOST_WHITE_LIST`. See [this issue](https://github.com/freescout-help-desk/freescout/issues/5363#issuecomment-4297322622).
+Add `APP_REMOTE_HOST_WHITE_LIST` parameter to the .env file and crear cache. It's recommended to add both (domain and its IP):
+Example:
+```
+APP_REMOTE_HOST_WHITE_LIST="example.org, 12.34.56.78"
+```
+
+If you are using Docker you may need to add CIDR to the `APP_REMOTE_HOST_WHITE_LIST`. See [this issue](https://github.com/freescout-help-desk/freescout/issues/5363#issuecomment-4297322622).
