@@ -156,9 +156,9 @@ Original message also can not be obtained if conversation has been moved to anot
 
 _URLs of the embedded images in conversations will stay the same. The only way to change URLs is by editing messages in conversations or edit records in `threads` table in database - see [this](https://github.com/freescout-help-desk/freescout/issues/4408#issuecomment-2525209885)._
 
-### Is email deleted from my mail server when I delete in FreeScout?
+### Is email deleted from my mail server when I delete it in FreeScout?
 
-No. It's done by design.
+No. The [GDPR Module](https://freescout.net/module/gdpr/) allows to enable this feature.
 
 ### Why am I receiving "Unable to process your update" email?
 
