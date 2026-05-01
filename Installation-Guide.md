@@ -740,6 +740,8 @@ It means one of two things: either you have incorrect "APP_URL" in the .env file
 
 Such issue existed in old versions of FreeScout when customer using FreeScout was replying to you (see [this issue](https://github.com/freescout-help-desk/freescout/issues/2375)). In order to avoid this issue you need to update your FreeScout to the latest version and ask your customer to do the same.
 
+Also it may happen if you are using two FreeScout instances cloned from each other - see [this issue](https://github.com/freescout-help-desk/freescout/issues/5383#issuecomment-4353359192).
+
 ### — Attachments are showing "Access Denied" message
 
 See [this](https://github.com/freescout-help-desk/freescout/issues/3431#issuecomment-1749636284).
