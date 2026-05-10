@@ -107,19 +107,9 @@ You can connect FreeScout to any mail provider. Below you can find instructions 
 
 ## Google Workspace (G Suite)
 
-* Protocol: IMAP
-* Server: imap.gmail.com
-* Port: 993
-* Username: your-email@gmail.com
-* Password: [App-Specific Password](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)
-* Encryption: SSL
+Follow [this instruction](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Google-Workspace).
 
-1. As G Suite admin in "Apps -> G Suite -> Settings for Gmail -> [End User Access](https://admin.google.com/u/1/ac/apps/gmail/enduseraccess?hl=en)" make sure that **POP and IMAP access** is enabled.
-2. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)). According to G Suite support App Passwords will work forever - this authentication method will not be deprecated in the future.
-3. Log in as a user in Gmail and enable IMAP in `Settings --> Forwarding and POP/IMAP`.
-4. In FreeScout, confirm that the "Encryption" dropdown at `Mailbox Settings --> Connection Settings --> Fetching Emails` is set to "SSL" as opposed to "TLS".
-
-New GSuite accounts may receive the following error: **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-help-desk/freescout/issues/2594) issue). Just wait for a day and it will disappear.
+New Google Wordspace accounts may receive the following error: **imap_open(): Couldn't open stream {imap.gmail.com:993/imap/ssl}. Retrying PLAIN authentication after [ALERT] Please log in via your web browser: support.google.com/mail/acco;** (see [this](https://github.com/freescout-help-desk/freescout/issues/2594) issue). Just wait for a day and it will disappear.
 
 ## Gmail
 Syncing via oAuth is not possible.
