@@ -15,4 +15,4 @@ Create an App Password in "Manage Your Google Account -> Security" ([instruction
 
 Now you can use this App Password as a `Password` in FreeScout's `Sending` and `Fetching` settings.
 
-When entering the App Password make sure not to enter any spaces (the are not needed)
+When entering the App Password make sure not to enter any spaces (the are not needed).
