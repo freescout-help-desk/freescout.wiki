@@ -15,6 +15,7 @@
 * [ChatGPT Integration](https://github.com/presswizards/FreeScoutGPT) - Open AI integration.
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
+* [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [eBay Integration](https://freescout-ebay.mobibean.com/)
