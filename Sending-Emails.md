@@ -63,15 +63,10 @@ Encryption: SSL
 * Username: example@gmail.com
 * Encryption: SSL
 
-Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)).
+Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)). When entering the App Password make sure not to enter any spaces (the are not needed).
 
-#### G Suite
-* SMTP Server: smtp.gmail.com
-* Port: 465
-* Username: example@gmail.com
-* Encryption: SSL
-
-Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-G-Suite-to-FreeScout)).
+#### Google Workspace (G Suite)
+Follow [this instruction](https://github.com/freescout-help-desk/freescout/wiki/Connect-FreeScout-to-Google-Workspace).
 
 #### Microsoft 365 Exchange
 * SMTP Server: smtp.office365.com
