@@ -106,7 +106,6 @@ php artisan freescout:parse-eml
 You can connect FreeScout to any mail provider. Below you can find instructions for some popular mail providers.
 
 ## Google Workspace (G Suite)
-Syncing via oAuth is not possible.
 
 * Protocol: IMAP
 * Server: imap.gmail.com
@@ -131,7 +130,7 @@ Syncing via oAuth is not possible.
 * Password: [App-Specific Password](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)
 * Encryption: SSL
 
-1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
+1. Enable 2-Step Verification, create an App Password and use it in FreeScout ([read more](https://github.com/freescout-help-desk/freescout/wiki/Connect-Gmail-to-FreeScout)). When entering the App Password make sure not to enter any spaces (the are not needed). According to Google support App Passwords will work forever - this authentication method will not be deprecated in the future.
 2. In Gmail enable IMAP in "Settings -> Forwarding and POP/IMAP -> IMAP access".
 
 ### Possible Issues
