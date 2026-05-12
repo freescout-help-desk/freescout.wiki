@@ -567,7 +567,7 @@ Make sure that PHP is able to write to `public/css/builds` and `public/js/builds
 
 If using HTTPS make sure it's properly configured: https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#-if-https-is-configured-but-the-app-is-loading-via-http-instead-of-https
 
-### — I'm receiving "cURL error 28: SSL connection timeout" when checking for updates
+### — I'm receiving "cURL error 28: SSL connection timeout" or "cURL error 60: SSL certificate problem: unable to get local issuer certificate"
 
 It means something is not OK with verifying peer during CURL connection on your server. Try to set `APP_CURL_SSL_VERIFYPEER=false` in the .env file and clear cache. Please note that this reduces security, so proceed at your own risk.
 
