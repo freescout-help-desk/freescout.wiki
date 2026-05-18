@@ -31,6 +31,7 @@
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [Knowledge Base Articles Short URLs](https://github.com/yguerdat/freescout-kb-short-url)
+* [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
