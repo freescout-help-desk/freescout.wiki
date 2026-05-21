@@ -11,6 +11,7 @@
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
 * [Automatic Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Attachments Extra Security](https://github.com/rabsym/freescout-attachment-security)
+* [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
 * [Calendar](https://bit.ly/3RReDEo)
 * [ChatGPT Integration](https://github.com/presswizards/FreeScoutGPT) - Open AI integration.
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
