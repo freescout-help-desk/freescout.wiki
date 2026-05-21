@@ -110,6 +110,7 @@ php artisan freescout:after-app-update
   * `shell_exect()` should be executed via `\Helper::shellExec()`.
   * In commands executed by cron better to avoid `$this->confirm()` as in some cases it may get stuck if vendor/symfony/console/Application.php does not determine that the command is executed by cton.
   * When printing raw text in templates via `{!! $text !!}` use `safe_raw_html()` and `__safe_raw_html()` to strip unsafe tags: `{!! safe_raw_html($text) !!}`.
+  * Do not pass variables by reference (`&`).
 
 #### PostgreSQL
 * To avoid "_column "..." must appear in the GROUP BY clause_" error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
