@@ -5,6 +5,7 @@
 ## Community Modules
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
+* [Add to Kanban Board (Workflow Action)](https://github.com/NeptunedGmbH/freescout-kanban-workflow)
 * [AI Assistant](https://github.com/nielspeen/AiAssistant) - summarizes conversations with more that N messages and translates threads.
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
@@ -30,6 +31,7 @@
 * [Gravity Forms to FreeScout](https://ss88.us/plugins/gravity-forms-freescout)
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
+* [Kanban Auto Refresh](https://github.com/NeptunedGmbH/freescout-kanban-auto-refresh)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [Knowledge Base Articles Short URLs](https://github.com/yguerdat/freescout-kb-short-url)
 * [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
