@@ -6,6 +6,11 @@ Below is the list of known security issues in dependencies along with the inform
 
 
 ***
+> `symfony/routing` **CVE-2026-45065: Symfony has a UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection**
+>
+> https://github.com/advisories/GHSA-72xp-p242-47p9
+> 
+> _Fix: [e2b4151](https://github.com/freescout-help-desk/freescout/commit/e2b4151e788cb0c0a6fcf0c157379202f77b7363)_
 
 > `phpunit/phpunit` **GHSA-qrr6-mg7r-m243: PHPUnit has Argument injection via newline in PHP INI values that are forwarded to child processes**
 >
