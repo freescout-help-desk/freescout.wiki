@@ -209,14 +209,12 @@ When support agent is replying his/her icon is highlighted with the red border:
 
 ### How can I restrict some user to see only tickets assigned to him/her?
 
-It's possible to specify users who can see only conversations assigned to themselves via `APP_SHOW_ONLY_ASSIGNED_CONVERSATIONS` parameter in .env file. Specify a comma separated list of user IDs (user ID can be found in the user profile URL - /users/profile/7) and [clear cache](https://github.com/freescout-helpdesk/freescout/wiki/Clearing-the-Cache).
+There is a "User can see only assigned conversations" option in profiles of non-admin users:
 
-```
-APP_SHOW_ONLY_ASSIGNED_CONVERSATIONS=7,5,31
-```
+<img width="533" height="97" alt="Image" src="https://github.com/user-attachments/assets/7fc777a6-ce3c-4441-bb75-83c609a72bd7" />
 
 Such users will not see UNASSIGNED conversations.
-For such users only Mine folder shows actual number of conversations. This option does not affect admin users.
+For such users only Mine folder shows actual number of conversations.
 Users who can see only assigned conversation can see all customers in the system.
 
 ### How can attachments be stored in Amazon AWS S3?
