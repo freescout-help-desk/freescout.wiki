@@ -38,7 +38,7 @@
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
-* [Organization Portal & Organizations](https://github.com/ASTIN-UA/FreeScout-Organisations)
+* [Organizations & Organization Portal](https://github.com/ASTIN-UA/FreeScout-Organisations)
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
