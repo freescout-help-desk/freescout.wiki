@@ -43,7 +43,7 @@
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
-* [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you — without ever putting them in clear text in an e-mail.
+* [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
 * [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify) - free.
