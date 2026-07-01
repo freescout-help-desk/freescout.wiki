@@ -34,6 +34,8 @@ To install a module:
 
 ![2019-08-20_09-03-02](https://user-images.githubusercontent.com/40499291/63321447-6f4e7900-c329-11e9-95b4-644d2a375c8d.png)
 
+Official modules are not send as ZIP archive by request - they are downloaded via FreeScout instance and when needed updated same way.
+
 ## 3. Installing Custom Modules
 
 Instruction on developing custom modules can be found [here](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development).
