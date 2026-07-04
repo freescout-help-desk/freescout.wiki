@@ -49,7 +49,6 @@
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
 * [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify) - free.
-* [Shopify Integration](https://scoutify.app) - paid.
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Smart Search UI](https://github.com/AdamCoffeeOverflow/freescout-Adam-Smart-SearchUI)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
