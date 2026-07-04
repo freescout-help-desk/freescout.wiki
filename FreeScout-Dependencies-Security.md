@@ -4,6 +4,54 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
+***
+> `laravel/framework` **Laravel Framework: CRLF injection in default email rule**
+>
+> https://github.com/advisories/GHSA-5vg9-5847-vvmq
+> 
+> _Fix: [5f2925ef](https://github.com/freescout-help-desk/freescout/commit/5f2925ef)_
+
+***
+> `symfony/routing` **UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization**
+>
+> https://github.com/advisories/GHSA-h5x3-xfc9-m39h
+> 
+> _Fix: [5f2925ef](https://github.com/freescout-help-desk/freescout/commit/5f2925ef)_
+
+***
+> `guzzlehttp/guzzle` **GHSA-wpwq-4j6v-78m3: Dot-Only Cookie Domains Match All Hosts**
+>
+> https://github.com/advisories/GHSA-wpwq-4j6v-78m3
+> 
+> _Fix: [637fce7d](https://github.com/freescout-help-desk/freescout/commit/637fce7d)_
+
+***
+> `guzzlehttp/guzzle` **GHSA-cwxw-98qj-8qjx: Dot-Only Cookie Domains Match All Hosts**
+>
+> https://github.com/advisories/GHSA-cwxw-98qj-8qjx
+> 
+> _Fix: [e188765c](https://github.com/freescout-help-desk/freescout/commit/e188765c)_
+
+***
+> `guzzlehttp/psr7` **GHSA-34xg-wgjx-8xph: guzzlehttp/psr7 has Host Confusion via Authority Reinterpretation**
+>
+> https://github.com/advisories/GHSA-34xg-wgjx-8xph
+> 
+> _Fix: [5b5ce88a](https://github.com/freescout-help-desk/freescout/commit/5b5ce88a)_
+
+***
+> `guzzlehttp/psr7` **GHSA-hq7v-mx3g-29hw: Reject control and whitespace characters in URI host components**
+>
+> https://github.com/advisories/GHSA-hq7v-mx3g-29hw
+> 
+> _Fix: [7337879a](https://github.com/freescout-help-desk/freescout/commit/7337879a)_
+
+***
+> `guzzlehttp/psr7` **GHSA-vm85-hxw5-5432: Mitigate CRLF Injection in HTTP Start-Line Serialization**
+>
+> https://github.com/advisories/GHSA-vm85-hxw5-5432
+> 
+> _Fix: [adec0de3](https://github.com/freescout-help-desk/freescout/commit/adec0de3)_
 
 ***
 > `symfony/routing` **CVE-2026-45065: Symfony has a UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection**
