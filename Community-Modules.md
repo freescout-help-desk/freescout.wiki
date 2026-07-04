@@ -22,7 +22,6 @@
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
-* [eBay Integration](https://freescout-ebay.mobibean.com/)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
