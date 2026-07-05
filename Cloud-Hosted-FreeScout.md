@@ -3,6 +3,7 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * **[PikaPods](https://freescout.net/pikapods/)** _$2.30/mo_ → [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
 * [AccuWebHosting](https://www.accuwebhosting.com/vps-hosting/freescout) _$4.29/mo_
 * [Zeabur](https://freescout.net/zeabur/) _$5/mo_
+* [Miget](https://deployable.sh/apps/freescout/) _$13/mo_
 * [Hostinger](https://www.hostinger.com/applications/freescout) _$6.49/mo_
 * [elest.io](https://elest.io/pricing) _$10/mo_
 * [Rochen](https://www.rochen.com/web-hosting/) _12.57 EUR/mo_
