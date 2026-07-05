@@ -28,7 +28,6 @@
 * [Freemius Integration](https://github.com/presswizards/Freemius)
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
-* [GPT Pro](https://5starplugins.com/freescout-gpt-pro/)
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Kanban Auto Refresh](https://github.com/NeptunedGmbH/freescout-kanban-auto-refresh)
