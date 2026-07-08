@@ -54,6 +54,6 @@
 * [Ticket Aging Colors](https://github.com/AdamCoffeeOverflow/freescout-ticket-aging-colors)
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - Show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
-* [WhatsApp (via Meta Cloud API)](https://github.com/losimo/freescout-meta-whatsapp)
+* [WhatsApp Integration (via Meta Cloud API)](https://github.com/losimo/freescout-meta-whatsapp)
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
 * [WooCommerce My Account](https://github.com/OneTwo3D/freescout-woocommerce-myaccount) - A WordPress plugin that lets WooCommerce customers read and reply to FreeScout support tickets and browse the knowledge base directly from the My Account.
