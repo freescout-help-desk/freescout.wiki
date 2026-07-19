@@ -134,6 +134,8 @@ See [this](https://github.com/freescout-help-desk/freescout/wiki/Development-Gui
 
 Open a customer profile, add additional email addresses and customers will be merged automatically (only email and conversations will be moved, no customer data is copied/moved).
 
+Or open customer profile and scroll down to the "Merge" button.
+
 ### Show Original window is too slow
 
 The original email is being fetched from the mail server. So performance of the "Original Message" window depends only on the speed of your mail server's IMAP.
