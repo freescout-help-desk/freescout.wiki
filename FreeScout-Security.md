@@ -1,4 +1,4 @@
-FreeScout is built with strong focus on all aspects of cyber security. The software went through a series of security audits and penetration tests, and we continue to check and monitor it's security.
+FreeScout is built with a strong focus on all aspects of cybersecurity. The software undergoes regular security checks and reviews, and we continually monitor its security.
 
 ## Automatic Updates
 
