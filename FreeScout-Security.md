@@ -14,6 +14,10 @@ And [here](https://github.com/freescout-help-desk/freescout/wiki/Development-Gui
 
 https://freescout.net/security/advisories/
 
+## Security Policy
+
+https://github.com/freescout-help-desk/freescout/security/policy
+
 ## Report a Security Vulnerability
 
 Report a security vulnerability in the application core: https://github.com/freescout-help-desk/freescout/security/advisories
