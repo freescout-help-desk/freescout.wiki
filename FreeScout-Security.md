@@ -6,7 +6,7 @@ Configuring automatic updates is [described](https://github.com/freescout-help-d
 
 ## Dependencies Security
 
-Various security tools may show vulnerabilities in dependencies, but it does not mean they exist in the app and can be exploited. [Here](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy) you can read how FreeScout Team ensures application dependencies security.
+Various security scanners may flag vulnerabilities in dependencies, but that does not mean they exist in the application or can be exploited. [Here](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide#maintaining-security-and-laravel-no-upgrade-policy) you can read how FreeScout Team ensures application dependencies security.
 
 Dependencies Security Log: https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Dependencies-Security
 
