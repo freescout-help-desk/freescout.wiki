@@ -269,7 +269,7 @@ server {
         add_header Content-disposition "attachment; filename=$2";
         default_type application/octet-stream;
     }	
-    location ~* ^/(?:css|fonts|img|installer|js|modules|[^\\\]+\..*)$ {
+    location ~* ^/(?:css|fonts|img|audio|installer|js|modules|[^\\\]+\..*)$ {
         expires 1M;
         access_log off;
         add_header Cache-Control "public";
