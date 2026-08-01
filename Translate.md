@@ -31,4 +31,4 @@ If after switching to the newly added language you receive "File '/public/js/fla
 
 ## Troubleshooting
 
-If some string or modules are missing after importing translations, it means the process of importing could fail due to memory or script execution time limits of your server.
+If some string or modules are missing after importing translations, it means the process of importing could fail due to memory limits or script execution time limits of your server.
