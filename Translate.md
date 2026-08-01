@@ -28,3 +28,7 @@ If after switching to the newly added language you receive "File '/public/js/fla
 1. Add translations for words/phrases you want to change.
 1. Click "Back" button.
 1. Click "Publish translations".
+
+## Troubleshooting
+
+If some string or modules are missing after importing translations, it means the process of importing could fail due to memory or script execution time limits of your server.
