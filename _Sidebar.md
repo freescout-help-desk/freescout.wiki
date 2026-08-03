@@ -8,7 +8,7 @@
 * [Requirements](https://github.com/freescout-help-desk/freescout#requirements)
 * [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
 * [Cloud Hosted](https://freescout.net/cloud-hosted/)
-* [Choosing a Server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)
+* [Hosting / Choosing a Server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)
 
 **Configuration**
 * [Sending Emails](https://github.com/freescout-help-desk/freescout/wiki/Sending-emails)
