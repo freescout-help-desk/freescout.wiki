@@ -55,6 +55,6 @@
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
 * [WhatsApp Integration (via Meta Cloud API)](https://github.com/losimo/freescout-meta-whatsapp) - no paid third-party gateways used.
-* [WhatsApp Integration (via Kapso](https://github.com/automaze-me/freescout-kapsowhatsapp) - WhatsApp channel through the Kapso API, 24-hour window awareness and template messages. 
+* [WhatsApp Integration (via Kapso)](https://github.com/automaze-me/freescout-kapsowhatsapp) - WhatsApp channel through the Kapso API, 24-hour window awareness and template messages. 
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
 * [WooCommerce My Account](https://github.com/OneTwo3D/freescout-woocommerce-myaccount) - A WordPress plugin that lets WooCommerce customers read and reply to FreeScout support tickets and browse the knowledge base directly from the My Account.
