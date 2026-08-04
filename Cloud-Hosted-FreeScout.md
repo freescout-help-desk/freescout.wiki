@@ -6,7 +6,7 @@ FULLY MANAGED
 
 ONE-CLICK INSTALLS
 * [AccuWebHosting](https://www.accuwebhosting.com/vps-hosting/freescout) _$4.29/mo_
-* [Zeabur](https://freescout.net/zeabur/) _$5/mo_
+* [Zeabur](https://freescout.net/zeabur/) _$5/mo_ - Install in one click on DigitalOcean, Hetzner, Tencent Cloud, etc.
 * [Amazon AWS](https://aws.amazon.com/marketplace/pp/prodview-hsmryuh463uss) _$7.2/mo_
 * [Miget](https://deployable.sh/apps/freescout/) _$13/mo_
 * [Hostinger](https://www.hostinger.com/applications/freescout) _$6.49/mo_
