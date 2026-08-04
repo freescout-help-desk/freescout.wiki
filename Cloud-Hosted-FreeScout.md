@@ -1,12 +1,15 @@
 FreeScout is not provided as a common Cloud Hosted service. Instead we are offering a list of web hostings where FreeScout can be installed **in one click**. Also FreeScout can be easily installed via [Softaculous](https://www.softaculous.com/apps/customersupport/FreeScout) or Fantastico (many hostings support these auto-installers – just check them in your hosting panel).
 
-* **[PikaPods](https://freescout.net/pikapods/)** _$2.30/mo_ → [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
+FULLY MANAGED
+* **[PikaPods](https://freescout.net/pikapods/)** _$3.1/mo_ → [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
+* **[Zenith](https://zenith.hosting/apps/freescout)** _$10/mo_
+
+ONE-CLICK INSTALLS
 * [AccuWebHosting](https://www.accuwebhosting.com/vps-hosting/freescout) _$4.29/mo_
 * [Zeabur](https://freescout.net/zeabur/) _$5/mo_
 * [Amazon AWS](https://aws.amazon.com/marketplace/pp/prodview-hsmryuh463uss) _$7.2/mo_
 * [Miget](https://deployable.sh/apps/freescout/) _$13/mo_
 * [Hostinger](https://www.hostinger.com/applications/freescout) _$6.49/mo_
-* [Zenith](https://zenith.hosting/apps/freescout) _$10/mo_
 * [elest.io](https://elest.io/pricing) _$10/mo_
 * [Rochen](https://www.rochen.com/web-hosting/) _12.57 EUR/mo_
 * [KnownHost](https://www.knownhost.com/freescout-hosting.html) _$6.71/mo_
