@@ -7,7 +7,7 @@
 **Installation**
 * [Requirements](https://github.com/freescout-help-desk/freescout#requirements)
 * [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
-* [Hosting / Choosing a Server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)
+* [Choosing a Server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)
 * [Cloud Hosted / One-Click Installs](https://freescout.net/cloud-hosted/)
 
 **Configuration**
