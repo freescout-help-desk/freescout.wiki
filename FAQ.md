@@ -18,6 +18,10 @@ And there is a way to hide from non-admins customers from non-visible mailboxes.
 
 Customers are not duplicated and not stored on a per-mailbox basis, instead there is *one table* containing *all* customers. And if some support agent wants to send a message to the invisible yet customer, the conversation is being created and that customer becomes visible to the support agent.
 
+### Is it possible to change "Waiting Since" field to show the time of the first unanswered customer message?
+
+By default "Waiting Since" field shows the "Time of the last customer activity". In order to treat Waiting Since column as "Time of the first unanswered customer message" set `WAITING_SINCE_AS_FIRST_UNANSWERED_CUSTOMER_MESSAGE=true` in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache).
+
 ### How to remove branding from emails to customers
 
 ![2024-05-06_20-14-31](https://github.com/freescout-help-desk/freescout/assets/40499291/c594449b-08a4-489a-abfe-5fe6cc6e1164)
