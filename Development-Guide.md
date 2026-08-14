@@ -111,6 +111,7 @@ php artisan freescout:after-app-update
   * In commands executed by cron better to avoid `$this->confirm()` as in some cases it may get stuck if vendor/symfony/console/Application.php does not determine that the command is executed by cton.
   * When printing raw text in templates via `{!! $text !!}` use `safe_raw_html()` and `__safe_raw_html()` to strip unsafe tags: `{!! safe_raw_html($text) !!}`.
   * Do not pass variables by reference (`&`).
+* Use `\Helper::hashEquals()` instead of hash_equals() as it converts both arguments to `string` before comparing them.
 
 #### PostgreSQL
 * To avoid "_column "..." must appear in the GROUP BY clause_" error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
