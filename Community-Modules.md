@@ -8,7 +8,7 @@
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Add to Kanban Board (Workflow Action)](https://github.com/NeptunedGmbH/freescout-kanban-workflow)
-* [AI Assistant](https://github.com/nielspeen/AiAssistant) - summarizes conversations with more that N messages and translates threads.
+* [AI Assistant](https://github.com/nielspeen/AiAssistant) - allows to draft replies with AI, automatically summarizes conversations (with more that N messages) and translates threads in the background.
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
