@@ -42,6 +42,7 @@
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
+* [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
