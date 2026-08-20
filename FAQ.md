@@ -186,10 +186,6 @@ No. FreeScout shows number of active conversations only.
 ### How can I move a conversation to some mailbox to which I don't have access?
 Select "Move" in the conversation's actions dropdown and enter those mailbox's email address.
 
-### "Move to Mailbox" does not trigger notifications for support agents
-
-It's by design. The "Move" feature does not trigger notifications when moving conversations manually or via Workflows.
-
 ### Modules cannot be loaded via Proxy
 If you are using a Web Proxy and cannot see Modules, enable access to https://freescout.net on your server. Also you can use `APP_PROXY` variable in .env file in order to specify your proxy.
 
