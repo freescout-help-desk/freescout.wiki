@@ -117,6 +117,9 @@ php artisan freescout:after-app-update
       - Check if conversation has one of the listed statuses: `$conversation->hasStatus()` and `Conversation::compareStatus()`
       - Checking "status" field in a query: `Conversation::addStatusCondition()`
 
+#### DB
+* Instead of simply 'like' use `\Helper::sqlLikeOperator()`.
+
 #### PostgreSQL
 * To avoid "_column "..." must appear in the GROUP BY clause_" error use aggregate function: `Customer::select(['customers.*', \DB::raw('MAX(emails.email)')])`
 * `where('field', '<>', '')` does not work in PostgreSQL (https://github.com/freescout-help-desk/freescout/commit/ed15907e69ff9e285d5903617674ab8f6b13a3a1). For `timestamp` field the following works: `where('field', '!=', null);
