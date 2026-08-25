@@ -6,7 +6,7 @@
 
 **Installation**
 * [Requirements](https://github.com/freescout-help-desk/freescout#requirements)
-* [Installation Guide](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
+* [Installation](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
 * [Choosing a Server](https://github.com/freescout-help-desk/freescout/wiki/Choosing-a-Server)
 * [One-Click Installs](https://freescout.net/one-click-installs/)
 
