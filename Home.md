@@ -7,7 +7,7 @@
 * [Demo](https://github.com/freescout-help-desk/freescout#demo)
 * [Requirements](https://github.com/freescout-help-desk/freescout#requirements)
 * [Installation](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide)
-* [Cloud Hosted FreeScout](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout)
+* [One-Click Installs](https://freescout.net/one-click-installs/)
 * [Updating](https://github.com/freescout-help-desk/freescout/wiki/Updating-FreeScout)
 * [Migrate to FreeScout](http://freescout.net/migrate/)
 * [Development Guide](https://github.com/freescout-help-desk/freescout/wiki/Development-Guide)
