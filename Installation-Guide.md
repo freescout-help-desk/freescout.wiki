@@ -27,6 +27,7 @@
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 * [Helm Chart](https://github.com/zzorica/helm-charts/tree/main/charts/freescout)
+* [More One-Click Installs…](https://freescout.net/one-click-installs/)
 
 #### Interactive installation bash-script (Ubuntu / Debian / etc):
 ```
@@ -35,7 +36,6 @@ wget https://raw.githubusercontent.com/freescout-help-desk/freescout/dist/tools/
 chmod u+x install.sh
 sudo ./install.sh
 ```
-
 #### Systems-specific tutorials:
 
 * Windows (there is no any tutorial yet but some people [managed to install](https://github.com/freescout-help-desk/freescout/issues/709) FreeScout on Windows)
@@ -44,10 +44,6 @@ sudo ./install.sh
 * [Laragon](https://github.com/freescout-help-desk/freescout/issues/2760)
 * SuSE - it does not support `php-imap` extension but there is a workaround [here](https://github.com/freescout-help-desk/freescout/issues/2604#issuecomment-1886662114).
 * [Plesk](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-on-Plesk) - tips for installing FreeScout on Plesk.
-
-#### Cloud Hosted
-
-* [Cloud Hosted FreeScout](https://github.com/freescout-help-desk/freescout/wiki/Cloud-Hosted-FreeScout)
 
 #### Installation Services
 
