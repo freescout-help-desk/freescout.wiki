@@ -145,7 +145,7 @@ If `Public` folder is missing in some module directory just create an empty `Pub
 
 ## 5. Modifying Modules
 
-You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory.
+You can change official modules code according to your needs. If you add some awesome features to modules or fix some bugs feel free to send us updated module at support@freescout.net. We will revise your additions and maybe update the module in the Modules Directory. **Before making updates** in modules make sure to install the latest version of the module first.
 
 ## 6. Translating Modules
 
