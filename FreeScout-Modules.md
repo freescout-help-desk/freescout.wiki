@@ -39,13 +39,20 @@ Official modules are not send as ZIP archive by request - they are downloaded vi
 
 ## 3. Installing Custom Modules
 
-Instruction on developing custom modules can be found [here](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development).
+Instructions on developing custom modules can be found [here](https://github.com/freescout-help-desk/freescout/wiki/Modules-Development).
 
-If you want to install a custom module:
+In order to install a custom module:
 
 1. Unpack module into `/Modules` folder.
 
-2. Go to `Maganage > Modules` and activate module.
+2. Go to `Manage » Modules` and activate the module.
+
+If you are using **Docker**:
+
+```
+docker cp ./CustomModule freescout-app:/www/html/Modules/CustomModule
+docker exec freescout-app php /www/html/artisan freescout:clear-cache
+```
 
 ## 4. Troubleshooting
 
