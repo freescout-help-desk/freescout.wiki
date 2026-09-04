@@ -2,7 +2,7 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 
 **FULLY MANAGED**
 * **[PikaPods](https://freescout.net/pikapods/)** _$3.1/mo_ — [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
-* **[Zenith](https://zenith.hosting/apps/freescout)** _$10/mo_ — SFTP access, DB access, no backups.
+* **[Zenith](https://zenith.hosting/apps/freescout)** _$10/mo_ — SFTP access, DB access.
 
 **ONE-CLICK INSTALLS**
 * **[Hostinger](https://freescout.net/hostinger/)** _$6.49/mo_ — VPS with automatic backups included
