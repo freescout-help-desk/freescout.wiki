@@ -5,11 +5,11 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * **[Zenith](https://zenith.hosting/apps/freescout)** _$10/mo_ — no backups, SFTP access, DB access.
 
 **ONE-CLICK INSTALLS**
-* **[Hostinger](https://www.hostinger.com/applications/freescout)** _$6.49/mo_ - VPS, automatic backups
+* **[Hostinger](https://www.hostinger.com/applications/freescout)** _$6.49/mo_ — VPS, automatic backups
 * [VPS.org](https://www.vps.org/docs/apps/freescout/) _$2.50/mo_
 * [RepoCloud](https://repocloud.io/details/FreeScout/) _$3/mo_
 * [AccuWebHosting](https://www.accuwebhosting.com/vps-hosting/freescout) _$4.29/mo_
-* [Zeabur](https://freescout.net/zeabur/) _$5/mo_ - Install in one click on DigitalOcean, Hetzner, Tencent Cloud, etc.
+* [Zeabur](https://freescout.net/zeabur/) _$5/mo_ — Install in one click on DigitalOcean, Hetzner, Tencent Cloud, etc.
 * [Amazon AWS](https://aws.amazon.com/marketplace/pp/prodview-hsmryuh463uss) _$7.2/mo_
 * [Miget](https://deployable.sh/apps/freescout/) _$13/mo_
 * [elest.io](https://elest.io/pricing) _$10/mo_
