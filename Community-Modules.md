@@ -8,7 +8,6 @@
 
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Add to Kanban Board (Workflow Action)](https://github.com/NeptunedGmbH/freescout-kanban-workflow)
-* [AI Assistant](https://github.com/nielspeen/AiAssistant) - allows to draft replies with AI, automatically summarizes conversations (with more that N messages) and translates threads in the background.
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
@@ -16,7 +15,6 @@
 * [Attachments Extra Security](https://github.com/rabsym/freescout-attachment-security)
 * [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
 * [Calendar](https://bit.ly/3RReDEo)
-* [ChatGPT Integration](https://github.com/presswizards/FreeScoutGPT) - Open AI integration.
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
