@@ -9,6 +9,7 @@
 * [Add Initial Message to Auto-Reply](https://github.com/maisen20/freescout-extended-mail-vars)
 * [Add to Kanban Board (Workflow Action)](https://github.com/NeptunedGmbH/freescout-kanban-workflow)
 * [All in One Accessibility](https://github.com/skynettechnologies/freescout-allinoneaccessibility)
+* [API Key Manager](https://github.com/Minim-Digital/freescout-api-key-manager) - multiple scoped API keys with rotation, audit log and a regeneration guard
 * [Auto Link Ticket](https://github.com/karrierekick-dev/freescout-auto-link-ticket) - converts `#1236` in conversations body into clickable links.
 * [Automatically Change Customer](https://github.com/aarhus/AarhusChangeCustomer/) - automatically update the customer in FreeScout based on the contents of the message.
 * [Automatic Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
