@@ -14,7 +14,6 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * [elest.io](https://elest.io/pricing) _$10/mo_
 * [Rochen](https://www.rochen.com/web-hosting/) _12.57 EUR/mo_ - Installation via Softaculous
 * [KnownHost](https://www.knownhost.com/freescout-hosting.html) _$6.71/mo_
-* [A2 HOSTING](https://www.a2hosting.com/freescout-hosting) _$6.99/mo_
 * [InterServer](https://www.interserver.net/apps/freescout-hosting.html) _$5.00/mo_
 * [Hossted](https://hossted.com/apps/freescout/) _$100.00/mo_ — Supported and Secured by the Hossted Platform
 
