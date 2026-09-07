@@ -1,7 +1,7 @@
 FreeScout is not provided as a common Cloud Hosted service. Instead we are offering a list of web hostings where FreeScout can be installed **in one click**. Also FreeScout can be easily installed via [Softaculous](https://www.softaculous.com/apps/customersupport/FreeScout) or Fantastico (many hostings support these auto-installers – just check them in your hosting panel).
 
 **FULLY MANAGED**
-* **[PikaPods](https://freescout.net/pikapods/)** _$3.1/mo_ — [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
+* **[PikaPods](https://freescout.net/pikapods/)** _$3.1/mo_ — EU and US locations, [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
 * **[Zenith](https://zenith.hosting/apps/freescout)** _$10/mo_ — SFTP access, DB access.
 
 **ONE-CLICK INSTALLS**
