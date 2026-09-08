@@ -801,3 +801,7 @@ If you are using Docker you may need to add CIDR to the `APP_REMOTE_HOST_WHITE_L
 ### Why do some attachments get underscores added to file extensions?
 
 Underscores are added for security reasons. For example if a PDF file contains JavaScript then its extension will be changed to `.pdf_`.
+
+### "Call to undefined function App\Misc\idn_to_ascii()"
+
+Make sure that `intl` extension is installed for both CGI and console PHP.
