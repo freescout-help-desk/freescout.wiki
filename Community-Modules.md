@@ -17,7 +17,7 @@
 * [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
 * [Calendar](https://bit.ly/3RReDEo)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
-* [ClickUp Integration](https://github.com/ztersinc/freescout-clickup-module)
+* [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
