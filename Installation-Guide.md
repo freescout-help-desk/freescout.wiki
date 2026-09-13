@@ -420,6 +420,7 @@ php artisan migrate
 ```
 php artisan freescout:create-user
 ```
+7. Create an empty `/storage/.installed` file.
 
 ## 9. Configuring Cron Jobs
 
