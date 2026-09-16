@@ -60,7 +60,7 @@ docker exec freescout-app php /www/html/artisan freescout:clear-cache
 
 1) Try to deactivate all non-official modules.
 
-2) Check errors in "Manage » System » Logs".
+2) Check errors in "Manage » System » Logs » App Logs".
 
 3) Check errors in [browser console](https://screenful.com/how-to-open-the-browser-console). If there are some JavaScript errors - uninstall and install problematic module again.
 
