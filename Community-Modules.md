@@ -18,12 +18,14 @@
 * [Calendar](https://bit.ly/3RReDEo)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
+* [Cobrowse.io Integration](https://github.com/altmenorg/freescout-cobrowse)
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
+* [Freshdesk Import](https://github.com/altmenorg/freescout-freshdesk-import)
 * [Freemius Integration](https://github.com/presswizards/Freemius)
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
@@ -41,7 +43,8 @@
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
-* [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout
+* [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
+* [Refresh](https://github.com/altmenorg/freescout-refresh) - a new interface for FreeScout.
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
