@@ -217,9 +217,9 @@ There is a "User can see only assigned conversations" option in profiles of non-
 
 Such users will not see UNASSIGNED conversations. For such users only Mine folder shows actual number of conversations. Users who can see only assigned conversations still can see all customers in the system.
 
-### How can attachments be stored in Amazon AWS S3?
+### How can attachments be stored in Amazon AWS S3 or Digital Ocean spaces?
 
-See [https://laravel.com/docs/5.5/filesystem](https://laravel.com/docs/5.5/filesystem) and [info here](https://github.com/freescout-help-desk/freescout/issues/4439#issuecomment-2558904199).
+Use [S3 Storage Module](https://freescout.net/module/s3-storage/).
 
 ### FreeScout attachments are available via direct link
 
@@ -312,10 +312,6 @@ It's by design (see [#1504](https://github.com/freescout-help-desk/freescout/iss
 ### When delete an email address is deleted from a customer, a new client appears with this email address.
 
 When deleting an email from some customer if there is a conversation with 'customer_email` field equal to the deleted email address, new customer with this email address will be created.
-
-### How to configure filesystem with Digital Ocean spaces or S3?
-
-See [this](https://github.com/freescout-help-desk/freescout/issues/2173).
 
 ### Why do some attachments get underscores added to file extensions?
 
