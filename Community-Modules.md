@@ -43,7 +43,7 @@
 * [Organizations & Organization Portal](https://github.com/ASTIN-UA/FreeScout-Organisations)
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
-* [Progressive Web App](https://freescout.net/module/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
+* [Progressive Web App](https://freescout.net/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
 * [Refresh](https://github.com/altmenorg/freescout-refresh) - a new interface for FreeScout.
