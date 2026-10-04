@@ -31,7 +31,7 @@
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
-* [Install FreeScout as an App (PWA)](https://github.com/altmenorg/freescout-webpush) - install FreeScout as an app from browser on phones and desktops, and get Web Push notifications
+* [Install FreeScout as an App (PWA)](https://freescout.net/module/installable-app/) - install FreeScout as an app from browser on phones and desktops, and get Web Push notifications
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Kanban Auto Refresh](https://github.com/NeptunedGmbH/freescout-kanban-auto-refresh)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
