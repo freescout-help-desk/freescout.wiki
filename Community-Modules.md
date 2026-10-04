@@ -31,7 +31,6 @@
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
 * [GPT Assistant](https://github.com/verygoodplugins/freescout-gpt-assistant) - Chrome extension
 * [Help Scout to FreeScout Migration](https://github.com/Joelhaggar/helpscout_to_freescout_migration)
-* [Install FreeScout as an App (PWA)](https://freescout.net/module/installable-app/) - install FreeScout as an app from browser on phones and desktops, and get Web Push notifications
 * [Internal Conversations](https://github.com/LJPc-solutions/freescout-internal-conversations-module)
 * [Kanban Auto Refresh](https://github.com/NeptunedGmbH/freescout-kanban-auto-refresh)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
@@ -44,6 +43,7 @@
 * [Organizations & Organization Portal](https://github.com/ASTIN-UA/FreeScout-Organisations)
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
+* [Progressive Web App](https://freescout.net/module/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
 * [Refresh](https://github.com/altmenorg/freescout-refresh) - a new interface for FreeScout.
