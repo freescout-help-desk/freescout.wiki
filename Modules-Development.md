@@ -4,4 +4,4 @@ If you need to add some action/filter to the application, just create a [pull re
 
 Modules are developed using [Laravel-Modules](https://github.com/nWidart/laravel-modules) v2 package ([documentation](https://nwidart.com/laravel-modules/v2/introduction)).
 
-[**FreeScout Modules Development Guide**](https://freescout.net/modules/guide/)
+[**FreeScout Modules Development Guide**](http://freescout.net/modules-guide/)
