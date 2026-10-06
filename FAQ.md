@@ -14,9 +14,9 @@ Customers create conversations by sending emails to the mailbox's email address 
 
 Customers in FreeScout are not divided by mailboxes and support agents can see and modify all customers in the system. Most people are using FreeScout inside one company/organization and prefer this behaviour.
 
-And there is a way to hide from non-admins customers from non-visible mailboxes. Set `APP_LIMIT_USER_CUSTOMER_VISIBILITY=true` in the .env file and [clear cache](https://github.com/freescout-help-desk/freescout/wiki/Clearing-the-Cache). Keep in mind that on pages where customers are being searched or listed this option may reduce the performance if you have quite a lot of conversations.
+And there is a way to hide from non-admins customers from non-visible mailboxes - use "Manage » Settings » Customer Visibility" option. Keep in mind that on pages where customers are being searched or listed this option may reduce the performance if you have quite a lot of conversations.
 
-Customers are not duplicated and not stored on a per-mailbox basis, instead there is *one table* containing *all* customers. And if some support agent wants to send a message to the invisible yet customer, the conversation is being created and that customer becomes visible to the support agent.
+Customers are not duplicated and not stored on a per-mailbox basis, instead there is *one table* containing *all* customers. And if some support agent wants to send a message to the invisible yet customer, the conversation or draft is being created and that customer becomes visible to the support agent.
 
 ### Is it possible to change "Waiting Since" field to show the time of the first unanswered customer message?
 
