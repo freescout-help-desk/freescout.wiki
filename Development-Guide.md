@@ -17,7 +17,7 @@ FreeScout has modular architecture (same idea as WordPress, Redmine, etc), which
 
 To think that updating Laravel to the latest version makes your application much better and secure is a BIG illusion - every framework update brings new bugs, new security issues, tons of useless never-ending work and extra megabytes of code making dist of the app bigger and heavier. Laravel version of the FreeScout always stays the same. In order to fix bugs or make FreeScout compatible with newer PHP version we are patching and overriding `vendor`  files. This way FreeScout always stays secure, stable and lightweight.
 
-We've already tried switching to the latest Laravel version, but on some shared hosting providers, it was simply impossible to run composer anymore due to memory and timeout limits. There were also issues with the app's self-updating via the web interface for similar reasons. And one of FreeScout's biggest strengths is its ability to run smoothly even on shared hosting.
+We've already tried switching to the latest Laravel version, and the number of files grows by 2–3x. As a result, on some shared hosting providers, it was simply impossible to run Composer due to memory and timeout limits. There were also issues with the app's self-updating via the web interface for similar reasons. And one of FreeScout's biggest strengths is its ability to run smoothly even on shared hosting.
 
 Audit tools may show some vulnerabilities in dependencies, but it does not mean they exist in the app and can be exploited. If some issues are discovered - we are fixing them right away [by overriding](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Dependencies-Security) individual package files (see `/overrides` folder).
 
