@@ -2,7 +2,8 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 
 **FULLY MANAGED**
 * **[PikaPods](https://freescout.net/pikapods/)** _$3.1/mo_ — EU and US locations. [Testimonials](https://www.reddit.com/r/Freescout/comments/1rq2epu/pikapods_app_hosting_is_great_for_freescout/)
-* **[Zenith](https://zenith.hosting/apps/freescout)** _$20/mo_ — FTP access, DB access.
+* [elest.io](https://elest.io/pricing) _$11/mo_ - Dedicated VM on Netcup, Hetzner, DigitalOcean, AWS Lightsail, Linode, Vultr, Azure, Scaleway.
+* [Zenith](https://zenith.hosting/apps/freescout) _$20/mo_ — FTP access, DB access.
 
 **ONE-CLICK INSTALLS**
 * **[Hostinger](https://freescout.net/hostinger/)** _$6.49/mo_ — VPS with automatic backups included.
@@ -12,7 +13,6 @@ FreeScout is not provided as a common Cloud Hosted service. Instead we are offer
 * [Zeabur](https://freescout.net/zeabur/) _$5/mo_ — Install in one click on DigitalOcean, Hetzner, Tencent Cloud, etc.
 * [InterServer](https://www.interserver.net/apps/freescout-hosting.html) _$5.00/mo_
 * [365i](https://www.365i.co.uk/applications/freescout/) _$8.00/mo_ — Shared hosting and VPS. UK, US and Asia data centres.
-* [elest.io](https://elest.io/pricing) _$10/mo_
 * [Rochen](https://www.rochen.com/web-hosting/) _12.57 EUR/mo_ — Installation via Softaculous.
 * [Miget](https://deployable.sh/apps/freescout/) _$13/mo_
 * [KnownHost](https://www.knownhost.com/freescout-hosting.html) _$6.71/mo_
