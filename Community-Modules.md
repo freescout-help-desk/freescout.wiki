@@ -25,7 +25,7 @@
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
-* [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - Add a 'Following' folder to your mailboxes.
+* [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - add a 'Following' folder to your mailboxes.
 * [Freshdesk Import](https://github.com/altmenorg/freescout-freshdesk-import)
 * [Freemius Integration](https://github.com/presswizards/Freemius)
 * [GitHub Integration](https://github.com/verygoodplugins/freescout-github/)
@@ -37,6 +37,7 @@
 * [Knowledge Base Articles Short URLs](https://github.com/yguerdat/freescout-kb-short-url)
 * [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
+* [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
 * [n8n AI Chat for Support Agents](https://github.com/automaze-me/freescout-n8nchat)
