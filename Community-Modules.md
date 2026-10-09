@@ -57,6 +57,7 @@
 * [Smart Search UI](https://github.com/AdamCoffeeOverflow/freescout-Adam-Smart-SearchUI)
 * [Smart Search UI (Enhanced)](https://github.com/karrierekick-dev/freescout-smart-search)
 * [Stripe Integration](https://github.com/weDevsOfficial/Laravel-FreeScout-Stripe-Module)
+* [Synology DSM](https://github.com/tombruton87/freescout-dsm)
 * [Themes](https://github.com/avenjamin/freescout-Themes-Module) - Pick a UI colour theme.
 * [Ticket Aging Colors](https://github.com/AdamCoffeeOverflow/freescout-ticket-aging-colors)
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - show the number of unassigned tickets in the Mailbox menu.
