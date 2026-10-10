@@ -40,6 +40,7 @@
 * [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
+* [Multi Assign](https://github.com/tombruton87/freescout-multi-assign) - lets you assign multiple additional users to a conversation alongside the primary assignee.
 * [n8n AI Chat for Support Agents](https://github.com/automaze-me/freescout-n8nchat)
 * [Organizations & Organization Portal](https://github.com/ASTIN-UA/FreeScout-Organisations)
 * [Overflow Achievement](https://github.com/AdamCoffeeOverflow/freescout-Overflow-Achievement) - adds XP, levels, achievements, and motivational UI feedback to FreeScout.
