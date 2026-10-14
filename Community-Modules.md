@@ -41,6 +41,7 @@
 * [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
 * [MCP (Model Context Protocol) Server](https://github.com/verygoodplugins/mcp-freescout)
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
+* [Modules Updates Guard](https://github.com/00MY00/UpdateGuard) - generic update safety layer designed for FreeScout modules, its purpose is to make community module updates safer.
 * [Multi Assign](https://github.com/tombruton87/freescout-multi-assign) - lets you assign multiple additional users to a conversation alongside the primary assignee.
 * [n8n AI Chat for Support Agents](https://github.com/automaze-me/freescout-n8nchat)
 * [Organizations & Organization Portal](https://github.com/ASTIN-UA/FreeScout-Organisations)
