@@ -68,4 +68,5 @@
 * [WhatsApp Integration (via Meta Cloud API)](https://github.com/losimo/freescout-meta-whatsapp) - your own Meta credentials, no gateway in between, several numbers, media, expired-window recovery and connection health.
 * [WhatsApp Integration (via Kapso)](https://github.com/automaze-me/freescout-kapsowhatsapp) - WhatsApp channel through the Kapso API, 24-hour window awareness and template messages. 
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
-* [WooCommerce My Account](https://github.com/OneTwo3D/freescout-woocommerce-myaccount) - A WordPress plugin that lets WooCommerce customers read and reply to FreeScout support tickets and browse the knowledge base directly from the My Account.
+* [WooCommerce My Account](https://github.com/OneTwo3D/freescout-woocommerce-myaccount) - WordPress plugin that lets WooCommerce customers read and reply to FreeScout support tickets and browse the knowledge base directly from the My Account.
+* [Workflow Packs](https://github.com/00MY00/WorkflowPacks) -  provides reusable workflow/rule packs to help automate and organize FreeScout conversations.
