@@ -50,6 +50,7 @@
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
 * [Refresh](https://github.com/altmenorg/freescout-refresh) - a new interface for FreeScout.
+* [Refresh Global](https://github.com/00MY00/RefreshGlobal) - extends the Refresh module with a global multi-mailbox view.
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
