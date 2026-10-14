@@ -20,6 +20,7 @@
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
 * [Cobrowse.io Integration](https://github.com/altmenorg/freescout-cobrowse)
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
+* [Customizable Light/Dark Theme](https://github.com/haugtolas/freescout-atelier)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
