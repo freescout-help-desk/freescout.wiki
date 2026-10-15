@@ -5,6 +5,13 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> `league/flysystem` **Flysystem: WhitespacePathNormalizer's control-character (CorruptedPathDetected) check is bypassed by malformed UTF-8 in the path, affecting every adapter**
+>
+> https://github.com/advisories/GHSA-cxf4-7mrp-vvpr
+> 
+> _Fix: [9dab31f](https://github.com/freescout-help-desk/freescout/commit/9dab31fc9fe5b812f107d8efd40a2180f61a60fc)_
+
+***
 > `laravel/framework` **Laravel Framework: CRLF injection in default email rule**
 >
 > https://github.com/advisories/GHSA-5vg9-5847-vvmq
