@@ -415,6 +415,10 @@ No as FreeScout does not allow to execute those files.
 
 Got to mailbox's "Permissions" and set "Hide from Assign list" checkbox for admins.
 
+### How can I open conversations in Search and links inside a conversation in a new tab by default?
+
+Set `APP_OPEN_LINKS_IN_NEW_TAB=true` parameter in the .env file and clear cache.
+
 ### The Search times out or takes too much time
 
 It means you have a lot of conversations and your server is not powerful enough to search through them:
