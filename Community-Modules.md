@@ -56,7 +56,8 @@
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
 * [Seven](https://www.seven.io/en/solutions/integrations/freescout/) - send SMS to support agents.
 * [Sidebar Webhook](https://github.com/fulldecent/freescout-sidebar-webhook) - load content into sidebar via AJAX from another server.
-* [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify) - free.
+* [Shopify Integration](https://github.com/Joelhaggar/freescout_module_shopify) - displays customer order history in the conversation sidebar.
+* [Shopify Integration (Extended)](https://github.com/haugtolas/freescout-shopify) - displays latest orders in the conversation sidebar and shows order details in one click.
 * [Sortable Custom Fields](https://github.com/karrierekick-dev/freescout-sortable-custom-fields)
 * [Smart Search UI](https://github.com/AdamCoffeeOverflow/freescout-Adam-Smart-SearchUI)
 * [Smart Search UI (Enhanced)](https://github.com/karrierekick-dev/freescout-smart-search)
