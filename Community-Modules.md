@@ -15,7 +15,7 @@
 * [Automatic Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Attachments Extra Security](https://github.com/rabsym/freescout-attachment-security)
 * [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
-* [Calendar](https://bit.ly/3RReDEo)
+* [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
 * [Cobrowse.io Integration](https://github.com/altmenorg/freescout-cobrowse)
