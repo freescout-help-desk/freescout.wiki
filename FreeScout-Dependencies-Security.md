@@ -5,6 +5,13 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> `laravel/framework` **Laravel TokenGuard authentication bypass through non-string API credentials**
+>
+> https://github.com/advisories/GHSA-f9x3-7vq9-cph6
+> 
+> _Fix: [1df4b8b](https://github.com/freescout-help-desk/freescout/commit/1df4b8b708ebfd64492fd8d728018754814da5e8)_
+
+***
 > `league/flysystem` **Flysystem: WhitespacePathNormalizer's control-character (CorruptedPathDetected) check is bypassed by malformed UTF-8 in the path, affecting every adapter**
 >
 > https://github.com/advisories/GHSA-cxf4-7mrp-vvpr
