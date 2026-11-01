@@ -83,7 +83,7 @@ Install PHP in FPM mode and all required extensions. Below are instructions for 
 _PHP 8.x_
 
 ```
-sudo apt install php8.5-fpm php8.5 php8.5-mysql php8.5-mbstring php8.5-xml php8.5-imap php8.5-zip php8.5-gd php8.5-curl php8.5-intl
+sudo apt install php8.5-fpm php8.5 php8.5-mysql php8.5-mbstring php8.5-xml php8.5-zip php8.5-gd php8.5-curl php8.5-intl
 ```
 
 _PHP 7.x_
@@ -120,12 +120,12 @@ For FPM we need to fix_pathinfo:
 
 If you are working under the root user:
 ```
-echo ‘cgi.fix_pathinfo=0’ >> /etc/php/8.0/fpm/php.ini
+echo ‘cgi.fix_pathinfo=0’ >> /etc/php/8.5/fpm/php.ini
 ```
 
 In other cases:
 ```
-sudo -- "$SHELL" -c "echo 'cgi.fix_pathinfo=0' >> /etc/php/8.0/fpm/php.ini"
+sudo -- "$SHELL" -c "echo 'cgi.fix_pathinfo=0' >> /etc/php/8.5/fpm/php.ini"
 ```
 
 ## 4. Configuring MySQL
@@ -239,7 +239,7 @@ server {
     }
     location ~ \.php$ {
 	fastcgi_split_path_info ^(.+\.php)(/.+)$;
-	fastcgi_pass unix:/run/php/php8.0-fpm.sock;
+	fastcgi_pass unix:/run/php/php8.5-fpm.sock;
 	fastcgi_index index.php;
 	fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 	include fastcgi_params;
@@ -364,13 +364,13 @@ Nginx:
 ```
 nginx -t
 service nginx restart
-service php8.0-fpm restart
+service php8.5-fpm restart
 ```
 
 Apache:
 ```
 service apache2 restart
-service php8.0-fpm restart
+service php8.5-fpm restart
 ```
 
 ## 8. Installing the Application
@@ -435,9 +435,9 @@ crontab -u www-data -e
 * * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
-On some shared hostings you may need to specify the full path to the PHP executable, for example, `/usr/local/bin/php-8.0`:
+On some shared hostings you may need to specify the full path to the PHP executable, for example, `/usr/local/bin/php-8.5`:
 ```
-* * * * * export PHP_PATH=/usr/local/bin/php-8.0; $PHP_PATH /var/www/html/artisan schedule:run >> /dev/null 2>&1
+* * * * * export PHP_PATH=/usr/local/bin/php-8.5; $PHP_PATH /var/www/html/artisan schedule:run >> /dev/null 2>&1
 ```
 
 This command runs every minute and also makes sure one instance of it runs as a daemon in the background. **DO NOT ADD `--no-interaction` flag to the command as in this it will not run the background `queue:work` daemon!**
@@ -450,7 +450,7 @@ php /var/www/html/artisan freescout:check-requirements
 
 (or)
 
-/usr/local/bin/php-8.0 /var/www/html/artisan freescout:check-requirements
+/usr/local/bin/php-8.5 /var/www/html/artisan freescout:check-requirements
 ```
 
 **Make sure that the cron job user is not messing up file ownership and permissions. Otherwise you will be getting a [Permissions issue](https://github.com/freescout-help-desk/freescout/wiki/Installation-Guide#permissions-issue). If you execute cron job under the user different from `www-data` files and folders will be created under this user and `www-data` user may face permissions issue.**
@@ -693,7 +693,7 @@ When running composer commands always add `--ignore-platform-reqs` flag: `compos
 ### — schedule:run uses default path to PHP
 Even if you execute `schedule:run` command with a custom path to PHP it will execute commands using the default path:
 ```
-$ /usr/bin/php8.0 /path/to/freescout/installation/artisan schedule:run
+$ /usr/bin/php8.5 /path/to/freescout/installation/artisan schedule:run
 Running scheduled command: '/usr/bin/php' 'artisan' freescout:fetch-monitor > '/dev/null' 2>&1
 Running scheduled command: '/usr/bin/php' 'artisan' freescout:check-conv-viewers > '/dev/null' 2>&1
 Running scheduled command: '/usr/bin/php' 'artisan' freescout:fetch-emails > '/path/to/freescout/installation/storage/logs/fetch-emails.log' 2>&1
