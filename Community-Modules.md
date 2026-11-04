@@ -21,13 +21,14 @@
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
 * [Cobrowse.io Integration](https://github.com/altmenorg/freescout-cobrowse)
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
+* [Custom Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - drag conversations from the list onto a custom folder
+* [Custom Folder Icon Picker](https://github.com/NeptunedGmbH/freescout-icon-picker) - searchable icon picker for Custom Folders
 * [Customizable Light/Dark Theme](https://github.com/haugtolas/freescout-atelier)
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
-* [Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - drag conversations from the list onto a custom folder
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - add a 'Following' folder to your mailboxes.
 * [Freshdesk Import](https://github.com/altmenorg/freescout-freshdesk-import)
 * [Freemius Integration](https://github.com/presswizards/Freemius)
