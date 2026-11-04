@@ -15,6 +15,7 @@
 * [Automatic Tickets Distributor](https://github.com/AdamCoffeeOverflow/freescout-mailbox-auto-distributor) - automatically assigns incoming conversations to a selected agent pool.
 * [Attachments Extra Security](https://github.com/rabsym/freescout-attachment-security)
 * [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
+* [Better Dark Mode](https://github.com/NeptunedGmbH/freescout-better-dark-mode)
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
@@ -26,6 +27,7 @@
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
+* [Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - Drag conversations from the list onto a custom folder
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - add a 'Following' folder to your mailboxes.
 * [Freshdesk Import](https://github.com/altmenorg/freescout-freshdesk-import)
 * [Freemius Integration](https://github.com/presswizards/Freemius)
