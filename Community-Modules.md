@@ -27,7 +27,7 @@
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
-* [Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - Drag conversations from the list onto a custom folder
+* [Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - drag conversations from the list onto a custom folder
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - add a 'Following' folder to your mailboxes.
 * [Freshdesk Import](https://github.com/altmenorg/freescout-freshdesk-import)
 * [Freemius Integration](https://github.com/presswizards/Freemius)
@@ -38,6 +38,7 @@
 * [Kanban Auto Refresh](https://github.com/NeptunedGmbH/freescout-kanban-auto-refresh)
 * [Knowledge Base API](https://github.com/EcomGraduates/KnowledgeBaseApiModule)
 * [Knowledge Base Articles Short URLs](https://github.com/yguerdat/freescout-kb-short-url)
+* [Nested Custom Folders](https://github.com/NeptunedGmbH/freescout-nested-tags) - nests custom folders the way Gmail nests labels.
 * [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
