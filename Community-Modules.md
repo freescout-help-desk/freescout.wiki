@@ -71,6 +71,7 @@
 * [Ticket Aging Colors](https://github.com/AdamCoffeeOverflow/freescout-ticket-aging-colors)
 * [Unassigned Count](https://github.com/avenjamin/freescout-UnassignedCount-Module) - show the number of unassigned tickets in the Mailbox menu.
 * [Unsubscribe From Mailing List](https://github.com/aarhus/UnSub)
+* [Website Chat (WordPress)](https://github.com/automaze-me/freescout-wordpresschat) - live chat from WordPress sites as a FreeScout channel; replies from FreeScout, email fallback with a link back into the chat, recognition of logged-in WordPress and WooCommerce customers. 
 * [WhatsApp Integration (via Meta Cloud API)](https://github.com/losimo/freescout-meta-whatsapp) - your own Meta credentials, no gateway in between, several numbers, media, expired-window recovery and connection health.
 * [WhatsApp Integration (via Kapso)](https://github.com/automaze-me/freescout-kapsowhatsapp) - WhatsApp channel through the Kapso API, 24-hour window awareness and template messages. 
 * [WHMCS Integration](https://github.com/LJPc-solutions/freescout-whmcs-module)
