@@ -19,7 +19,7 @@
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
-* [Cobrowse.io Integration](https://github.com/altmenorg/freescout-cobrowse)
+* [Co-browsing for FreeScout](https://github.com/altmenorg/freescout-cobrowse) - see your customer's page live from the ticket and show them where to click; self-hosted, no subscription (also works with Cobrowse.io).
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
 * [Custom Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - drag conversations from the list onto a custom folder
 * [Custom Folder Icon Picker](https://github.com/NeptunedGmbH/freescout-icon-picker) - searchable icon picker for Custom Folders
@@ -54,7 +54,7 @@
 * [Progressive Web App](https://freescout.net/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
-* [Refresh](https://github.com/altmenorg/freescout-refresh) - a new interface for FreeScout.
+* [Refresh](https://github.com/altmenorg/freescout-refresh) - a modern, Freshdesk-style interface for FreeScout: ticket views, SLA badges, dashboard, properties panel and a phone version.
 * [Refresh Global](https://github.com/00MY00/RefreshGlobal) - extends the Refresh module with a global multi-mailbox view.
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
