@@ -65,7 +65,7 @@ If you are running the fetch command from "Manage » System » Tools" your web s
 
 ### Is it possible to set priorities for tickets?
 
-Use [Custom Fields](https://freescout.net/module/custom-fields/) module.
+There is built-in Priority for conversations or you can use [Custom Fields](https://freescout.net/module/custom-fields/) module.
 
 ### How to send an email to a customer on closing a support ticket?
 
