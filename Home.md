@@ -21,6 +21,6 @@
 FreeScout Development Process is explained [here](https://github.com/freescout-help-desk/freescout/wiki/FreeScout-Development-Process). Make sure to read it before posting on the repository forum.
 
 ### Support the Project
-You can support the project by [voting for the app](https://github.com/freescout-help-desk/freescout/issues/288).
+FreeScout needs a bit of your support — see how can you [support the project](https://github.com/freescout-help-desk/freescout/issues/288).
 
 
