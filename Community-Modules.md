@@ -54,7 +54,7 @@
 * [Progressive Web App](https://freescout.net/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
-* [Refresh](https://github.com/altmenorg/freescout-refresh) - a modern, Freshdesk-style interface for FreeScout: ticket views, SLA badges, dashboard, properties panel and a phone version.
+* [Refresh](https://github.com/altmenorg/freescout-refresh) - a modern, Freshdesk-style interface for FreeScout: ticket views, dashboard, properties panel and a phone version.
 * [Refresh Global](https://github.com/00MY00/RefreshGlobal) - extends the Refresh module with a global multi-mailbox view.
 * [Scheduled Conversations](https://github.com/rabsym/freescout-scheduled-conversations)
 * [Secrets](https://github.com/yguerdat/freescout-secrets) - share one-time secrets (passwords, API keys, etc) with your customers — and let them send secrets back to you - without ever putting them in clear text in an e-mail.
