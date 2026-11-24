@@ -27,6 +27,7 @@
 * [Fantastico](http://ff3.netenberg.com/visitors/scripts/freescout/view) (cPanel, ISP Manager, DirectAdmin, ISP Config)
 * [Cloudron](https://cloudron.io/store/net.freescout.cloudronapp.html)
 * [Helm Chart](https://github.com/zzorica/helm-charts/tree/main/charts/freescout)
+* [Microsoft Image](http://freescout.net/microsoft-image/)
 * [More One-Click Installs…](https://freescout.net/one-click-installs/)
 
 #### Interactive installation bash-script (Ubuntu / Debian / etc):
