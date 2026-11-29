@@ -1,1 +1,1 @@
-[FreeScout](https://github.com/freescout-helpdesk/freescout) — Help desk & shared mailbox, free Zendesk & Help Scout alternative.
+[FreeScout](https://github.com/freescout-help-desk/freescout) — [open source helpdesk](https://freescout.net) & shared mailbox. Modern. Omnichannel. AI Powered.
