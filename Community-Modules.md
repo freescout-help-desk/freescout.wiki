@@ -18,6 +18,7 @@
 * [Better Dark Mode](https://github.com/NeptunedGmbH/freescout-better-dark-mode)
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
+* [Clearview Theme](https://github.com/robhob/clearview-theme)
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
 * [Co-browsing for FreeScout](https://github.com/altmenorg/freescout-cobrowse) - see your customer's page live from the ticket and show them where to click; self-hosted, no subscription (also works with Cobrowse.io).
 * [Custom Fields Read-Only](https://github.com/tombruton87/CustomFieldsReadOnly)
