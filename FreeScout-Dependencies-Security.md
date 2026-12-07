@@ -5,6 +5,13 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> `symfony/http-kernel` **Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request**
+>
+> https://github.com/advisories/GHSA-wg5q-m2ww-f3c9
+> 
+> _Fix: [1df4b8b](https://github.com/freescout-help-desk/freescout/commit/7cdd5210512150c66b7aae6e9f8d23d4183fafbf)_
+
+***
 > `laravel/framework` **Laravel TokenGuard authentication bypass through non-string API credentials**
 >
 > https://github.com/advisories/GHSA-f9x3-7vq9-cph6
