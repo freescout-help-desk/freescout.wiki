@@ -397,6 +397,8 @@ Installation wizard will guide you through the steps of installation process:
 1. Choose application timezone
 1. Create admin user
 
+After finishing installation the wizard will create `/storage/.installed` file telling the application that installation has been completed.
+
 ### 8.2 Manual installation
 
 This method is for advanced users who can use SSH console.
