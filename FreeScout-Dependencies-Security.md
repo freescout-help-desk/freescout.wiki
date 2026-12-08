@@ -4,6 +4,14 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
+
+***
+> `laravel/framework` **Laravel: Nested sometimes validation rules skipped when value is __missing__**
+>
+> https://github.com/advisories/GHSA-f3ph-5p6j-34xr
+> 
+> _Fix: [97b23622b](https://github.com/freescout-help-desk/freescout/commit/97b23622b)_
+
 ***
 > `laravel/framework` **Laravel: SQL Injection in Laravel PostgreSQL Query Grammar**
 >
