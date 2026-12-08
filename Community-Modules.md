@@ -44,7 +44,7 @@
 * [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
-* [MCP Server (TypeScript](https://github.com/verygoodplugins/mcp-freescout) - provides tools to interact with FreeScout tickets, analyze issues, manage responses, and integrate with Git workflows.
+* [MCP Server (TypeScript)](https://github.com/verygoodplugins/mcp-freescout) - provides tools to interact with FreeScout tickets, analyze issues, manage responses, and integrate with Git workflows.
 * [MCP Server (Native Module)](https://github.com/connexcs/freescout-mcp) - connect compatible AI assistants to FreeScout through a native module with per-user authentication, permission-aware searches, Knowledge Base access, and optional audited write tools..
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
 * [Modules Updates Guard](https://github.com/00MY00/UpdateGuard) - generic update safety layer designed for FreeScout modules, its purpose is to make community module updates safer.
