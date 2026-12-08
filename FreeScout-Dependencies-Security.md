@@ -5,6 +5,13 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> `laravel/framework` **Laravel: SQL Injection in Laravel PostgreSQL Query Grammar**
+>
+> https://github.com/advisories/GHSA-hmj2-jgmw-v4m4
+> 
+> _Fix: [1f9dc56a5](https://github.com/freescout-help-desk/freescout/commit/1f9dc56a5)_
+
+***
 > `laravel/framework` **Laravel: Empty array key validation bypass**
 >
 > https://github.com/advisories/GHSA-cq3g-fj94-c8p3
