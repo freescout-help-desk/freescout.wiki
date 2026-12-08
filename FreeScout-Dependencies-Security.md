@@ -5,6 +5,13 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
 ***
+> `laravel/framework` **Laravel: Empty array key validation bypass**
+>
+> https://github.com/advisories/GHSA-cq3g-fj94-c8p3
+> 
+> _Fix: [249ab8569](https://github.com/freescout-help-desk/freescout/commit/249ab8569)_
+
+***
 > `laravel/framework` **Laravel: `in` / `Rule::in` validation rule bypass via loose comparison**
 >
 > https://github.com/advisories/GHSA-h2hg-mfj4-rg7q
