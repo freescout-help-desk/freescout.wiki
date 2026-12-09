@@ -244,6 +244,10 @@ It means that the external system sends an auto-reply but does not add a special
 
 It can be done via [Workflows Module](https://freescout.net/module/workflows/).
 
+### Why do replies from Google Group / distribution list members create duplicate conversations?
+
+List your trusted reply domains via `APP_TRUSTED_REPLY_DOMAINS="example.com,example.org"` .env parameter and clear cache.
+
 ### The Search shows more conversations than I see in the mailbox
 
 The Search by default shows also Deleted conversations - this can be adjusted using "State" filter in the Search.
