@@ -44,6 +44,7 @@
 * [New Ticket Button (in Customer profile)](https://github.com/tombruton87/CustomerNewTicket)
 * [LINE Integration](https://github.com/totake0224/LINEIntegration)
 * [Linked Conversations](https://github.com/automaze-me/freescout-linked-conversations) - links related conversations, shows linked conversations in the sidebar, automatically links forwarded conversations.
+* [Mailbox Active Count](https://github.com/webdados/MailboxActiveCount) - shows the number of active conversations next to each mailbox name in the top menu.
 * [MCP Connector (by Webdados)](https://github.com/webdados/WebdadosMcpConnector) - turns your help desk into an MCP server, so AI assistants (Claude, ChatGPT, Cursor, etc) can work with your mailboxes. Each agent signs in with their own FreeScout login and keeps their own permissions.
 * [MCP Server (TypeScript)](https://github.com/verygoodplugins/mcp-freescout) - provides tools to interact with FreeScout tickets, analyze issues, manage responses, and integrate with Git workflows.
 * [MCP Server (Native Module)](https://freescout.net/mcp-server/) - connect compatible AI assistants to FreeScout through a native module with per-user authentication, permission-aware searches, Knowledge Base access, and optional audited write tools..
