@@ -4,6 +4,12 @@ You can read how FreeScout Team ensures dependencies security [here](https://git
 
 Below is the list of known security issues in dependencies along with the information on patches fixing them in FreeScout.
 
+***
+> `nesbot/carbon` **Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)**
+>
+> https://github.com/advisories/GHSA-5m4p-gmwq-gpww
+> 
+> _Fix: [ea046d5ad](https://github.com/freescout-help-desk/freescout/commit/ea046d5ad)_
 
 ***
 > `laravel/framework` **Laravel: Nested sometimes validation rules skipped when value is __missing__**
