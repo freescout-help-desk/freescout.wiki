@@ -28,6 +28,7 @@
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
+* [External Knowledge Base Connector (Wiki Connector)](https://github.com/loeffelandi/freescout-wiki) - integrates external knowledge bases (Outline, Docmost, BookStack, Confluence Cloud) into FreeScout; allows searching, reading and writing wiki pages directly from conversations, and includes an AI connector for querying the knowledge base via OpenAI-compatible endpoints.
 * [Fetch Now Button for Mailboxes](https://github.com/rabsym/freescout-syncnow)
 * [FastSearch](https://github.com/nielspeen/FastSearch) - full-text indexes for a faster search experience
 * [Following Folder](https://github.com/avenjamin/freescout-Following-Module) - add a 'Following' folder to your mailboxes.
