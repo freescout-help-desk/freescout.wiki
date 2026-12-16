@@ -17,6 +17,7 @@
 * [Business Days (Workflow Conditions)](https://github.com/NeptunedGmbH/freescout-business-days)
 * [Better Dark Mode](https://github.com/NeptunedGmbH/freescout-better-dark-mode)
 * [Calendar](https://github.com/LJPc-solutions/freescout-calendar-module)
+* [Classic Design](https://github.com/LJPc-solutions/freescout-classic-design-module) - brings back old classic FreeScout's design.
 * [Cleanup Module](https://github.com/LJPc-solutions/freescout-cleanup-module?tab=readme-ov-file) - clean up conversations.
 * [Clearview Theme](https://github.com/robhob/clearview-theme) - a clean, modern look for FreeScout, with dark mode
 * [ClickUp Integration](https://github.com/localmarketingpros/freescout-clickup)
