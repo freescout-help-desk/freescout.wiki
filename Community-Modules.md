@@ -48,6 +48,7 @@
 * [Mailbox Active Count](https://github.com/webdados/MailboxActiveCount) - shows the number of active conversations next to each mailbox name in the top menu.
 * [MCP Connector (by Webdados)](https://github.com/webdados/WebdadosMcpConnector) - turns your help desk into an MCP server, so AI assistants (Claude, ChatGPT, Cursor, etc) can work with your mailboxes. Each agent signs in with their own FreeScout login and keeps their own permissions.
 * [MCP Server (by Connexcs)](https://github.com/connexcs/freescout-mcp) - connects compatible AI assistants to FreeScout through a native module with per-user authentication, permission-aware searches, Knowledge Base access, and optional audited write tools.
+* [MCP Server (Go)]([https://github.com/Chi-teck/fs-mcp](https://github.com/Chi-teck/fs-mcp)) - a standalone server that lets AI assistants search conversations, write notes and drafts, and send replies using a personal API key.
 * [MCP Server (TypeScript)](https://github.com/verygoodplugins/mcp-freescout) - provides tools to interact with FreeScout tickets, analyze issues, manage responses, and integrate with Git workflows.
 * [Microsoft 365 Graph API instead of SMTP/IMAP](https://github.com/tombruton87/freescout-mail365)
 * [Modules Updates Guard](https://github.com/00MY00/UpdateGuard) - generic update safety layer designed for FreeScout modules, its purpose is to make community module updates safer.
