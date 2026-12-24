@@ -59,6 +59,7 @@
 * [Page Embedder](https://github.com/EcomGraduates/PageEmbedder)
 * [Progressive Web App](https://freescout.net/progressive-app/) - FreeScout app installable from browser on phones and desktops, and sending Web Push notifications
 * [Qonversion Integration](https://github.com/maevelander/freescout-qonversion-integration)
+* [Real-time Mail Fetching](https://github.com/LJPc-solutions/freescout-instant-mail-module) - it keeps a connection to your mailboxes open with IMAP IDLE and lets FreeScout fetch a mailbox the moment something arrives.
 * [Redis Driver](https://github.com/nielspeen/RedisDriver) - Redis caching and queues for FreeScout.
 * [Refresh](https://github.com/altmenorg/freescout-refresh) - a modern, Freshdesk-style interface for FreeScout: ticket views, dashboard, properties panel and a phone version.
 * [Refresh Global](https://github.com/00MY00/RefreshGlobal) - extends the Refresh module with a global multi-mailbox view.
