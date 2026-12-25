@@ -25,6 +25,7 @@
 * [Custom Folder Drop](https://github.com/NeptunedGmbH/freescout-folder-drop) - drag conversations from the list onto a custom folder
 * [Custom Folder Icon Picker](https://github.com/NeptunedGmbH/freescout-icon-picker) - searchable icon picker for Custom Folders
 * [Customizable Light/Dark Theme](https://github.com/haugtolas/freescout-atelier)
+* [Discord Integration](https://github.com/blokin/FreeScout-Discord-Integration) - two-way sync between FreeScout tickets and private Discord threads.
 * [Discord Notifications](https://github.com/darktohka/FreescoutDiscordModule)
 * [Dropkick JS](https://github.com/fulldecent/freescout-dropkick-js)
 * [Extended Mailbox Archive](https://github.com/webdados/BetterMailboxArchive)
